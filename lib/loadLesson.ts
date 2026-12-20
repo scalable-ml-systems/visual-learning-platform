@@ -1,0 +1,26 @@
+import forcesAndMotion from "../lessons/forces-and-motion.json";
+import { lessonSchema, type Lesson } from "./lessonSchema";
+
+// Registry of available lessons
+const lessonRegistry: Record<string, unknown> = {
+  "forces-and-motion": forcesAndMotion,
+};
+
+// Load and validate a lesson
+export function loadLesson(lessonId: string): Lesson {
+  const lessonData = lessonRegistry[lessonId];
+
+  if (!Object.hasOwn(lessonRegistry, lessonId)) {
+    throw new Error(`Lesson not found: ${lessonId}`);
+  }
+
+  const result = lessonSchema.safeParse(lessonData);
+
+  if (!result.success) {
+    console.error("Lesson validation errors:", result.error.issues);
+
+    throw new Error(`Invalid lesson: ${lessonId}`);
+  }
+
+  return result.data;
+}

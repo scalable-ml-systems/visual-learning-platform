@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "forces-and-motion",
+  "subject": "Science",
+  "grade": 8,
+  "title": "Forces and Motion",
+  "levels": [
+    {
+      "id": "discover",
+      "steps": [
+        {
+          "instruction": "Observe the position of the car.",
+          "visual": {
+            "scene": "car",
+            "from": 40,
+            "to": 180
+          }
+        },
+        {
+          "instruction": "Watch the car travel farther.",
+          "visual": {
+            "scene": "car",
+            "from": 40,
+            "to": 340
+          }
+        }
+      ]
+    },
+    {
+      "id": "understand",
+      "steps": [
+        {
+          "instruction": "Observe how the car changes position.",
+          "visual": {
+            "scene": "car",
+            "from": 40,
+            "to": 260
+          }
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "steps": [
+        {
+          "instruction": "Which direction is the car moving?",
+          "visual": {
+            "scene": "car",
+            "from": 340,
+            "to": 40
+          }
+        }
+      ]
+    }
+  ]
+}
