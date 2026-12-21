@@ -1,5 +1,5 @@
 import forcesAndMotion from "../lessons/forces-and-motion.json";
-import { lessonSchema, type Lesson } from "./lessonSchema";
+import { type Lesson, lessonSchema } from "./lessonSchema";
 
 // Registry of available lessons
 const lessonRegistry: Record<string, unknown> = {
