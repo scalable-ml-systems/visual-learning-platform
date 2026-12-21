@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "biome check",
-    "format": "biome format --write"
+    "format": "biome format --write",
+    "test": "tsc --ignoreConfig --module node16 --target es2022 --jsx react-jsx --skipLibCheck --rootDir . --outDir .next/tests components/LessonPlayer.tsx && node tests/navigation.test.cjs"
   },
   "dependencies": {
     "motion": "15.0.3",
@@ -22,6 +23,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "jsdom": "^31.3.0",
     "tailwindcss": "4.3.3",
     "typescript": "7.1.2"
   }
