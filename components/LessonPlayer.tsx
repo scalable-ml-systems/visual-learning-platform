@@ -60,10 +60,19 @@ export default function LessonPlayer({ lesson }: LessonPlayerProps) {
 
         <p
           aria-live="polite"
-          className="text-3xl leading-relaxed text-slate-700"
+          className={
+            currentStep.visual.scene === "car"
+              ? "text-3xl leading-relaxed text-slate-700"
+              : "text-2xl leading-snug text-slate-700 xl:text-3xl"
+          }
         >
           {currentStep.instruction}
         </p>
+        {currentStep.prompt && (
+          <p className="text-xl font-medium text-blue-800">
+            {currentStep.prompt}
+          </p>
+        )}
       </section>
 
       {/* Right panel — Visual */}

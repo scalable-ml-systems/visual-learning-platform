@@ -339,3 +339,34 @@ test("reduced motion replaces playback with static endpoints and reset", async (
   player.check(5);
   checkPlayback(player, "idle", [false, true, true]);
 });
+
+test("forces keeps evidence hidden until Next and uses no playback controls", (t) => {
+  const { loadLesson } = require("../.next/tests/lib/loadLesson");
+  const lesson = loadLesson("forces");
+  const container = document.createElement("div");
+  const root = createRoot(container);
+  t.after(() => act(() => root.unmount()));
+  act(() => root.render(createElement(LessonPlayer, { lesson })));
+  const [previous, next] = container.querySelectorAll(
+    '[aria-label="Lesson steps"] button',
+  );
+  for (const [index, expected] of [
+    [2, 4],
+    [2, 4],
+    [2, 1],
+  ].entries()) {
+    if (index) click(next);
+    assert.equal(container.querySelectorAll("section button").length, 0);
+    assert.doesNotMatch(container.textContent, /m\/s/);
+    click(next);
+    const rows = container.querySelectorAll("article");
+    assert.equal(rows.length, 2);
+    rows.forEach((row, i) => {
+      assert.ok(row.textContent.includes(`${expected[i]} m/s`));
+    });
+    click(previous);
+    assert.doesNotMatch(container.textContent, /m\/s/);
+    click(next);
+  }
+  assert.equal(next.disabled, true);
+});

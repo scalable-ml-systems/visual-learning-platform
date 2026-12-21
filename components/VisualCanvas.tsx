@@ -6,6 +6,7 @@ import {
 import { useEffect, useRef, useState } from "react";
 import type { VisualConfig } from "../lib/lessonSchema";
 
+import { DeliveryCartComparison, RobotComparison } from "./ComparisonScene";
 import PlaybackControls, {
   type PlaybackSpeed,
   type PlaybackState,
@@ -24,6 +25,25 @@ export default function VisualCanvas({
   stepKey,
 }: {
   visual: VisualConfig;
+  stepKey: string;
+}) {
+  switch (visual.scene) {
+    case "robots":
+      return <RobotComparison visual={visual} />;
+    case "carts":
+      return <DeliveryCartComparison visual={visual} />;
+    case "car":
+      return <CarCanvas visual={visual} stepKey={stepKey} />;
+  }
+}
+
+type CarVisual = Extract<VisualConfig, { scene: "car" }>;
+
+function CarCanvas({
+  visual,
+  stepKey,
+}: {
+  visual: CarVisual;
   stepKey: string;
 }) {
   const [speed, setSpeed] = useState<PlaybackSpeed>(1);
@@ -56,12 +76,12 @@ function Scene({
   setSpeed,
   reduced,
 }: {
-  visual: VisualConfig;
+  visual: CarVisual;
   speed: PlaybackSpeed;
   setSpeed: (speed: PlaybackSpeed) => void;
   reduced: boolean;
 }) {
-  const { scene, from, to } = visual;
+  const { from, to } = visual;
   const [scope, animate] = useAnimate();
   const car = useRef<SVGGElement>(null);
   const playback = useRef<AnimationPlaybackControls | null>(null);
@@ -104,8 +124,6 @@ function Scene({
     car.current?.setAttribute("transform", translateCar(from));
     play();
   }
-
-  if (scene !== "car") return null;
 
   return (
     <section

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "forces",
+  "title": "Forces and Motion",
+  "subject": "Science",
+  "grade": 8,
+  "standard": "8.MS-PS2-2",
+  "levels": [
+    {
+      "id": "discover",
+      "steps": [
+        {
+          "instruction": "Which robot will speed up more?",
+          "visual": {
+            "scene": "robots",
+            "setup": "Both robots start at rest.",
+            "phase": "predict",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "mass": 2,
+                "netForce": 2
+              },
+              {
+                "label": "Robot B",
+                "mass": 2,
+                "netForce": 4
+              }
+            ]
+          },
+          "prompt": "Predict the result, then choose Next."
+        },
+        {
+          "instruction": "Robot B speeds up more. With the same mass, greater net force produces greater acceleration.",
+          "visual": {
+            "scene": "robots",
+            "setup": "Both robots start at rest.",
+            "phase": "reveal",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "mass": 2,
+                "netForce": 2
+              },
+              {
+                "label": "Robot B",
+                "mass": 2,
+                "netForce": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "understand",
+      "steps": [
+        {
+          "instruction": "What happens when we add weight?",
+          "visual": {
+            "scene": "robots",
+            "setup": "Both robots start at rest.",
+            "phase": "predict",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "mass": 4,
+                "netForce": 4
+              },
+              {
+                "label": "Robot B",
+                "mass": 2,
+                "netForce": 4
+              }
+            ]
+          },
+          "prompt": "Which robot will gain less speed? Predict, then choose Next."
+        },
+        {
+          "instruction": "Robot A speeds up less. With the same net force, greater mass produces less acceleration.",
+          "visual": {
+            "scene": "robots",
+            "setup": "Both robots start at rest.",
+            "phase": "reveal",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "mass": 4,
+                "netForce": 4
+              },
+              {
+                "label": "Robot B",
+                "mass": 2,
+                "netForce": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "steps": [
+        {
+          "instruction": "Which cart gains more speed after 2 seconds?",
+          "visual": {
+            "scene": "carts",
+            "setup": "Both delivery carts start at rest.",
+            "phase": "predict",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Cart A",
+                "mass": 2,
+                "netForce": 2
+              },
+              {
+                "label": "Cart B",
+                "mass": 4,
+                "netForce": 2
+              }
+            ]
+          },
+          "prompt": "Predict the result, then choose Next."
+        },
+        {
+          "instruction": "Cart A gains more speed. The same net force acts on half the mass, so its acceleration is twice as great.",
+          "visual": {
+            "scene": "carts",
+            "setup": "Both delivery carts start at rest.",
+            "phase": "reveal",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Cart A",
+                "mass": 2,
+                "netForce": 2
+              },
+              {
+                "label": "Cart B",
+                "mass": 4,
+                "netForce": 2
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
