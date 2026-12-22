@@ -66,7 +66,7 @@ function mount(t, counts = [2, 3, 2]) {
     assert.equal(next.disabled, index === sequence.length - 1);
     assert.equal(
       container.querySelector('[aria-live="polite"]').textContent,
-      step.instruction,
+      lesson.title + step.instruction,
     );
     const car = container.querySelector("svg g");
     const offset = Number(
@@ -356,6 +356,7 @@ test("forces keeps evidence hidden until Next and uses no playback controls", (t
     [2, 1],
   ].entries()) {
     if (index) click(next);
+    if (index < 2) click(next);
     assert.equal(container.querySelectorAll("section button").length, 0);
     assert.doesNotMatch(container.textContent, /m\/s/);
     click(next);
@@ -367,6 +368,26 @@ test("forces keeps evidence hidden until Next and uses no playback controls", (t
     click(previous);
     assert.doesNotMatch(container.textContent, /m\/s/);
     click(next);
+  }
+  for (const [answer, evidence, result] of [
+    [0, 1, "Robot A +4 m/s · Robot B +2 m/s"],
+    [1, 0, "Cart A +2 m/s · Cart B +4 m/s"],
+    [1, 1, "Net force 0 N"],
+  ]) {
+    click(next);
+    const options = () => container.querySelectorAll("section button");
+    assert.equal(options().length, 2);
+    assert.equal(container.querySelector('[aria-pressed="true"]'), null);
+    click(options()[1 - answer]);
+    assert.match(container.textContent, /Try again/);
+    click(options()[answer]);
+    assert.ok(container.textContent.includes(result));
+    assert.match(container.textContent, /Which evidence/);
+    click(options()[3 - evidence]);
+    assert.match(container.textContent, /Try again/);
+    click(options()[2 + evidence]);
+    assert.match(container.textContent, /acceleration/);
+    assert.doesNotMatch(container.textContent, /Try again/);
   }
   assert.equal(next.disabled, true);
 });

@@ -9,7 +9,7 @@
       "id": "discover",
       "steps": [
         {
-          "instruction": "Observe the position of the car.",
+          "instruction": "Position means where an object is. Watch the car’s position.",
           "visual": {
             "scene": "car",
             "from": 40,
@@ -30,7 +30,7 @@
       "id": "understand",
       "steps": [
         {
-          "instruction": "Observe how the car changes position.",
+          "instruction": "How does the car’s position change?",
           "visual": {
             "scene": "car",
             "from": 40,

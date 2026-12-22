@@ -26,7 +26,7 @@ test("both registered lessons load and prediction inputs match the evidence", ()
     "car",
   );
   const lesson = loadLesson("forces");
-  assert.equal(lesson.standard, "8.MS-PS2-2");
+  assert.equal(lesson.standard.code, "8.MS-PS2-2");
   const expected = [
     ["discover", "robots", [2, 4]],
     ["understand", "robots", [2, 4]],
@@ -35,12 +35,18 @@ test("both registered lessons load and prediction inputs match the evidence", ()
   lesson.levels.forEach(({ id, steps }, index) => {
     const [level, scene, speeds] = expected[index];
     assert.equal(id, level);
-    assert.equal(steps.length, 2);
-    const [question, answer] = steps.map((s) => s.visual);
+    assert.equal(steps.length, [3, 3, 5][index]);
+    const [question, answer] = steps
+      .filter((s) => s.visual.phase)
+      .map((s) => s.visual);
     assert.equal(question.scene, scene);
     assert.equal(question.phase, "predict");
     assert.equal(question.duration, 2);
-    assert.deepEqual(answer, { ...question, phase: "reveal" });
+    assert.deepEqual(answer, {
+      ...question,
+      setup: answer.setup,
+      phase: "reveal",
+    });
     assert.deepEqual(
       answer.objects.map((o) => motionFromRest(o, answer.duration).finalSpeed),
       speeds,
@@ -50,7 +56,7 @@ test("both registered lessons load and prediction inputs match the evidence", ()
 
 test("validation rejects invalid scenes, phases, durations, pairs and physical inputs", () => {
   const lesson = loadLesson("forces");
-  const visual = lesson.levels[0].steps[0].visual;
+  const visual = lesson.levels[0].steps[1].visual;
   const [a, b] = visual.objects;
   for (const change of [
     { scene: "unknown" },
@@ -64,7 +70,7 @@ test("validation rejects invalid scenes, phases, durations, pairs and physical i
     { objects: [a, { ...b, netForce: -1 }] },
   ]) {
     const invalid = structuredClone(lesson);
-    invalid.levels[0].steps[0].visual = { ...visual, ...change };
+    invalid.levels[0].steps[1].visual = { ...visual, ...change };
     assert.equal(lessonSchema.safeParse(invalid).success, false);
   }
 });

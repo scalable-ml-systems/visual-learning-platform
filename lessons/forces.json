@@ -4,16 +4,42 @@
   "title": "Forces and Motion",
   "subject": "Science",
   "grade": 8,
-  "standard": "8.MS-PS2-2",
+  "standard": {
+    "code": "8.MS-PS2-2",
+    "jurisdiction": "Massachusetts",
+    "framework": "Science and Technology/Engineering",
+    "topic": "Motion and Stability: Forces and Interactions"
+  },
   "levels": [
     {
       "id": "discover",
       "steps": [
         {
-          "instruction": "Which robot will speed up more?",
+          "instruction": "A force is a push or pull. Net force is the combined effect of all forces acting on an object.",
+          "prompt": "We measure force in newtons (N). A longer arrow shows a stronger force.",
+          "visual": {
+            "scene": "opposingForces",
+            "cases": [
+              {
+                "left": 2,
+                "right": 2,
+                "title": "Balanced forces",
+                "effect": "The forces cancel. A robot at rest stays still. A moving robot keeps the same speed and direction."
+              },
+              {
+                "left": 2,
+                "right": 4,
+                "title": "Unbalanced forces",
+                "effect": "The stronger push is to the right. From rest, the robot speeds up that way."
+              }
+            ]
+          }
+        },
+        {
+          "instruction": "Which robot will gain more speed?",
           "visual": {
             "scene": "robots",
-            "setup": "Both robots start at rest.",
+            "setup": "Both robots start at rest. Mass measures the amount of matter. Each robot has a mass of 2 kilograms (kg).",
             "phase": "predict",
             "duration": 2,
             "objects": [
@@ -29,13 +55,13 @@
               }
             ]
           },
-          "prompt": "Predict the result, then choose Next."
+          "prompt": "Make a prediction. Then choose Next."
         },
         {
-          "instruction": "Robot B speeds up more. With the same mass, greater net force produces greater acceleration.",
+          "instruction": "Both robots have the same mass. Each net force acts in the direction of motion. Robot B has twice the net force. Its change in speed is twice as large over the same time.",
           "visual": {
             "scene": "robots",
-            "setup": "Both robots start at rest.",
+            "setup": "Both robots start at rest. Speed tells how far an object travels per unit of time. Here we use meters per second (m/s).",
             "phase": "reveal",
             "duration": 2,
             "objects": [
@@ -58,44 +84,66 @@
       "id": "understand",
       "steps": [
         {
-          "instruction": "What happens when we add weight?",
+          "instruction": "Mass measures how much matter an object contains. We measure mass in kilograms (kg).",
+          "visual": {
+            "scene": "loads",
+            "setup": "The robots are identical. Only Robot A carries a box. The box adds to its total mass.",
+            "robotMass": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "load": 2
+              },
+              {
+                "label": "Robot B",
+                "load": 0
+              }
+            ]
+          }
+        },
+        {
+          "instruction": "Which robot will gain more speed?",
           "visual": {
             "scene": "robots",
-            "setup": "Both robots start at rest.",
+            "setup": "Both robots start at rest. The same net force pushes each robot to the right.",
             "phase": "predict",
             "duration": 2,
             "objects": [
               {
                 "label": "Robot A",
                 "mass": 4,
-                "netForce": 4
+                "netForce": 4,
+                "load": 2
               },
               {
                 "label": "Robot B",
                 "mass": 2,
-                "netForce": 4
+                "netForce": 4,
+                "load": 0
               }
             ]
           },
-          "prompt": "Which robot will gain less speed? Predict, then choose Next."
+          "prompt": "Make a prediction. Then choose Next."
         },
         {
-          "instruction": "Robot A speeds up less. With the same net force, greater mass produces less acceleration.",
+          "instruction": "Robot B has half the mass of Robot A. With the same net force, it gains twice as much speed in the same time.",
           "visual": {
             "scene": "robots",
-            "setup": "Both robots start at rest.",
+            "setup": "Both robots start at rest. The same net force pushes each robot to the right.",
             "phase": "reveal",
             "duration": 2,
             "objects": [
               {
                 "label": "Robot A",
                 "mass": 4,
-                "netForce": 4
+                "netForce": 4,
+                "load": 2
               },
               {
                 "label": "Robot B",
                 "mass": 2,
-                "netForce": 4
+                "netForce": 4,
+                "load": 0
               }
             ]
           }
@@ -106,10 +154,10 @@
       "id": "apply",
       "steps": [
         {
-          "instruction": "Which cart gains more speed after 2 seconds?",
+          "instruction": "Which delivery cart will gain more speed?",
           "visual": {
             "scene": "carts",
-            "setup": "Both delivery carts start at rest.",
+            "setup": "Both delivery carts start at rest. Both net forces point to the right.",
             "phase": "predict",
             "duration": 2,
             "objects": [
@@ -125,13 +173,13 @@
               }
             ]
           },
-          "prompt": "Predict the result, then choose Next."
+          "prompt": "Make a prediction. Then choose Next."
         },
         {
-          "instruction": "Cart A gains more speed. The same net force acts on half the mass, so its acceleration is twice as great.",
+          "instruction": "Both carts experience the same net force for 2 seconds. Cart A has half the mass. It gains twice as much speed.",
           "visual": {
             "scene": "carts",
-            "setup": "Both delivery carts start at rest.",
+            "setup": "Both delivery carts start at rest. Both net forces point to the right.",
             "phase": "reveal",
             "duration": 2,
             "objects": [
@@ -146,6 +194,105 @@
                 "netForce": 2
               }
             ]
+          },
+          "prompt": "What evidence supports your answer? Use the measurements shown."
+        },
+        {
+          "instruction": "Which robot gains more speed?",
+          "prompt": "Select a robot.",
+          "visual": {
+            "scene": "assessment",
+            "evidencePrompt": "Which evidence explains the difference in speed?",
+            "retry": "Try again. Both robots have the same mass. Compare the net forces.",
+            "explanation": "At equal mass, twice the net force doubles acceleration. Here, acceleration is the speed gained each second. In 2 seconds, Robot A gains twice as much speed.",
+            "evidence": [
+              {
+                "kind": "mass",
+                "text": "Both robots have a mass of 3 kg."
+              },
+              {
+                "kind": "netForce",
+                "text": "The net force is 6 N on Robot A and 3 N on Robot B."
+              }
+            ],
+            "model": "speed",
+            "vehicle": "robot",
+            "setup": "Two identical robots start at rest. Both net forces act to the right.",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Robot A",
+                "mass": 3,
+                "netForce": 6
+              },
+              {
+                "label": "Robot B",
+                "mass": 3,
+                "netForce": 3
+              }
+            ]
+          }
+        },
+        {
+          "instruction": "Which cart gains more speed?",
+          "prompt": "Select a cart.",
+          "visual": {
+            "scene": "assessment",
+            "evidencePrompt": "Which evidence explains the difference in speed?",
+            "retry": "Try again. The net force is the same. Compare the masses.",
+            "explanation": "The net force is the same. Halving the mass doubles the acceleration. Cart B gains twice as much speed in 2 seconds.",
+            "evidence": [
+              {
+                "kind": "mass",
+                "text": "Cart B has half the mass of Cart A."
+              },
+              {
+                "kind": "netForce",
+                "text": "The net force on each cart is 6 N."
+              }
+            ],
+            "model": "speed",
+            "vehicle": "cart",
+            "setup": "Two delivery carts start at rest. Both net forces act to the right.",
+            "duration": 2,
+            "objects": [
+              {
+                "label": "Cart A",
+                "mass": 6,
+                "netForce": 6
+              },
+              {
+                "label": "Cart B",
+                "mass": 3,
+                "netForce": 6
+              }
+            ]
+          }
+        },
+        {
+          "instruction": "Will the object move?",
+          "prompt": "Choose Yes or No.",
+          "visual": {
+            "scene": "assessment",
+            "evidencePrompt": "Which evidence supports your answer?",
+            "retry": "Try again. Compare the arrow lengths. Do the forces push in the same direction or opposite directions?",
+            "explanation": "The forces balance. The net force is 0 N. With no acceleration, the object stays at rest.",
+            "evidence": [
+              {
+                "kind": "sum",
+                "text": "The net force is 20 N."
+              },
+              {
+                "kind": "difference",
+                "text": "The pushes are equal and opposite. They cancel."
+              }
+            ],
+            "model": "motion",
+            "setup": "The object starts at rest. That means it is not moving.",
+            "left": 10,
+            "right": 10,
+            "moving": "Yes, it starts moving.",
+            "still": "No, it stays still."
           }
         }
       ]

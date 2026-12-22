@@ -87,3 +87,22 @@ Provide:
 
 Do not proceed to the next milestone automatically.
 Do not commit or push changes unless requested.
+
+
+# Instructional Language Standards
+
+- Follow Massachusetts Grade 8 curriculum standards.
+- Preserve all scientific and mathematical terminology.
+- Simplify sentence structure and explanatory language.
+- Use short, natural sentences.
+- Express one idea per sentence.
+- Explain cause and effect explicitly.
+- Define unfamiliar academic terms in simple language.
+- Preserve scientific accuracy, conditions and units.
+- Avoid unnecessary textbook-style phrasing.
+- Never reduce academic rigor to simplify reading.
+- Maintain age-appropriate language and examples.
+
+Example:
+Preserve "mass", "net force" and "acceleration".
+Simplify how their relationship is explained.

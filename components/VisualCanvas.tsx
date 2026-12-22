@@ -5,8 +5,12 @@ import {
 } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import type { VisualConfig } from "../lib/lessonSchema";
-
-import { DeliveryCartComparison, RobotComparison } from "./ComparisonScene";
+import Assessment from "./Assessment";
+import {
+  DeliveryCartComparison,
+  RobotComparison,
+  RobotExamples,
+} from "./ComparisonScene";
 import PlaybackControls, {
   type PlaybackSpeed,
   type PlaybackState,
@@ -28,6 +32,11 @@ export default function VisualCanvas({
   stepKey: string;
 }) {
   switch (visual.scene) {
+    case "assessment":
+      return <Assessment key={stepKey} visual={visual} />;
+    case "loads":
+    case "opposingForces":
+      return <RobotExamples visual={visual} />;
     case "robots":
       return <RobotComparison visual={visual} />;
     case "carts":

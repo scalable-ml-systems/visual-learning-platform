@@ -55,11 +55,14 @@ export default function LessonPlayer({ lesson }: LessonPlayerProps) {
       />
 
       {/* Left panel — Instructions */}
-      <section className="flex flex-col justify-center gap-4 bg-slate-100 p-5 lg:gap-8 lg:p-10">
+      <section
+        aria-live="polite"
+        aria-atomic="true"
+        className="flex flex-col justify-center gap-4 bg-slate-100 p-5 lg:gap-8 lg:p-10"
+      >
         <h1 className="text-4xl font-bold text-slate-900">{lesson.title}</h1>
 
         <p
-          aria-live="polite"
           className={
             currentStep.visual.scene === "car"
               ? "text-3xl leading-relaxed text-slate-700"
