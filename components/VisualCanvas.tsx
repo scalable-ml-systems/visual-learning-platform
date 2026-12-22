@@ -28,7 +28,7 @@ export default function VisualCanvas({
   visual,
   stepKey,
 }: {
-  visual: VisualConfig;
+  visual: Exclude<VisualConfig, { scene: "experiment" }>;
   stepKey: string;
 }) {
   switch (visual.scene) {

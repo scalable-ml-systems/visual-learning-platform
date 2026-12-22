@@ -16,6 +16,7 @@ test("constant net force produces acceleration and speed from rest", () => {
     assert.deepEqual(motionFromRest({ mass, netForce }, time), {
       acceleration,
       finalSpeed,
+      distance: (finalSpeed * time) / 2,
     });
   }
 });
@@ -35,7 +36,7 @@ test("both registered lessons load and prediction inputs match the evidence", ()
   lesson.levels.forEach(({ id, steps }, index) => {
     const [level, scene, speeds] = expected[index];
     assert.equal(id, level);
-    assert.equal(steps.length, [3, 3, 5][index]);
+    assert.equal(steps.length, [3, 3, 7][index]);
     const [question, answer] = steps
       .filter((s) => s.visual.phase)
       .map((s) => s.visual);
@@ -72,5 +73,37 @@ test("validation rejects invalid scenes, phases, durations, pairs and physical i
     const invalid = structuredClone(lesson);
     invalid.levels[0].steps[1].visual = { ...visual, ...change };
     assert.equal(lessonSchema.safeParse(invalid).success, false);
+  }
+});
+
+test("experiment limits, zero force and quadratic distance from rest", () => {
+  for (const [mass, netForce, acceleration, finalSpeed, distance] of [
+    [2, 0, 0, 0, 0],
+    [2, 10, 5, 10, 10],
+    [1, 6, 6, 12, 12],
+    [6, 6, 1, 2, 2],
+    [5, 6, 1.2, 2.4, 2.4],
+  ]) {
+    const input = { mass, netForce };
+    assert.deepEqual(motionFromRest(input, 2), {
+      acceleration,
+      finalSpeed,
+      distance,
+    });
+    assert.equal(motionFromRest(input, 1).distance, distance / 4);
+    assert.equal(motionFromRest(input, 0).distance, 0);
+  }
+});
+
+test("experiment validation rejects out-of-range settings and changed controls", () => {
+  for (const [index, changes] of [
+    [5, [{ initial: -1 }, { initial: 11 }, { mass: 3 }, { duration: 1 }]],
+    [6, [{ initial: 0 }, { initial: 7 }, { netForce: 0 }, { minimum: 0 }]],
+  ]) {
+    for (const change of changes) {
+      const lesson = loadLesson("forces");
+      Object.assign(lesson.levels[2].steps[index].visual, change);
+      assert.equal(lessonSchema.safeParse(lesson).success, false);
+    }
   }
 });

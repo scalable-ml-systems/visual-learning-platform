@@ -10,6 +10,13 @@
     "framework": "Science and Technology/Engineering",
     "topic": "Motion and Stability: Forces and Interactions"
   },
+  "remember": {
+    "title": "Remember",
+    "force": "A push or pull on an object.",
+    "netForce": "The combined effect of all forces acting on an object.",
+    "mass": "The amount of matter in an object.",
+    "acceleration": "How quickly an object's speed or direction changes."
+  },
   "levels": [
     {
       "id": "discover",
@@ -293,6 +300,91 @@
             "right": 10,
             "moving": "Yes, it starts moving.",
             "still": "No, it stays still."
+          }
+        },
+        {
+          "instruction": "Change the net force. What happens to the robot's speed?",
+          "prompt": "Move the slider. Choose Run Experiment. The robot starts at rest. Any nonzero net force stays constant and points right.",
+          "visual": {
+            "scene": "experiment",
+            "duration": 2,
+            "initial": 4,
+            "variable": "netForce",
+            "minimum": 0,
+            "maximum": 10,
+            "runLabel": "Run Experiment",
+            "running": "Experiment in progress.",
+            "same": [
+              "The settings stayed the same.",
+              "The mass is {mass} kg. The net force is {netForce} N.",
+              "Acceleration stayed at {acceleration} m/s². {gain}",
+              "Both runs ended at the same speed of {speed} m/s."
+            ],
+            "mass": 2,
+            "zero": "The net force is {netForce} N.",
+            "relationship": [
+              "The robot has a mass of {mass} kg.",
+              "{push}",
+              "Its acceleration is {acceleration} m/s². {gain}",
+              "After {time} seconds, its speed is {speed} m/s."
+            ],
+            "increased": [
+              "You increased the net force from {oldValue} N to {value} N.",
+              "Mass stayed at {fixed} kg.",
+              "Acceleration increased from {oldAcceleration} to {acceleration} m/s². {gain}",
+              "Final speed was {speed} m/s this time and {oldSpeed} m/s last time."
+            ],
+            "decreased": [
+              "You decreased the net force from {oldValue} N to {value} N.",
+              "Mass stayed at {fixed} kg.",
+              "Acceleration decreased from {oldAcceleration} to {acceleration} m/s². {gain}",
+              "Final speed was {speed} m/s this time and {oldSpeed} m/s last time."
+            ],
+            "heading": "What happened and why",
+            "gain": "This means its speed increases by {acceleration} m/s every second.",
+            "push": "A net force of {netForce} N pushes it forward.",
+            "rest": "The robot stays at rest."
+          }
+        },
+        {
+          "instruction": "Change the mass. What happens to the robot's speed?",
+          "prompt": "Move the slider. Choose Run Experiment. The robot starts at rest. A constant net force pushes it to the right.",
+          "visual": {
+            "scene": "experiment",
+            "duration": 2,
+            "initial": 3,
+            "variable": "mass",
+            "minimum": 1,
+            "maximum": 6,
+            "runLabel": "Run Experiment",
+            "running": "Experiment in progress.",
+            "same": [
+              "The settings stayed the same.",
+              "The mass is {mass} kg. The net force is {netForce} N.",
+              "Acceleration stayed at {acceleration} m/s². {gain}",
+              "Both runs ended at the same speed of {speed} m/s."
+            ],
+            "netForce": 6,
+            "relationship": [
+              "The robot has a mass of {mass} kg.",
+              "A net force of {netForce} N pushes it forward.",
+              "Its acceleration is {acceleration} m/s². {gain}",
+              "After {time} seconds, its speed is {speed} m/s."
+            ],
+            "increased": [
+              "You increased the mass from {oldValue} kg to {value} kg.",
+              "Net force stayed at {fixed} N.",
+              "Acceleration decreased from {oldAcceleration} to {acceleration} m/s². {gain}",
+              "Final speed was {speed} m/s this time and {oldSpeed} m/s last time."
+            ],
+            "decreased": [
+              "You decreased the mass from {oldValue} kg to {value} kg.",
+              "Net force stayed at {fixed} N.",
+              "Acceleration increased from {oldAcceleration} to {acceleration} m/s². {gain}",
+              "Final speed was {speed} m/s this time and {oldSpeed} m/s last time."
+            ],
+            "heading": "What happened and why",
+            "gain": "This means its speed increases by {acceleration} m/s every second."
           }
         }
       ]

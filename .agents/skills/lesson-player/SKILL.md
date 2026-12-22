@@ -106,3 +106,32 @@ Do not commit or push changes unless requested.
 Example:
 Preserve "mass", "net force" and "acceleration".
 Simplify how their relationship is explained.
+
+## Permanent two-panel standard for experiments
+
+Use the lesson player's 35% Learn and 65% Explore grid. Stack Learn above
+Explore on narrow screens. Keep existing navigation and controls.
+
+### Learn (left)
+
+- Arrange the lesson title, experiment question and short instructions in order.
+- After a run, add "What happened and why", then "Remember". Top-align
+  the content and separate sections with spacing and subtle dividers.
+- Explain the first result with measured values and units. Compare later
+  runs with the previous completed run. Identify what stayed constant.
+  Handle increases, decreases, unchanged settings and zero where applicable.
+- Use completed results even when the learner edits the next setting.
+  Keep feedback and definitions visible until a new run starts or the learner leaves.
+- Store explanations and shared definitions in lesson JSON. Bold the terms
+  and link definitions to their visuals with accessible descriptions.
+
+### Explore (right)
+
+- Show only the scientific visualization, parameters, slider, Run Experiment
+  button and results comparison table. Keep instructional prose in Learn.
+- Use consistent colors for scientific terms across panels. Choose darker
+  shades on light backgrounds and lighter shades on dark backgrounds.
+  Provide text labels so meaning does not depend on color.
+- Preserve large readable type. Use available space efficiently and reduce
+  excess padding before considering scrolling. Never shrink text to fit.
+  Add no extra controls, navigation bars or pop-ups.

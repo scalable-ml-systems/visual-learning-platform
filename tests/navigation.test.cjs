@@ -389,5 +389,287 @@ test("forces keeps evidence hidden until Next and uses no playback controls", (t
     assert.match(container.textContent, /acceleration/);
     assert.doesNotMatch(container.textContent, /Try again/);
   }
+  assert.equal(next.disabled, false);
+  click(next);
+  assert.equal(container.querySelector("input").max, "10");
+  click(next);
+  assert.equal(container.querySelector("input").max, "6");
   assert.equal(next.disabled, true);
+});
+
+function experimentPlayer(t) {
+  const { loadLesson } = require("../.next/tests/lib/loadLesson");
+  const lesson = loadLesson("forces");
+  const container = document.createElement("div");
+  const root = createRoot(container);
+  t.after(() => act(() => root.unmount()));
+  act(() => root.render(createElement(LessonPlayer, { lesson })));
+  click(container.querySelectorAll('[aria-label="Learning levels"] button')[2]);
+  const [previous, next] = container.querySelectorAll(
+    '[aria-label="Lesson steps"] button',
+  );
+  for (let i = 0; i < 5; i++) click(next);
+  function set(value) {
+    const slider = container.querySelector("input");
+    act(() => {
+      Object.getOwnPropertyDescriptor(
+        window.HTMLInputElement.prototype,
+        "value",
+      ).set.call(slider, String(value));
+      slider.dispatchEvent(new window.Event("input", { bubbles: true }));
+    });
+    assert.equal(slider.value, String(value));
+  }
+  return {
+    container,
+    previous,
+    next,
+    set,
+    run: () => click(container.querySelector("section button")),
+    cells: () =>
+      Array.from(container.querySelectorAll("td"), (cell) => cell.textContent),
+  };
+}
+
+test("reduced motion, repeated trials, zero force and independent resets", (t) => {
+  media.matches = true;
+  t.after(() => {
+    media.matches = false;
+  });
+  const { container, previous, next, set, run, cells } = experimentPlayer(t);
+  set(10);
+  assert.deepEqual(cells(), []);
+  run();
+  assert.deepEqual(cells(), ["10 N", "5 m/s²", "10 m/s", "10 m"]);
+  set(0);
+  run();
+  assert.deepEqual(cells(), [
+    "0 N",
+    "10 N",
+    "0 m/s²",
+    "5 m/s²",
+    "0 m/s",
+    "10 m/s",
+    "0 m",
+    "10 m",
+  ]);
+  run();
+  assert.equal(cells()[1], "0 N");
+  click(next);
+  assert.deepEqual(cells(), []);
+  set(1);
+  run();
+  set(6);
+  run();
+  assert.deepEqual(cells(), [
+    "6 kg",
+    "1 kg",
+    "1 m/s²",
+    "6 m/s²",
+    "2 m/s",
+    "12 m/s",
+    "2 m",
+    "12 m",
+  ]);
+  assert.match(container.textContent, /increased the mass/);
+  set(3);
+  run();
+  assert.match(container.textContent, /decreased the mass/);
+  run();
+  assert.match(container.textContent, /settings stayed the same/);
+  click(previous);
+  assert.deepEqual(cells(), []);
+  assert.equal(container.querySelector("input").value, "4");
+});
+
+test("animated run accelerates, restarts at zero and cancels on navigation", (t) => {
+  const { container, next, set, run, cells } = experimentPlayer(t);
+  const pending = new Map();
+  let id = 0;
+  t.mock.method(window, "requestAnimationFrame", (callback) => {
+    pending.set(++id, callback);
+    return id;
+  });
+  t.mock.method(window, "cancelAnimationFrame", (key) => pending.delete(key));
+  function frame(time) {
+    const callbacks = [...pending.values()];
+    pending.clear();
+    act(() => {
+      for (const callback of callbacks) callback(time);
+    });
+  }
+  set(10);
+  run();
+  assert.equal(container.querySelector("input").disabled, true);
+  frame(0);
+  frame(1000);
+  assert.deepEqual(cells(), []);
+  const robot = container.querySelector('div[style*="left:"]');
+  assert.equal(robot.style.left, "25%");
+  frame(2000);
+  assert.equal(robot.style.left, "100%");
+  assert.equal(cells()[2], "10 m/s");
+  run();
+  assert.equal(robot.style.left, "0%");
+  assert.doesNotMatch(container.textContent, /Remember/);
+  click(next);
+  assert.equal(pending.size, 0);
+  assert.deepEqual(cells(), []);
+});
+
+test("Remember repeats after each experiment and persists through slider changes", (t) => {
+  media.matches = true;
+  t.after(() => {
+    media.matches = false;
+  });
+  const { container, run, set, next } = experimentPlayer(t);
+  const check = () => {
+    const panel = container.querySelector("section[aria-labelledby]");
+    assert.equal(panel.querySelector("h2").textContent, "Remember");
+    assert.deepEqual(
+      Array.from(panel.querySelectorAll("strong"), (node) => node.textContent),
+      ["Force", "Net force", "Mass", "Acceleration"],
+    );
+    assert.deepEqual(
+      Array.from(container.querySelectorAll("[aria-describedby]")).flatMap(
+        (node) =>
+          node
+            .getAttribute("aria-describedby")
+            .split(" ")
+            .map((id) => container.querySelector(`[id="${id}"]`).textContent),
+      ),
+      [
+        "The combined effect of all forces acting on an object.",
+        "A push or pull on an object.",
+        "The amount of matter in an object.",
+        "How quickly an object's speed or direction changes.",
+      ],
+    );
+  };
+  for (const value of [0, 6]) {
+    assert.doesNotMatch(container.textContent, /Remember/);
+    run();
+    check();
+    set(value);
+    check();
+    run();
+    check();
+    click(next);
+  }
+});
+
+test("Learn explains completed trials while Explore keeps controls and measurements", (t) => {
+  media.matches = true;
+  t.after(() => {
+    media.matches = false;
+  });
+  const { container, set, run, next } = experimentPlayer(t);
+  const learn = () => container.querySelector('[aria-label="Learn"]');
+  const explore = () => container.querySelector('[aria-label="Explore"]');
+  const feedback = () =>
+    Array.from(
+      learn().querySelectorAll("[aria-live] p"),
+      (p) => p.textContent,
+    ).join(" ");
+  assert.equal(feedback(), "");
+  assert.equal(learn().querySelector("input,button,table"), null);
+  assert.ok(explore().querySelector('input[type="range"]'));
+  set(0);
+  run();
+  assert.match(
+    feedback(),
+    /The net force is 0 N. Its acceleration is 0 m\/s². The robot stays at rest/,
+  );
+  assert.doesNotMatch(feedback(), /pushes|increases/);
+  run();
+  assert.match(feedback(), /settings stayed the same.*stays at rest/);
+  assert.match(feedback(), /Both runs ended at the same speed of 0 m\/s/);
+  assert.doesNotMatch(feedback(), /increases by|pushes it forward/);
+  assert.deepEqual(
+    Array.from(learn().querySelectorAll("h2"), (h) => h.textContent),
+    ["What happened and why", "Remember"],
+  );
+  assert.doesNotMatch(explore().textContent, /Remember|What happened|at rest/);
+  assert.ok(explore().querySelector("table"));
+  set(10);
+  run();
+  assert.match(feedback(), /increased the net force from 0 N to 10 N/);
+  assert.match(feedback(), /Acceleration increased from 0 to 5 m\/s²/);
+  set(0);
+  run();
+  assert.match(
+    feedback(),
+    /Final speed was 0 m\/s this time and 10 m\/s last time/,
+  );
+  assert.match(feedback(), /stays at rest/);
+  click(next);
+  assert.equal(feedback(), "");
+  set(3);
+  run();
+  assert.equal(
+    feedback(),
+    "The robot has a mass of 3 kg. A net force of 6 N pushes it forward. Its acceleration is 2 m/s². This means its speed increases by 2 m/s every second. After 2 seconds, its speed is 4 m/s.",
+  );
+  const bold = Array.from(
+    learn().querySelectorAll("[aria-live] strong"),
+    (node) => node.textContent,
+  );
+  for (const term of [
+    "mass",
+    "3 kg",
+    "net force",
+    "6 N",
+    "acceleration",
+    "2 m/s²",
+    "2 m/s",
+    "2 seconds",
+    "4 m/s",
+  ])
+    assert.ok(bold.includes(term), term);
+  const first = feedback();
+  set(5);
+  assert.equal(feedback(), first);
+  run();
+  assert.match(
+    feedback(),
+    /increased the mass from 3 kg to 5 kg. Net force stayed at 6 N. Acceleration decreased from 2 to 1.2 m\/s². This means its speed increases by 1.2 m\/s every second. Final speed was 2.4 m\/s this time and 4 m\/s last time/,
+  );
+  run();
+  assert.match(feedback(), /Both runs ended at the same speed of 2.4 m\/s/);
+  set(1);
+  run();
+  assert.match(
+    feedback(),
+    /Final speed was 12 m\/s this time and 2.4 m\/s last time/,
+  );
+});
+
+test("net force feedback uses the completed fractional acceleration", (t) => {
+  media.matches = true;
+  t.after(() => {
+    media.matches = false;
+  });
+  const { container, set, run } = experimentPlayer(t);
+  set(3);
+  run();
+  const feedback = container.querySelector('[aria-label="Learn"] [aria-live]');
+  assert.deepEqual(
+    Array.from(feedback.querySelectorAll("p"), (p) => p.textContent),
+    [
+      "The robot has a mass of 2 kg.",
+      "A net force of 3 N pushes it forward.",
+      "Its acceleration is 1.5 m/s². This means its speed increases by 1.5 m/s every second.",
+      "After 2 seconds, its speed is 3 m/s.",
+    ],
+  );
+  set(1);
+  run();
+  assert.match(
+    feedback.textContent,
+    /speed increases by 0.5 m\/s every second/,
+  );
+  assert.match(
+    feedback.textContent,
+    /Final speed was 1 m\/s this time and 3 m\/s last time/,
+  );
 });

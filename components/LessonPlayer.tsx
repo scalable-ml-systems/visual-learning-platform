@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Lesson } from "../lib/lessonSchema";
+import Experiment from "./Experiment";
 import LessonNavigation from "./LessonNavigation";
 import LevelNavigation from "./LevelNavigation";
 import VisualCanvas from "./VisualCanvas";
@@ -54,36 +55,50 @@ export default function LessonPlayer({ lesson }: LessonPlayerProps) {
         }
       />
 
-      {/* Left panel — Instructions */}
-      <section
-        aria-live="polite"
-        aria-atomic="true"
-        className="flex flex-col justify-center gap-4 bg-slate-100 p-5 lg:gap-8 lg:p-10"
-      >
-        <h1 className="text-4xl font-bold text-slate-900">{lesson.title}</h1>
+      {currentStep.visual.scene === "experiment" ? (
+        <Experiment
+          key={`${levelIndex}-${stepIndex}`}
+          visual={currentStep.visual}
+          title={lesson.title}
+          question={currentStep.instruction}
+          instructions={currentStep.prompt}
+          remember={lesson.remember}
+        />
+      ) : (
+        <>
+          {/* Left panel — Instructions */}
+          <section
+            aria-live="polite"
+            aria-atomic="true"
+            className="flex flex-col justify-center gap-4 bg-slate-100 p-5 lg:gap-8 lg:p-10"
+          >
+            <h1 className="text-4xl font-bold text-slate-900">
+              {lesson.title}
+            </h1>
 
-        <p
-          className={
-            currentStep.visual.scene === "car"
-              ? "text-3xl leading-relaxed text-slate-700"
-              : "text-2xl leading-snug text-slate-700 xl:text-3xl"
-          }
-        >
-          {currentStep.instruction}
-        </p>
-        {currentStep.prompt && (
-          <p className="text-xl font-medium text-blue-800">
-            {currentStep.prompt}
-          </p>
-        )}
-      </section>
+            <p
+              className={
+                currentStep.visual.scene === "car"
+                  ? "text-3xl leading-relaxed text-slate-700"
+                  : "text-2xl leading-snug text-slate-700 xl:text-3xl"
+              }
+            >
+              {currentStep.instruction}
+            </p>
+            {currentStep.prompt && (
+              <p className="text-xl font-medium text-blue-800">
+                {currentStep.prompt}
+              </p>
+            )}
+          </section>
 
-      {/* Right panel — Visual */}
-      <VisualCanvas
-        stepKey={`${levelIndex}-${stepIndex}`}
-        visual={currentStep.visual}
-      />
-
+          {/* Right panel — Visual */}
+          <VisualCanvas
+            stepKey={`${levelIndex}-${stepIndex}`}
+            visual={currentStep.visual}
+          />
+        </>
+      )}
       <LessonNavigation
         onPrevious={handlePrevious}
         onNext={handleNext}

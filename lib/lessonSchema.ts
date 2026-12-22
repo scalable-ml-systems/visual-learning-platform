@@ -68,6 +68,39 @@ const activity = z.discriminatedUnion("model", [
 ]);
 export type Activity = z.infer<typeof activity>;
 
+const experimentBase = z.object({
+  scene: z.literal("experiment"),
+  duration: z.literal(2),
+  heading: copy,
+  runLabel: copy,
+  running: copy,
+  gain: copy,
+  same: z.array(copy).min(1),
+  relationship: z.array(copy).min(1),
+  increased: z.array(copy).min(1),
+  decreased: z.array(copy).min(1),
+});
+const experiment = z.discriminatedUnion("variable", [
+  experimentBase.extend({
+    variable: z.literal("netForce"),
+    mass: z.literal(2),
+    minimum: z.literal(0),
+    maximum: z.literal(10),
+    initial: z.number().int().min(0).max(10),
+    zero: copy,
+    push: copy,
+    rest: copy,
+  }),
+  experimentBase.extend({
+    variable: z.literal("mass"),
+    netForce: z.literal(6),
+    minimum: z.literal(1),
+    maximum: z.literal(6),
+    initial: z.number().int().min(1).max(6),
+  }),
+]);
+export type ExperimentConfig = z.infer<typeof experiment>;
+
 const visualSchema = z.discriminatedUnion("scene", [
   carSchema,
   z.object({
@@ -88,7 +121,7 @@ const visualSchema = z.discriminatedUnion("scene", [
 const stepSchema = z.object({
   prompt: z.string().trim().min(1).optional(),
   instruction: z.string().trim().min(1),
-  visual: z.union([visualSchema, activity]),
+  visual: z.union([visualSchema, activity, experiment]),
 });
 
 // 3. Validate learning levels
@@ -98,22 +131,40 @@ const levelSchema = z.object({
 });
 
 // 4. Validate the complete lesson
-export const lessonSchema = z.object({
-  standard: z
-    .object({
-      code: z.string().trim().min(1),
-      jurisdiction: z.string().trim().min(1),
-      framework: z.string().trim().min(1),
-      topic: z.string().trim().min(1),
-    })
-    .optional(),
-  schemaVersion: z.literal(1),
-  id: z.string().trim().min(1),
-  subject: z.enum(["Science", "Math"]),
-  grade: z.number().int().min(1).max(12),
-  title: z.string().trim().min(1),
-  levels: z.array(levelSchema).length(3),
-});
+export const lessonSchema = z
+  .object({
+    remember: z
+      .object({
+        title: copy,
+        force: copy,
+        netForce: copy,
+        mass: copy,
+        acceleration: copy,
+      })
+      .optional(),
+    standard: z
+      .object({
+        code: z.string().trim().min(1),
+        jurisdiction: z.string().trim().min(1),
+        framework: z.string().trim().min(1),
+        topic: z.string().trim().min(1),
+      })
+      .optional(),
+    schemaVersion: z.literal(1),
+    id: z.string().trim().min(1),
+    subject: z.enum(["Science", "Math"]),
+    grade: z.number().int().min(1).max(12),
+    title: z.string().trim().min(1),
+    levels: z.array(levelSchema).length(3),
+  })
+  .refine(
+    (lesson) =>
+      lesson.remember !== undefined ||
+      !lesson.levels.some((level) =>
+        level.steps.some((step) => step.visual.scene === "experiment"),
+      ),
+    { path: ["remember"], message: "Experiments require shared definitions." },
+  );
 
 // 5. Generate TypeScript types from the schema
 export type Lesson = z.infer<typeof lessonSchema>;
