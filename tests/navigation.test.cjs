@@ -8,6 +8,9 @@ media.matches = false;
 window.matchMedia = () => media;
 global.requestAnimationFrame = window.requestAnimationFrame.bind(window);
 global.window = window;
+global.Element = window.Element;
+global.HTMLElement = window.HTMLElement;
+global.SVGElement = window.SVGElement;
 global.document = window.document;
 global.IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -733,4 +736,199 @@ test("one hours slider synchronizes the rental workspace without navigation", (t
     else if (h === 0) assert.match(message, /no hourly charges/);
     else assert.ok(message.includes(`$${2 * h} more`));
   }
+});
+
+function fractionPlayer(t, reduced) {
+  media.matches = reduced;
+  const lesson = require("../.next/tests/lib/loadLesson").loadLesson(
+    "equivalent-fractions",
+  );
+  const container = document.createElement("div");
+  const root = createRoot(container);
+  t.after(() => {
+    act(() => root.unmount());
+    media.matches = false;
+  });
+  act(() => root.render(createElement(LessonPlayer, { lesson })));
+  const slider = container.querySelector("input");
+  const replay = container.querySelector("button");
+  const pizzas = [...container.querySelectorAll("figure svg")];
+  const counts = () =>
+    pizzas.map((svg) => [
+      svg.querySelectorAll("path[data-eaten]").length,
+      svg.querySelectorAll('path[data-eaten="true"]').length,
+    ]);
+  const fractions = () =>
+    Array.from(container.querySelectorAll('[role="math"]'), (node) =>
+      node.getAttribute("aria-label"),
+    );
+  const select = (n) =>
+    act(() => {
+      Object.getOwnPropertyDescriptor(
+        window.HTMLInputElement.prototype,
+        "value",
+      ).set.call(slider, String(n));
+      slider.dispatchEvent(new window.Event("input", { bubbles: true }));
+    });
+  return {
+    container,
+    slider,
+    replay,
+    pizzas,
+    counts,
+    fractions,
+    select,
+    lesson,
+  };
+}
+
+test("pizza sequence divides each whole, highlights slices, reveals fractions and replays", (t) => {
+  const queued = new Map();
+  let id = 0;
+  t.mock.method(window, "setTimeout", (fn) => {
+    queued.set(++id, fn);
+    return id;
+  });
+  t.mock.method(window, "clearTimeout", (key) => queued.delete(key));
+  const {
+    container,
+    slider,
+    replay,
+    pizzas,
+    counts,
+    fractions,
+    select,
+    lesson,
+  } = fractionPlayer(t, false);
+  assert.equal(pizzas.length, 2);
+  assert.equal(
+    pizzas[0].getAttribute("viewBox"),
+    pizzas[1].getAttribute("viewBox"),
+  );
+  assert.equal(
+    pizzas[0].getAttribute("class"),
+    pizzas[1].getAttribute("class"),
+  );
+  assert.equal(container.querySelectorAll("button,input,nav").length, 2);
+  assert.equal(replay.textContent, "Replay");
+  assert.deepEqual(counts(), [
+    [0, 0],
+    [0, 0],
+  ]);
+  for (const expected of [
+    [
+      [4, 0],
+      [0, 0],
+    ],
+    [
+      [4, 0],
+      [8, 0],
+    ],
+    [
+      [4, 2],
+      [8, 0],
+    ],
+    [
+      [4, 2],
+      [8, 4],
+    ],
+    [
+      [4, 2],
+      [8, 4],
+    ],
+  ]) {
+    assert.deepEqual(fractions(), []);
+    const [key, fn] = queued.entries().next().value;
+    queued.delete(key);
+    act(() => fn());
+    assert.deepEqual(counts(), expected);
+  }
+  assert.deepEqual(fractions(), ["2 over 4", "4 over 8"]);
+  assert.ok(container.textContent.includes(lesson.think));
+  assert.ok(!container.textContent.includes(lesson.answer));
+  select(12);
+  assert.equal(container.querySelectorAll(".pizza-cut").length, 12);
+  assert.equal(container.querySelectorAll(".pizza-shaded").length, 6);
+  assert.equal(container.querySelector(".pizza-numerator").textContent, "6");
+  assert.equal(container.querySelector(".pizza-denominator").textContent, "12");
+  click(replay);
+  assert.deepEqual(counts(), [
+    [0, 0],
+    [0, 0],
+  ]);
+  assert.equal(slider.value, "8");
+  assert.deepEqual(fractions(), []);
+  assert.ok(!container.textContent.includes(lesson.answer));
+  select(2);
+  assert.deepEqual(counts(), [
+    [4, 2],
+    [2, 1],
+  ]);
+  assert.equal(queued.size, 0);
+});
+
+test("reduced motion shows the completed story and keeps the original facts across all slider positions", (t) => {
+  const { container, slider, replay, counts, fractions, select, lesson } =
+    fractionPlayer(t, true);
+  assert.deepEqual(
+    [slider.min, slider.max, slider.step, slider.value],
+    ["2", "12", "2", "8"],
+  );
+  assert.deepEqual(fractions(), ["2 over 4", "4 over 8"]);
+  assert.deepEqual(counts(), [
+    [4, 2],
+    [8, 4],
+  ]);
+  assert.equal(container.querySelector("dl"), null);
+  const shaded = () =>
+    container
+      .querySelector('figure:last-child svg path[fill^="url"]')
+      .getAttribute("d");
+  const originalShade = shaded();
+  const original = container.querySelector("table").textContent;
+  assert.match(original, /Total slices48Slices eaten24/);
+  for (const n of lesson.divisions) {
+    select(n);
+    assert.deepEqual(counts(), [
+      [4, 2],
+      [n, n / 2],
+    ]);
+    assert.deepEqual(fractions(), [
+      "2 over 4",
+      `${n / 2} over ${n}`,
+      `${n / 2} over ${n}`,
+      "2 over 4",
+      "4 over 8",
+      "1 over 2",
+    ]);
+    assert.equal(shaded(), originalShade);
+    const explanation = container.querySelector("[aria-live]").textContent;
+    assert.ok(explanation.includes(`${n / 2} of ${n} equal slices`));
+    assert.ok(
+      explanation.includes(
+        n === 8
+          ? lesson.comparison.same
+          : n < 8
+            ? lesson.comparison.fewer
+            : lesson.comparison.more,
+      ),
+    );
+    assert.equal(
+      container.querySelector(
+        ".pizza-cut,.pizza-numerator,.pizza-denominator,.pizza-shaded",
+      ),
+      null,
+    );
+    assert.equal(container.querySelector("table").textContent, original);
+    assert.match(
+      container.textContent,
+      /Alex's pizza has 8 equal slices. He eats 4 slices./,
+    );
+    assert.ok(container.textContent.includes(lesson.answer));
+    assert.equal(container.querySelectorAll("dt").length, 3);
+  }
+  click(replay);
+  assert.deepEqual(fractions(), ["2 over 4", "4 over 8"]);
+  assert.equal(container.querySelector("dl"), null);
+  assert.equal(slider.value, "8");
 });

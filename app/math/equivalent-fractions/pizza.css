@@ -1,0 +1,40 @@
+/* The cuts and denominator appear together, then the shaded parts and numerator. */
+@media (prefers-reduced-motion: no-preference) {
+  .pizza-cut {
+    animation: pizza-draw 420ms ease-out;
+  }
+  .pizza-denominator {
+    animation: pizza-emphasize 520ms ease-out;
+  }
+  .pizza-numerator {
+    animation: pizza-emphasize 520ms 520ms ease-out;
+  }
+  .pizza-shaded {
+    animation: pizza-trace 520ms 520ms ease-out;
+  }
+}
+@keyframes pizza-draw {
+  from {
+    stroke-dashoffset: 1;
+    stroke: #fde68a;
+  }
+  65% {
+    stroke: #fde68a;
+  }
+  to {
+    stroke-dashoffset: 0;
+    stroke: #151d2d;
+  }
+}
+@keyframes pizza-emphasize {
+  40% {
+    transform: scale(1.2);
+    text-shadow: 0 0 10px currentColor;
+  }
+}
+@keyframes pizza-trace {
+  40% {
+    stroke: #a5f3fc;
+    stroke-width: 3;
+  }
+}

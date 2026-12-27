@@ -1,0 +1,68 @@
+{
+  "id": "equivalent-fractions",
+  "schemaVersion": 1,
+  "subject": "Math",
+  "title": "Equivalent Fractions",
+  "learningObjective": "Compare fractions of equal-sized wholes. Explain how different numbers of equal parts can represent the same amount.",
+  "people": [
+    {
+      "name": "Gregory",
+      "numerator": 2,
+      "denominator": 4
+    },
+    {
+      "name": "Alex",
+      "numerator": 4,
+      "denominator": 8
+    }
+  ],
+  "divisions": [2, 4, 6, 8, 10, 12],
+  "opening": "Gregory and Alex each order a pizza of the",
+  "sameSize": "same size",
+  "story": [
+    "{name}'s pizza has ",
+    "{total} equal slices",
+    ". He eats ",
+    "{eaten} slices",
+    "."
+  ],
+  "question": "Who ate more pizza?",
+  "known": "What do we know?",
+  "totalLabel": "Total slices",
+  "eatenLabel": "Slices eaten",
+  "goal": "What are we trying to find?",
+  "task": "Compare the amount of pizza each person ate.",
+  "think": "Alex ate more slices. Did he eat more pizza?",
+  "replay": "Replay",
+  "slider": "Change the number of equal slices.",
+  "explore": "Explore Alex’s pizza",
+  "original": "Original problem",
+  "legend": "Striped area = pizza eaten",
+  "amount": "Eaten",
+  "model": "Model",
+  "comparison": {
+    "fewer": "With fewer cuts, each slice is larger.",
+    "same": "This matches Alex’s original pizza.",
+    "more": "With more cuts, each slice is smaller.",
+    "shaded": "{numerator} of {denominator} equal slices are shaded. The shaded area is still half a pizza.",
+    "single": "{numerator} of {denominator} equal slices is shaded. The shaded area is still half a pizza."
+  },
+  "answer": "Gregory and Alex ate the same amount of pizza. Each ate half a pizza.",
+  "why": "Why?",
+  "reason": "Alex's slices are smaller. He ate twice as many slices, but each slice was half as large.",
+  "remember": "Remember",
+  "definitions": [
+    {
+      "term": "Numerator",
+      "meaning": "The top number tells us how many equal parts we are counting."
+    },
+    {
+      "term": "Denominator",
+      "meaning": "The bottom number tells us how many equal parts make up the whole."
+    },
+    {
+      "term": "Equivalent fractions",
+      "meaning": "Different fractions that represent the same value."
+    }
+  ]
+}

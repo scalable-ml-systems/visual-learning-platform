@@ -98,3 +98,97 @@ test("science lessons remain available without rental parameters", () => {
     assert.equal(lesson.levels.length, 3);
   }
 });
+
+const {
+  simplify,
+  equivalent,
+  repartition,
+  pizzaSlices,
+} = require("../.next/tests/lib/math/fractions");
+test("all allowed partitions cover a full circle and highlight exactly half", () => {
+  const { people, divisions } = loadLesson("equivalent-fractions");
+  assert.deepEqual(divisions, [2, 4, 6, 8, 10, 12]);
+  for (const count of divisions) {
+    const value = repartition(people[1], count);
+    assert.equal(value.numerator, count / 2);
+    assert.ok(equivalent(people[0], value));
+    assert.deepEqual(simplify(value), { numerator: 1, denominator: 2 });
+    const slices = pizzaSlices(value, 116);
+    assert.equal(slices.length, count);
+    assert.equal(new Set(slices.map((s) => s.path)).size, count);
+    assert.equal(slices.filter((s) => s.eaten).length, count / 2);
+    for (const s of slices) {
+      assert.equal(s.angle, (2 * Math.PI) / count);
+      const [, x, y] = s.path.match(/L([^ ]+) ([^ ]+) A/);
+      // Each coordinate is rounded independently to the nearest 0.0001.
+      assert.ok(Math.abs(Math.hypot(x, y) - 116) <= Math.SQRT2 * 0.00005);
+      assert.equal(
+        Number(x),
+        Number((116 * Math.sin(s.index * s.angle)).toFixed(4)) || 0,
+      );
+      assert.equal(
+        Number(y),
+        Number((-116 * Math.cos(s.index * s.angle)).toFixed(4)) || 0,
+      );
+      assert.doesNotMatch(s.path, /\.\d{5}|e-|\b-0 /);
+    }
+  }
+});
+test("fraction validation rejects bad counts, invalid geometry and inconsistent stories", () => {
+  const lesson = loadLesson("equivalent-fractions");
+  const [a, b] = lesson.people;
+  for (const denominator of [
+    0,
+    -2,
+    1.5,
+    Infinity,
+    NaN,
+    "2",
+    Number.MAX_SAFE_INTEGER + 1,
+  ]) {
+    assert.throws(() => simplify({ numerator: 1, denominator }));
+  }
+  for (const numerator of [-1, 1.1, NaN, Infinity])
+    assert.throws(() => simplify({ ...a, numerator }));
+  assert.throws(() => repartition(b, 3));
+  assert.throws(() => pizzaSlices(a, 0));
+  assert.throws(() => pizzaSlices({ ...b, numerator: 9 }, 116));
+  assert.equal(equivalent(a, { numerator: 1, denominator: 3 }), false);
+  assert.equal(
+    lessonSchema.safeParse({ ...lesson, people: [a, { ...b, numerator: 3 }] })
+      .success,
+    false,
+  );
+  assert.equal(
+    lessonSchema.safeParse({ ...lesson, divisions: [2, 4, 6, 7, 10, 12] })
+      .success,
+    false,
+  );
+});
+
+test("malformed story counts return Zod issues before equivalence checks", () => {
+  const lesson = loadLesson("equivalent-fractions");
+  for (const numerator of [-1, 0, 0.5, Number.MAX_VALUE]) {
+    const people = [lesson.people[0], { ...lesson.people[1], numerator }];
+    assert.equal(lessonSchema.safeParse({ ...lesson, people }).success, false);
+  }
+});
+
+test("server-rendered pizza coordinates and transforms use at most four decimal places", () => {
+  const { createElement } = require("react");
+  const { renderToStaticMarkup } = require("react-dom/server");
+  const Pizza = require("../.next/tests/components/math/FractionPizza").default;
+  const html = renderToStaticMarkup(
+    createElement(Pizza, {
+      name: "Alex",
+      value: { numerator: 4, denominator: 8 },
+      divided: true,
+      highlight: true,
+      reduced: true,
+    }),
+  );
+  const attrs = [...html.matchAll(/ (?:cx|cy|transform|d)="([^"]+)"/g)];
+  assert.ok(attrs.length > 300);
+  for (const [, value] of attrs)
+    assert.doesNotMatch(value, /\.\d{5}|\de[+-]\d/);
+});

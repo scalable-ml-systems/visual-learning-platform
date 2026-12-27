@@ -204,9 +204,63 @@ const mathSchema = z.object({
     solution: copy,
   }),
 });
-export const lessonSchema = z.discriminatedUnion("subject", [
+const person = z.object({
+  name: copy,
+  numerator: z.number().int().positive(),
+  denominator: z.number().int().positive(),
+});
+const fractionsSchema = z
+  .object({
+    schemaVersion: z.literal(1),
+    subject: z.literal("Math"),
+    id: z.literal("equivalent-fractions"),
+    people: z.tuple([person, person]),
+    divisions: z.array(z.number().int().min(2).max(12)).length(6),
+    definitions: z.tuple([definition, definition, definition]),
+    title: copy,
+    learningObjective: copy,
+    opening: copy,
+    sameSize: copy,
+    story: z.tuple([z.string(), copy, z.string(), copy, z.string()]),
+    question: copy,
+    known: copy,
+    totalLabel: copy,
+    eatenLabel: copy,
+    goal: copy,
+    task: copy,
+    think: copy,
+    replay: copy,
+    slider: copy,
+    explore: copy,
+    original: copy,
+    legend: copy,
+    amount: copy,
+    model: copy,
+    comparison: z.object({
+      fewer: copy,
+      same: copy,
+      more: copy,
+      shaded: copy,
+      single: copy,
+    }),
+    answer: copy,
+    why: copy,
+    reason: copy,
+    remember: copy,
+  })
+  .refine(
+    ({ people: [a, b], divisions }) =>
+      divisions.every((n, i) => n === 2 * (i + 1)) &&
+      divisions.includes(b.denominator) &&
+      a.denominator === 2 * a.numerator &&
+      b.denominator === 2 * a.denominator &&
+      b.denominator === 2 * b.numerator,
+    "The story requires two halves with twice as many slices for Alex.",
+  );
+export type FractionsLesson = z.infer<typeof fractionsSchema>;
+export const lessonSchema = z.union([
   scienceSchema,
-  mathSchema,
+  z.discriminatedUnion("id", [mathSchema, fractionsSchema]),
 ]);
 export type MathLesson = z.infer<typeof mathSchema>;
 export type ScienceLesson = z.infer<typeof scienceSchema>;
