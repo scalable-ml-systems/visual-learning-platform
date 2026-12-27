@@ -1,7 +1,7 @@
-import type { Lesson } from "../lib/lessonSchema";
+import type { ScienceLesson } from "../lib/lessonSchema";
 
 type LevelNavigationProps = {
-  levels: Lesson["levels"];
+  levels: ScienceLesson["levels"];
   activeLevelIndex: number;
   onSelectLevel: (index: number) => void;
 };

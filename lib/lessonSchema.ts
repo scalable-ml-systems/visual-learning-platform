@@ -101,6 +101,19 @@ const experiment = z.discriminatedUnion("variable", [
 ]);
 export type ExperimentConfig = z.infer<typeof experiment>;
 
+const rentalSchema = z
+  .object({
+    slope: z.number().int().positive().max(100),
+    intercept: z.number().int().positive().max(100),
+    hours: z.number().int().positive().max(100),
+    maximum: z.number().int().positive().max(12),
+  })
+  .refine(
+    ({ hours, maximum }) => hours <= maximum,
+    "Question must be within slider range",
+  );
+export type Rental = z.infer<typeof rentalSchema>;
+
 const visualSchema = z.discriminatedUnion("scene", [
   carSchema,
   z.object({
@@ -131,8 +144,9 @@ const levelSchema = z.object({
 });
 
 // 4. Validate the complete lesson
-export const lessonSchema = z
+const scienceSchema = z
   .object({
+    learningObjective: copy.optional(),
     remember: z
       .object({
         title: copy,
@@ -152,7 +166,7 @@ export const lessonSchema = z
       .optional(),
     schemaVersion: z.literal(1),
     id: z.string().trim().min(1),
-    subject: z.enum(["Science", "Math"]),
+    subject: z.literal("Science"),
     grade: z.number().int().min(1).max(12),
     title: z.string().trim().min(1),
     levels: z.array(levelSchema).length(3),
@@ -165,6 +179,37 @@ export const lessonSchema = z
       ),
     { path: ["remember"], message: "Experiments require shared definitions." },
   );
+
+const definition = z.object({ term: copy, meaning: copy });
+const mathSchema = z.object({
+  schemaVersion: z.literal(1),
+  id: z.literal("linear-functions"),
+  subject: z.literal("Math"),
+  grade: z.literal(8),
+  title: copy,
+  standard: scienceSchema.shape.standard.unwrap(),
+  learningObjective: copy,
+  rental: rentalSchema,
+  problem: copy,
+  question: copy,
+  instruction: copy,
+  rememberTitle: copy,
+  definitions: z.tuple([definition, definition, definition, definition]),
+  feedback: z.object({
+    start: copy,
+    zero: copy,
+    one: copy,
+    many: copy,
+    total: copy,
+    solution: copy,
+  }),
+});
+export const lessonSchema = z.discriminatedUnion("subject", [
+  scienceSchema,
+  mathSchema,
+]);
+export type MathLesson = z.infer<typeof mathSchema>;
+export type ScienceLesson = z.infer<typeof scienceSchema>;
 
 // 5. Generate TypeScript types from the schema
 export type Lesson = z.infer<typeof lessonSchema>;

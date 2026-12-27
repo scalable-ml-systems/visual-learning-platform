@@ -673,3 +673,64 @@ test("net force feedback uses the completed fractional acceleration", (t) => {
     /Final speed was 1 m\/s this time and 3 m\/s last time/,
   );
 });
+
+test("one hours slider synchronizes the rental workspace without navigation", (t) => {
+  const { loadLesson } = require("../.next/tests/lib/loadLesson");
+  const lesson = loadLesson("linear-functions");
+  const container = document.createElement("div");
+  const root = createRoot(container);
+  t.after(() => act(() => root.unmount()));
+  act(() => root.render(createElement(LessonPlayer, { lesson })));
+  assert.equal(container.querySelector("button,nav"), null);
+  assert.equal(container.querySelectorAll("input").length, 1);
+  const slider = container.querySelector('input[type="range"]');
+  assert.deepEqual(
+    [slider.min, slider.max, slider.step, slider.value],
+    ["0", "6", "1", "0"],
+  );
+  assert.doesNotMatch(container.textContent, /\$11/);
+  assert.equal(container.querySelectorAll("dt").length, 4);
+  const plot = container.querySelector('[role="img"]');
+  // CSSOM rounds fractional percentages when serializing inline styles.
+  function checkPercent(actual, expected) {
+    assert.ok(actual.endsWith("%"));
+    assert.ok(Math.abs(Number.parseFloat(actual) - expected) < 0.0001);
+  }
+  const fixed = plot.querySelector("line").outerHTML;
+  for (const h of [0, 1, 2, 3, 4, 5, 6, 0]) {
+    const total = [3, 5, 7, 9, 11, 13, 15][h];
+    act(() => {
+      Object.getOwnPropertyDescriptor(
+        window.HTMLInputElement.prototype,
+        "value",
+      ).set.call(slider, String(h));
+      slider.dispatchEvent(new window.Event("input", { bubbles: true }));
+    });
+    assert.equal(plot.querySelector("line").outerHTML, fixed);
+    assert.ok(
+      plot
+        .getAttribute("aria-label")
+        .includes(`Selected point (${h}, ${total})`),
+    );
+    checkPercent(plot.lastElementChild.style.left, (100 * h) / 6);
+    checkPercent(plot.lastElementChild.style.bottom, (100 * total) / 15);
+    const blocks = container.querySelectorAll("li");
+    assert.equal(blocks.length, h + 1);
+    blocks.forEach((block, i) => {
+      assert.equal(block.textContent, i ? `Hour ${i} $2` : "Starting fee $3");
+      checkPercent(block.style.width, (100 * (i ? 2 : 3)) / 15);
+    });
+    assert.deepEqual(
+      Array.from(
+        container.querySelectorAll('[aria-label="Equation"] p'),
+        (p) => p.textContent,
+      ),
+      ["y = mx + b", "y = 2x + 3", `y = 2 × ${h} + 3`, `y = $${total}`],
+    );
+    const message = container.querySelector("[aria-live]").textContent;
+    assert.ok(message.endsWith(`The total cost is $${total}.`));
+    if (h === 4) assert.match(message, /multiply 4 by \$2 to get \$8/);
+    else if (h === 0) assert.match(message, /no hourly charges/);
+    else assert.ok(message.includes(`$${2 * h} more`));
+  }
+});

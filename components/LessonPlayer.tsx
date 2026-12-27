@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import type { Lesson } from "../lib/lessonSchema";
+import type { Lesson, ScienceLesson } from "../lib/lessonSchema";
 import Experiment from "./Experiment";
 import LessonNavigation from "./LessonNavigation";
 import LevelNavigation from "./LevelNavigation";
+import LinearFunctionScene from "./LinearFunctionScene";
 import VisualCanvas from "./VisualCanvas";
 
 type LessonPlayerProps = {
@@ -12,6 +13,13 @@ type LessonPlayerProps = {
 };
 
 export default function LessonPlayer({ lesson }: LessonPlayerProps) {
+  return lesson.subject === "Math" ? (
+    <LinearFunctionScene lesson={lesson} />
+  ) : (
+    <SciencePlayer lesson={lesson} />
+  );
+}
+function SciencePlayer({ lesson }: { lesson: ScienceLesson }) {
   const [cursor, setCursor] = useState({ levelIndex: 0, stepIndex: 0 });
   const currentLevel = lesson.levels[cursor.levelIndex];
   const currentStep = currentLevel.steps[cursor.stepIndex];

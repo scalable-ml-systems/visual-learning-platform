@@ -1,0 +1,100 @@
+const assert = require("node:assert/strict");
+const { test } = require("node:test");
+const {
+  evaluate,
+  initialValue,
+  generateTable,
+  generatePoints,
+  rateOfChange,
+} = require("../.next/tests/lib/math/linearFunction");
+const { loadLesson } = require("../.next/tests/lib/loadLesson");
+const { lessonSchema } = require("../.next/tests/lib/lessonSchema");
+const model = { slope: 2, intercept: 3 };
+
+test("positive, negative and zero slopes recover the initial value from a nonzero input", () => {
+  for (const slope of [2, -3, 0, 0.5]) {
+    const line = { slope, intercept: -4 };
+    const [a, b] = generatePoints(line, [-2, 4]);
+    assert.equal(evaluate(line, 0), -4);
+    assert.equal(rateOfChange(a, b), slope);
+    assert.equal(initialValue(b, slope), -4);
+  }
+});
+test("table and coordinates agree with the rental equation", () => {
+  assert.deepEqual(generateTable(model, [0, 1, 2]), [
+    { input: 0, output: 3 },
+    { input: 1, output: 5 },
+    { input: 2, output: 7 },
+  ]);
+  assert.deepEqual(generatePoints(model, [0, 1, 2]), [
+    { x: 0, y: 3 },
+    { x: 1, y: 5 },
+    { x: 2, y: 7 },
+  ]);
+  assert.equal(rateOfChange({ x: 2, y: 7 }, { x: 0, y: 3 }), 2);
+  assert.equal(evaluate(model, 4), 11);
+});
+test("invalid numbers, overflow and vertical lines are rejected", () => {
+  for (const bad of [NaN, Infinity, -Infinity, "3", null, undefined]) {
+    assert.throws(() => evaluate(model, bad));
+    assert.throws(() => evaluate({ ...model, slope: bad }, 2));
+    assert.throws(() => generateTable(model, [0, bad]));
+    assert.throws(() => initialValue({ x: 1, y: bad }, 2));
+  }
+  assert.throws(() => evaluate(model, Number.MAX_VALUE));
+  assert.throws(() => generatePoints(model, []));
+  assert.throws(() => rateOfChange({ x: 1, y: 2 }, { x: 1, y: 3 }));
+});
+test("rental snapshot follows the selected hour at every step", () => {
+  const { rentalSnapshot } = require("../.next/tests/lib/math/linearFunction");
+  const { rental } = loadLesson("linear-functions");
+  for (const [hours, total] of [3, 5, 7, 9, 11, 13, 15].entries()) {
+    const data = rentalSnapshot(rental, hours);
+    assert.equal(data.total, total);
+    assert.equal(data.extra, total - 3);
+    assert.deepEqual(data.points[hours], { x: hours, y: total });
+    assert.equal(
+      data.charges.reduce((a, b) => a + b),
+      total,
+    );
+    assert.equal(data.capacity, 15);
+  }
+  for (const invalid of [-1, 1.5, 7, NaN])
+    assert.throws(() => rentalSnapshot(rental, invalid));
+});
+test("math workspace validates the question and slider range", () => {
+  const lesson = loadLesson("linear-functions");
+  assert.equal(lesson.standard.code, "8.F.B.4");
+  assert.equal(lesson.levels, undefined);
+  for (const invalid of [
+    { maximum: 3 },
+    { maximum: 6.5 },
+    { slope: NaN },
+    { hours: 0 },
+    { intercept: -1 },
+  ]) {
+    assert.equal(
+      lessonSchema.safeParse({
+        ...lesson,
+        rental: { ...lesson.rental, ...invalid },
+      }).success,
+      false,
+    );
+  }
+  assert.equal(
+    lessonSchema.safeParse({ ...lesson, rental: undefined }).success,
+    false,
+  );
+  assert.equal(
+    lessonSchema.safeParse({ ...lesson, subject: "Science" }).success,
+    false,
+  );
+});
+test("science lessons remain available without rental parameters", () => {
+  for (const id of ["forces", "forces-and-motion"]) {
+    const lesson = loadLesson(id);
+    assert.equal(lesson.subject, "Science");
+    assert.equal(lesson.rental, undefined);
+    assert.equal(lesson.levels.length, 3);
+  }
+});

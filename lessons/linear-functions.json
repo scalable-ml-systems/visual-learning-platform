@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-functions",
+  "subject": "Math",
+  "grade": 8,
+  "title": "Linear Functions",
+  "standard": {
+    "code": "8.F.B.4",
+    "jurisdiction": "Massachusetts",
+    "framework": "Mathematics",
+    "topic": "Linear Functions"
+  },
+  "learningObjective": "Build a linear function for a bicycle rental. Find and interpret the rate of change and initial value in a table, a graph and an equation.",
+  "rental": {
+    "slope": 2,
+    "intercept": 3,
+    "hours": 4,
+    "maximum": 6
+  },
+  "problem": "A bicycle rental costs ${start} to start. Each hour costs another ${rate}.",
+  "question": "How much will it cost to rent the bicycle for {hours} hours?",
+  "instruction": "Move the slider to change the number of hours. Watch how the total cost changes.",
+  "rememberTitle": "Remember",
+  "definitions": [
+    {
+      "term": "Input (x)",
+      "meaning": "The number of hours."
+    },
+    {
+      "term": "Output (y)",
+      "meaning": "The total rental cost."
+    },
+    {
+      "term": "Slope (m)",
+      "meaning": "How much the cost increases each hour."
+    },
+    {
+      "term": "Y-intercept (b)",
+      "meaning": "The starting cost when the number of hours is zero."
+    }
+  ],
+  "feedback": {
+    "start": "The bicycle costs ${start} to start.",
+    "zero": "There are no hourly charges yet.",
+    "one": "One hour costs ${extra} more.",
+    "many": "{selected} hours cost ${extra} more.",
+    "total": "The total cost is ${total}.",
+    "solution": "For {selected} hours, multiply {selected} by ${rate} to get ${extra}. Add the ${start} starting fee. The total cost is ${total}."
+  }
+}

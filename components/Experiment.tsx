@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
-import type { ExperimentConfig, Lesson } from "../lib/lessonSchema";
+import type { ExperimentConfig, ScienceLesson } from "../lib/lessonSchema";
 import { motionFromRest } from "../lib/motionScience";
 import { ForceArrow, Vehicle } from "./ComparisonScene";
 
@@ -41,7 +41,7 @@ export default function Experiment({
   question: string;
   instructions?: string;
   visual: ExperimentConfig;
-  remember: Lesson["remember"];
+  remember: ScienceLesson["remember"];
 }) {
   const id = useId();
   const [value, setValue] = useState(visual.initial);
