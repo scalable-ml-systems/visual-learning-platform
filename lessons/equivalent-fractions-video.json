@@ -1,0 +1,85 @@
+{
+  "concept": "Compare how much of each pizza was eaten. The size of each slice matters, too.",
+  "beats": [
+    [
+      "Who ate more pizza?",
+      "Gregory and Alex each ordered a pizza of the same size. Who ate more pizza?"
+    ],
+    [
+      "Start with equal wholes.",
+      "Each circle represents one whole pizza. The circles have the same area."
+    ],
+    [
+      "Gregory’s pizza has 4 equal slices.",
+      "Cut Gregory’s pizza into four equal slices. Each slice is one fourth of the pizza."
+    ],
+    [
+      "The denominator counts all equal parts.",
+      "Write four below the fraction bar. This number is the denominator."
+    ],
+    [
+      "Gregory eats 2 slices.",
+      "The striped slices show what Gregory ate. Count them. One, two."
+    ],
+    [
+      "The numerator counts the parts eaten.",
+      "Write two above the bar. The numerator counts the slices Gregory ate. He ate two fourths."
+    ],
+    [
+      "Alex’s pizza has 8 equal slices.",
+      "Now look at Alex’s pizza. It has eight equal slices. Each slice is one eighth."
+    ],
+    [
+      "Write 8 below the bar.",
+      "Eight slices make the whole pizza, so Alex’s denominator is eight."
+    ],
+    [
+      "Alex eats 4 slices.",
+      "Count the striped slices on Alex’s pizza. One, two, three, four."
+    ],
+    [
+      "Write 4 above the bar.",
+      "Alex ate four of the eight equal slices. We write this as four eighths."
+    ],
+    [
+      "Does twice as many slices mean twice as much?",
+      "Alex ate twice as many slices. Look closely at the size of each slice."
+    ],
+    [
+      "Two eighths fit into one fourth.",
+      "Follow the outlined pieces. Two of Alex’s slices cover the same area as one of Gregory’s."
+    ],
+    [
+      "Split each fourth in two.",
+      "Imagine cutting every slice of Gregory’s pizza in half. Watch the striped area."
+    ],
+    [
+      "The total doubles from 4 to 8.",
+      "Four times two gives eight equal slices in the whole pizza."
+    ],
+    [
+      "The striped count doubles from 2 to 4.",
+      "Two times two gives four striped slices. The amount of pizza stayed the same."
+    ],
+    [
+      "Both striped areas match.",
+      "Gregory’s two fourths cover exactly the same area as Alex’s four eighths."
+    ],
+    [
+      "Look past the extra cuts.",
+      "Now remove the smaller dividing lines. How much of each pizza is striped?"
+    ],
+    [
+      "Each person ate one half.",
+      "Each striped region covers one of two equal parts. Each person ate half a pizza."
+    ],
+    [
+      "Equivalent fractions have the same value.",
+      "Two fourths, four eighths, and one half are equivalent fractions. They all name the same amount."
+    ],
+    [
+      "Gregory and Alex ate the same amount.",
+      "Alex ate twice as many slices, but each slice was half as large. They ate the same amount."
+    ]
+  ]
+}

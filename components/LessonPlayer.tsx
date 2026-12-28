@@ -6,6 +6,7 @@ import Experiment from "./Experiment";
 import LessonNavigation from "./LessonNavigation";
 import LevelNavigation from "./LevelNavigation";
 import LinearFunctionScene from "./LinearFunctionScene";
+import AddingFractionsLesson from "./math/AddingFractionsLesson";
 import EquivalentFractionsLesson from "./math/EquivalentFractionsLesson";
 import VisualCanvas from "./VisualCanvas";
 
@@ -14,6 +15,8 @@ type LessonPlayerProps = {
 };
 
 export default function LessonPlayer({ lesson }: LessonPlayerProps) {
+  if (lesson.subject === "Math" && lesson.id === "adding-fractions")
+    return <AddingFractionsLesson lesson={lesson} />;
   if (lesson.subject === "Math" && lesson.id === "equivalent-fractions")
     return <EquivalentFractionsLesson lesson={lesson} />;
   return lesson.subject === "Math" ? (

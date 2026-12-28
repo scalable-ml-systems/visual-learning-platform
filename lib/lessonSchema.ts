@@ -258,9 +258,43 @@ const fractionsSchema = z
     "The story requires two halves with twice as many slices for Alex.",
   );
 export type FractionsLesson = z.infer<typeof fractionsSchema>;
+const additionSchema = z.object({
+  schemaVersion: z.literal(1),
+  subject: z.literal("Math"),
+  id: z.literal("adding-fractions"),
+  title: copy,
+  learningObjective: copy,
+  morning: z.object({ numerator: z.literal(1), denominator: z.literal(2) }),
+  afternoon: z.object({ numerator: z.literal(1), denominator: z.literal(4) }),
+  story: z.tuple([copy, copy, copy]),
+  question: copy,
+  known: copy,
+  labels: z.tuple([copy, copy, copy]),
+  goal: copy,
+  task: copy,
+  operation: copy,
+  why: copy,
+  remember: copy,
+  definitions: z.tuple([definition, definition, definition, definition]),
+  rule: copy,
+  original: copy,
+  explore: copy,
+  replay: copy,
+  slider: copy,
+  steps: z.tuple([copy, copy, copy, copy, copy, copy, copy]),
+  feedback: z.object({
+    none: copy,
+    less: copy,
+    whole: copy,
+    more: copy,
+    oneExtra: copy,
+    twoExtra: copy,
+  }),
+});
+export type AdditionLesson = z.infer<typeof additionSchema>;
 export const lessonSchema = z.union([
   scienceSchema,
-  z.discriminatedUnion("id", [mathSchema, fractionsSchema]),
+  z.discriminatedUnion("id", [mathSchema, fractionsSchema, additionSchema]),
 ]);
 export type MathLesson = z.infer<typeof mathSchema>;
 export type ScienceLesson = z.infer<typeof scienceSchema>;

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "adding-fractions",
+  "subject": "Math",
+  "title": "Adding Fractions with Unlike Denominators",
+  "learningObjective": "Use equivalent fractions to add two amounts of water measured in liters.",
+  "morning": { "numerator": 1, "denominator": 2 },
+  "afternoon": { "numerator": 1, "denominator": 4 },
+  "story": [
+    "Gregory drinks",
+    "liter of water in the morning. He drinks",
+    "liter in the afternoon."
+  ],
+  "question": "How much water did he drink altogether?",
+  "known": "What do we know?",
+  "labels": ["Morning", "Afternoon", "Total"],
+  "goal": "What are we trying to find?",
+  "task": "The total amount of water Gregory drank.",
+  "operation": "Which operation do we need?",
+  "why": "Addition, because we are combining two amounts.",
+  "remember": "Remember",
+  "definitions": [
+    {
+      "term": "Numerator",
+      "meaning": "The number of equal parts being counted."
+    },
+    {
+      "term": "Denominator",
+      "meaning": "The number of equal parts in one whole."
+    },
+    {
+      "term": "Common denominator",
+      "meaning": "A denominator shared by two or more fractions."
+    },
+    {
+      "term": "Unlike denominators",
+      "meaning": "Fractions with different denominators."
+    }
+  ],
+  "rule": "Find a common denominator. Add the numerators. Keep the common denominator.",
+  "original": "Gregory’s water",
+  "explore": "Explore a different afternoon amount",
+  "replay": "Replay",
+  "slider": "Change the afternoon amount.",
+  "steps": [
+    "Each container holds one liter.",
+    "Gregory drinks half a liter in the morning.",
+    "He drinks a quarter of a liter in the afternoon. How can we add halves and quarters?",
+    "Divide the morning liter into four equal parts. The water level stays the same.",
+    "One half equals two quarters. Both fractions now have the same denominator.",
+    "We divide both liters into equal-sized parts. Now we can count the quarters together.",
+    "Two quarters plus one quarter make three quarters. Gregory drank three quarters of a liter altogether."
+  ],
+  "feedback": {
+    "none": "No water was added in the afternoon. The total is still half a liter.",
+    "less": "Add {added} quarter to the {start} morning quarters. That makes {total} quarters of a liter.",
+    "whole": "The {total} quarters fill one whole liter.",
+    "more": "The {total} quarters fill one liter and {extra} more. The total container extends above the one-liter mark.",
+    "oneExtra": "one quarter",
+    "twoExtra": "two quarters"
+  }
+}

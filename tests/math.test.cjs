@@ -192,3 +192,48 @@ test("server-rendered pizza coordinates and transforms use at most four decimal 
   for (const [, value] of attrs)
     assert.doesNotMatch(value, /\.\d{5}|\de[+-]\d/);
 });
+
+test("exact fraction addition preserves common parts and simplifies the result", () => {
+  const {
+    gcd,
+    lcm,
+    addFractions,
+  } = require("../.next/tests/lib/math/fractions");
+  assert.equal(gcd(18, 24), 6);
+  assert.equal(gcd(0, 4), 4);
+  assert.equal(lcm(6, 8), 24);
+  assert.equal(lcm(0, 8), 0);
+  const { morning, afternoon } = loadLesson("adding-fractions");
+  for (const [added, [n, d]] of [
+    [1, 2],
+    [3, 4],
+    [1, 1],
+    [5, 4],
+    [3, 2],
+  ].entries()) {
+    const { left, right, sum, simplified } = addFractions(morning, {
+      ...afternoon,
+      numerator: added,
+    });
+    assert.deepEqual(left, { numerator: 2, denominator: 4 });
+    assert.deepEqual(right, { numerator: added, denominator: 4 });
+    assert.deepEqual(sum, { numerator: 2 + added, denominator: 4 });
+    assert.deepEqual(simplified, { numerator: n, denominator: d });
+  }
+  assert.deepEqual(
+    addFractions(
+      { numerator: 1, denominator: 6 },
+      { numerator: 1, denominator: 8 },
+    ).sum,
+    { numerator: 7, denominator: 24 },
+  );
+  assert.throws(() => gcd(2.5, 4));
+  assert.throws(() => lcm(Number.MAX_SAFE_INTEGER, 2));
+  assert.throws(() => addFractions(morning, { numerator: 1, denominator: 0 }));
+  assert.throws(() =>
+    addFractions(
+      { numerator: Number.MAX_SAFE_INTEGER, denominator: 1 },
+      { numerator: 1, denominator: 1 },
+    ),
+  );
+});

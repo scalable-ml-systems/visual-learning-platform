@@ -932,3 +932,139 @@ test("reduced motion shows the completed story and keeps the original facts acro
   assert.equal(container.querySelector("dl"), null);
   assert.equal(slider.value, "8");
 });
+
+function waterPlayer(t, reduced) {
+  media.matches = reduced;
+  const lesson = require("../.next/tests/lib/loadLesson").loadLesson(
+    "adding-fractions",
+  );
+  const container = document.createElement("div");
+  const root = createRoot(container);
+  t.after(() => {
+    act(() => root.unmount());
+    media.matches = false;
+  });
+  act(() => root.render(createElement(LessonPlayer, { lesson })));
+  const slider = container.querySelector("input");
+  const replay = container.querySelector("button");
+  const vessels = [...container.querySelectorAll("figure svg")];
+  const levels = () =>
+    vessels.map((v) =>
+      Array.from(v.querySelectorAll("[data-water]"), (rect) =>
+        Number(rect.getAttribute("height")),
+      ).reduce((a, b) => a + b, 0),
+    );
+  const live = container.querySelector("[aria-live]");
+  const equation = () =>
+    Array.from(live.querySelectorAll('[role="math"]'), (node) =>
+      node.getAttribute("aria-label"),
+    );
+  function select(n) {
+    act(() => {
+      Object.getOwnPropertyDescriptor(
+        window.HTMLInputElement.prototype,
+        "value",
+      ).set.call(slider, String(n));
+      slider.dispatchEvent(new window.Event("input", { bubbles: true }));
+    });
+  }
+  return {
+    container,
+    lesson,
+    slider,
+    replay,
+    vessels,
+    levels,
+    live,
+    equation,
+    select,
+  };
+}
+
+test("water story synchronizes fills, equal partitions, addition, answer and Replay", (t) => {
+  const queue = new Map();
+  let id = 0;
+  t.mock.method(window, "setTimeout", (fn) => {
+    queue.set(++id, fn);
+    return id;
+  });
+  t.mock.method(window, "clearTimeout", (key) => queue.delete(key));
+  const {
+    container,
+    lesson,
+    slider,
+    replay,
+    vessels,
+    levels,
+    live,
+    equation,
+    select,
+  } = waterPlayer(t, false);
+  assert.equal(container.querySelectorAll("input,button,nav").length, 2);
+  assert.equal(vessels.length, 3);
+  assert.equal(new Set(vessels.map((v) => v.getAttribute("viewBox"))).size, 1);
+  assert.deepEqual(levels(), [0, 0, 0]);
+  const start = ["1 over 2", "1 over 4"];
+  const common = ["2 over 4", "1 over 4"];
+  for (let stage = 1; stage <= 6; stage++) {
+    const [key, fn] = queue.entries().next().value;
+    queue.delete(key);
+    act(() => fn());
+    assert.deepEqual(levels(), [80, stage >= 2 ? 40 : 0, stage >= 5 ? 120 : 0]);
+    assert.equal(
+      vessels[0].querySelectorAll("g[transform]").length,
+      stage >= 3 ? 3 : 1,
+    );
+    assert.equal(live.querySelector("p").textContent, lesson.steps[stage]);
+    assert.deepEqual(
+      equation(),
+      stage < 4
+        ? start
+        : stage === 4
+          ? ["1 over 2", "2 over 4"]
+          : stage === 5
+            ? [...start, ...common]
+            : [...start, ...common, "3 over 4"],
+    );
+  }
+  select(4);
+  click(replay);
+  assert.equal(slider.value, "1");
+  assert.deepEqual(levels(), [0, 0, 0]);
+  assert.equal(queue.size, 1);
+  select(3);
+  assert.equal(queue.size, 0);
+  assert.deepEqual(levels(), [80, 120, 200]);
+});
+
+test("reduced motion and every water slider position keep liters and equations synchronized", (t) => {
+  const { container, slider, replay, vessels, levels, live, equation, select } =
+    waterPlayer(t, true);
+  const original = container.querySelector("section").textContent;
+  assert.deepEqual([slider.min, slider.max, slider.value], ["0", "4", "1"]);
+  assert.deepEqual(levels(), [80, 40, 120]);
+  for (const n of [0, 1, 2, 3, 4, 0]) {
+    select(n);
+    assert.deepEqual(levels(), [80, n * 40, 80 + n * 40]);
+    assert.equal(
+      new Set(vessels.map((v) => v.getAttribute("viewBox"))).size,
+      1,
+    );
+    assert.equal(
+      vessels[2].querySelector("clipPath rect").getAttribute("height"),
+      n > 2 ? "240" : "160",
+    );
+    assert.deepEqual(equation().slice(0, 5), [
+      "1 over 2",
+      `${n} over 4`,
+      "2 over 4",
+      `${n} over 4`,
+      `${n + 2} over 4`,
+    ]);
+    assert.ok(live.querySelector("p").textContent.length > 0);
+    assert.equal(container.querySelector("section").textContent, original);
+  }
+  click(replay);
+  assert.equal(slider.value, "1");
+  assert.deepEqual(levels(), [80, 40, 120]);
+});

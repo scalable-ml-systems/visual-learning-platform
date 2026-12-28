@@ -1,5 +1,23 @@
 export type Fraction = { numerator: number; denominator: number };
 
+export function gcd(a: number, b: number) {
+  if (!Number.isSafeInteger(a) || !Number.isSafeInteger(b))
+    throw new RangeError("Expected safe integers.");
+  a = Math.abs(a);
+  b = Math.abs(b);
+  while (b !== 0) [a, b] = [b, a % b];
+  return a;
+}
+
+export function lcm(a: number, b: number) {
+  const divisor = gcd(a, b);
+  if (a === 0 || b === 0) return 0;
+  const result = Math.abs((a / divisor) * b);
+  if (!Number.isSafeInteger(result))
+    throw new RangeError("Common denominator out of range.");
+  return result;
+}
+
 export function simplify({ numerator, denominator }: Fraction): Fraction {
   if (
     !Number.isSafeInteger(numerator) ||
@@ -10,10 +28,16 @@ export function simplify({ numerator, denominator }: Fraction): Fraction {
     throw new RangeError(
       "Expected a nonnegative numerator and a positive denominator.",
     );
-  let a = numerator,
-    b = denominator;
-  while (b !== 0) [a, b] = [b, a % b];
-  return { numerator: numerator / a, denominator: denominator / a };
+  const divisor = gcd(numerator, denominator);
+  return { numerator: numerator / divisor, denominator: denominator / divisor };
+}
+
+export function addFractions(a: Fraction, b: Fraction) {
+  const denominator = lcm(a.denominator, b.denominator);
+  const left = repartition(a, denominator);
+  const right = repartition(b, denominator);
+  const sum = { numerator: left.numerator + right.numerator, denominator };
+  return { left, right, sum, simplified: simplify(sum) };
 }
 
 export function equivalent(a: Fraction, b: Fraction) {
