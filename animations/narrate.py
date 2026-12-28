@@ -72,6 +72,12 @@ def narrate(lesson, folder):
     cursor = 0
     for i, scene in enumerate(scenes, 1):
         start = cursor
+        # Reserve a one-second lead and distribute remaining time within each scene.
+        budget = scene.get("durationSeconds")
+        if budget:
+            gap = (budget * RATE - sum(map(len, scene["clips"]))) // len(scene["clips"])
+            if gap < RATE:
+                raise ValueError(f"Not enough processing time in scene {i}")
         cursor += RATE
         scene["timing"] = []
         for line, clip in zip(scene["lines"], scene.pop("clips"), strict=True):
@@ -81,6 +87,8 @@ def narrate(lesson, folder):
             cues.append(f"{stamp(cursor)} --> {stamp(end)}\n{line}\n")
             cursor = end + gap
         cursor -= RATE
+        if budget:
+            cursor = start + budget * RATE
         if i == len(scenes):
             cursor = total
         scene["start"] = start / RATE

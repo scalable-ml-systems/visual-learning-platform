@@ -76,3 +76,32 @@ test("approval requires a named person confirming the exact revision", () => {
   assert.equal(approval(record, "a").status, "approved");
   assert.equal(approval(record, "b").status, "draft");
 });
+
+test("physical science uses seven prescribed scene windows and four parent prompts", () => {
+  const lesson = validate("states-of-matter", true);
+  const entry = catalog.find((e) => e.lesson.id === lesson.id);
+  assert.deepEqual(entry.lesson, lesson);
+  assert.equal(lesson.curriculumStandard, "Massachusetts 8.MS-PS1-4");
+  assert.equal(lesson.subject, "Physical Science");
+  assert.equal(lesson.gradeLevel, 8);
+  assert.equal(lesson.reviewQuestions.length, 4);
+  assert.equal(lesson.expectedAnswers.length, 4);
+  const boundaries = [0, 25, 65, 110, 155, 195, 225, 240];
+  assert.equal(entry.timing.length, 7);
+  for (const [i, intervals] of entry.timing.entries()) {
+    assert.equal(intervals.length, lesson.scenes[i].lines.length);
+    assert.equal(intervals[0][0], boundaries[i] + 1);
+    assert.ok(intervals.at(-1)[1] <= boundaries[i + 1]);
+  }
+  const { visualLessonSchema } = require("../lib/visualLessonSchema.ts");
+  const inconsistent = structuredClone(lesson);
+  inconsistent.scenes[2].durationSeconds++;
+  assert.equal(visualLessonSchema.safeParse(inconsistent).success, false);
+  assert.equal(
+    visualLessonSchema.safeParse({
+      ...lesson,
+      expectedAnswers: lesson.expectedAnswers.slice(1),
+    }).success,
+    false,
+  );
+});

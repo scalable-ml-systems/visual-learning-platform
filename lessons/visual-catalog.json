@@ -416,5 +416,417 @@
     "revision": "6eb5f0e3a751cfab4feb658bdb51657caf095b7ea11520e950fdb1d2ec007434",
     "status": "draft",
     "reviewer": null
+  },
+  {
+    "lesson": {
+      "schemaVersion": 1,
+      "id": "states-of-matter",
+      "title": "Three States of Matter",
+      "subject": "Physical Science",
+      "gradeLevel": 8,
+      "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+      "learningObjective": "Understand how adding or removing thermal energy changes the movement and arrangement of particles in solids, liquids and gases.",
+      "concept": {
+        "term": "Ice melts into liquid water.",
+        "meaning": "Liquid water can become water vapor.",
+        "explanation": "The substance remains water. Its physical state changes."
+      },
+      "units": [],
+      "vocabularyHeading": "Remember",
+      "expectedAnswers": [
+        "Its molecules vibrate around fixed positions.",
+        "They leave their fixed positions and move past one another.",
+        "It condenses into liquid water.",
+        "No. It is still a water molecule."
+      ],
+      "importantInformation": [
+        [{ "strong": "What happens when we heat an ice cube?" }]
+      ],
+      "vocabulary": [
+        {
+          "term": "Matter",
+          "meaning": "Anything that has mass and occupies space."
+        },
+        {
+          "term": "Particle",
+          "meaning": "A tiny unit of matter. In this example, each particle represents a water molecule."
+        },
+        { "term": "Solid", "meaning": "Has a definite shape and volume." },
+        {
+          "term": "Liquid",
+          "meaning": "Has a definite volume and takes the shape of its container."
+        },
+        {
+          "term": "Gas",
+          "meaning": "Has no definite shape or volume. It spreads throughout its available space."
+        },
+        {
+          "term": "Thermal energy",
+          "meaning": "Energy associated with the motion and interactions of particles."
+        }
+      ],
+      "reviewQuestions": [
+        "Why does ice keep its shape?",
+        "What happens to water molecules when ice melts?",
+        "What happens when water vapor loses enough thermal energy?",
+        "Is a water molecule different in ice and liquid water?"
+      ],
+      "narration": { "voice": "af_heart", "speed": 0.94 },
+      "scenes": [
+        {
+          "title": "Three States of Matter",
+          "durationSeconds": 25,
+          "storyboard": [
+            {
+              "action": "cube",
+              "visual": "Ice • solid water",
+              "reference": "melt"
+            },
+            {
+              "action": "puddle",
+              "visual": "The ice becomes liquid water.",
+              "reference": "melt"
+            },
+            {
+              "action": "invisible",
+              "visual": "Water vapor is an invisible gas.",
+              "reference": "vapor"
+            },
+            {
+              "action": "inside",
+              "visual": "What changes inside the water?",
+              "reference": "standard"
+            }
+          ],
+          "lines": [
+            "Have you ever watched an ice cube melt?",
+            "Where does the ice go?",
+            "What happens if we keep heating the water?",
+            "Let's look closely at what happens inside."
+          ]
+        },
+        {
+          "title": "SOLID",
+          "durationSeconds": 40,
+          "storyboard": [
+            {
+              "action": "solid",
+              "visual": "Ice is solid water.",
+              "reference": "ice"
+            },
+            {
+              "action": "shape",
+              "visual": "Definite shape and volume",
+              "reference": "provided"
+            },
+            {
+              "action": "zoom",
+              "visual": "Each symbol represents one water molecule.",
+              "reference": "motion"
+            },
+            {
+              "action": "vibrate",
+              "visual": "An open structure with spaces between molecules",
+              "reference": "ice"
+            },
+            {
+              "action": "sites",
+              "visual": "Molecules vibrate around fixed positions.",
+              "reference": "ice"
+            }
+          ],
+          "lines": [
+            "Ice is water in its solid state.",
+            "It has a definite shape and volume.",
+            "Even though the ice looks still, its molecules are moving.",
+            "They vibrate in place.",
+            "They cannot move freely past one another."
+          ]
+        },
+        {
+          "title": "MELTING",
+          "durationSeconds": 45,
+          "storyboard": [
+            {
+              "action": "melt",
+              "visual": "At constant pressure, temperature stays steady as ice melts.",
+              "reference": "melt"
+            },
+            {
+              "action": "slide",
+              "visual": "Near melting, liquid water is denser than ice.",
+              "reference": "melt"
+            },
+            {
+              "action": "pour",
+              "visual": "A different shape",
+              "reference": "provided"
+            },
+            {
+              "action": "volume",
+              "visual": "Same water • Same volume",
+              "reference": "provided"
+            }
+          ],
+          "lines": [
+            "When ice absorbs enough thermal energy, it begins to melt.",
+            "The molecules leave their fixed positions and move past one another.",
+            "Liquid water takes the shape of its container.",
+            "Its volume stays nearly constant."
+          ]
+        },
+        {
+          "title": "VAPORIZATION",
+          "durationSeconds": 45,
+          "storyboard": [
+            {
+              "action": "escape",
+              "visual": "Warmer liquid water evaporates faster.",
+              "reference": "vapor"
+            },
+            {
+              "action": "vapor",
+              "visual": "Water vapor is invisible. Mist is made of liquid droplets.",
+              "reference": "condense"
+            },
+            {
+              "action": "apart",
+              "visual": "The space between molecules increases.",
+              "reference": "standard"
+            },
+            {
+              "action": "travel",
+              "visual": "The molecules stay the same size.",
+              "reference": "standard"
+            },
+            {
+              "action": "spread",
+              "visual": "Gas fills the available space.",
+              "reference": "provided"
+            }
+          ],
+          "lines": [
+            "As liquid water gains thermal energy, more molecules can escape into the air.",
+            "Water in its gas state is called water vapor.",
+            "Gas molecules are much farther apart.",
+            "They move freely in many directions.",
+            "A gas spreads throughout the space available to it."
+          ]
+        },
+        {
+          "title": "Removing thermal energy",
+          "durationSeconds": 40,
+          "storyboard": [
+            {
+              "action": "cool",
+              "visual": "As temperature falls, gas molecules slow down on average.",
+              "reference": "standard"
+            },
+            {
+              "action": "drops",
+              "visual": "Water molecules come closer together.",
+              "reference": "condense"
+            },
+            {
+              "action": "condense",
+              "visual": "Condensation • Gas → Liquid",
+              "reference": "condense"
+            },
+            {
+              "action": "freeze",
+              "visual": "Freezing • Liquid → Solid",
+              "reference": "ice"
+            }
+          ],
+          "lines": [
+            "What happens when we remove thermal energy?",
+            "Water vapor can change back into liquid water.",
+            "This is called condensation.",
+            "When liquid water cools enough, it freezes and becomes solid ice again."
+          ]
+        },
+        {
+          "title": "Water molecule models",
+          "durationSeconds": 30,
+          "storyboard": [
+            {
+              "action": "compare",
+              "visual": "Same molecules in all three states",
+              "reference": "provided"
+            },
+            {
+              "action": "contrast",
+              "visual": "Compare the motion and spacing.",
+              "reference": "standard"
+            }
+          ],
+          "lines": [
+            "All three states contain water molecules.",
+            "What changes is how the molecules move and how they are arranged."
+          ]
+        },
+        {
+          "title": "Three states • One substance",
+          "durationSeconds": 15,
+          "storyboard": [
+            {
+              "action": "recap",
+              "visual": "The substance remains water.",
+              "reference": "provided"
+            }
+          ],
+          "lines": [
+            "Ice, liquid water and water vapor are three physical states of the same substance."
+          ]
+        }
+      ],
+      "animation": { "source": "states_of_matter.py", "scene": "Matter" },
+      "video": "/videos/states-of-matter.mp4",
+      "captions": "/videos/states-of-matter.vtt",
+      "poster": "/videos/states-of-matter.jpg",
+      "durationSeconds": 240
+    },
+    "report": {
+      "curriculum": {
+        "id": "states-of-matter",
+        "subject": "Physical Science",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+        "topic": "Three States of Matter",
+        "learningObjective": "Understand how adding or removing thermal energy changes the movement and arrangement of particles in solids, liquids and gases.",
+        "vocabulary": [
+          {
+            "term": "Matter",
+            "meaning": "Anything that has mass and occupies space."
+          },
+          {
+            "term": "Particle",
+            "meaning": "A tiny unit of matter. In this example, each particle represents a water molecule."
+          },
+          { "term": "Solid", "meaning": "Has a definite shape and volume." },
+          {
+            "term": "Liquid",
+            "meaning": "Has a definite volume and takes the shape of its container."
+          },
+          {
+            "term": "Gas",
+            "meaning": "Has no definite shape or volume. It spreads throughout its available space."
+          },
+          {
+            "term": "Thermal energy",
+            "meaning": "Energy associated with the motion and interactions of particles."
+          }
+        ],
+        "units": [],
+        "references": [
+          {
+            "id": "standard",
+            "source": "Massachusetts Grade 6–8 Science Instructional Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf",
+            "text": "Use a model to connect changes in thermal energy with the state, temperature, motion and relative positions of particles in a pure substance."
+          },
+          {
+            "id": "motion",
+            "source": "ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html",
+            "text": "Water molecules move even when water appears still. A higher temperature corresponds to faster average motion in the liquid."
+          },
+          {
+            "id": "ice",
+            "source": "ACS · Freezing · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html",
+            "text": "Water molecules form an open arrangement in ice. They still vibrate. Near melting, liquid water is denser than ice."
+          },
+          {
+            "id": "melt",
+            "source": "ACS · Melting · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson5.html",
+            "text": "When ice melts, water molecules leave their ordered sites and can move past each other."
+          },
+          {
+            "id": "vapor",
+            "source": "ACS · Evaporation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson2.html",
+            "text": "Molecules can leave the liquid surface. Warming water increases the rate of evaporation under otherwise similar conditions."
+          },
+          {
+            "id": "condense",
+            "source": "ACS · Condensation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson3.html",
+            "text": "Water vapor is invisible. Cooling can bring water molecules together as visible liquid droplets."
+          },
+          {
+            "id": "phase",
+            "source": "OpenStax · Phase Transitions · https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+            "text": "At fixed pressure, pure water stays at its melting or boiling temperature during the corresponding equilibrium phase change."
+          },
+          {
+            "id": "provided",
+            "source": "Supplied Three States of Matter lesson brief · concept and model requirements",
+            "text": "The substance remains water. Its physical state changes. A gas fills its available space. A liquid takes its container’s shape while maintaining nearly the same volume."
+          }
+        ]
+      },
+      "issues": [
+        "Check each scientific claim, condition and unit against the original material. Exact wording alone cannot establish accuracy.",
+        "Check against melt: Have you ever watched an ice cube melt?",
+        "Check against melt: Where does the ice go?",
+        "Check against vapor: What happens if we keep heating the water?",
+        "Check against standard: Let's look closely at what happens inside.",
+        "Check against ice: Ice is water in its solid state.",
+        "Check against provided: It has a definite shape and volume.",
+        "Check against motion: Even though the ice looks still, its molecules are moving.",
+        "Check against ice: They vibrate in place.",
+        "Check against ice: They cannot move freely past one another.",
+        "Check against melt: When ice absorbs enough thermal energy, it begins to melt.",
+        "Check against melt: The molecules leave their fixed positions and move past one another.",
+        "Check against provided: Liquid water takes the shape of its container.",
+        "Check against provided: Its volume stays nearly constant.",
+        "Check against vapor: As liquid water gains thermal energy, more molecules can escape into the air.",
+        "Check against condense: Water in its gas state is called water vapor.",
+        "Check against standard: Gas molecules are much farther apart.",
+        "Check against standard: They move freely in many directions.",
+        "Check against provided: A gas spreads throughout the space available to it.",
+        "Check against standard: What happens when we remove thermal energy?",
+        "Check against condense: Water vapor can change back into liquid water.",
+        "Check against condense: This is called condensation.",
+        "Check against ice: When liquid water cools enough, it freezes and becomes solid ice again.",
+        "Check against provided: All three states contain water molecules.",
+        "Check against standard: What changes is how the molecules move and how they are arranged.",
+        "Check against provided: Ice, liquid water and water vapor are three physical states of the same substance.",
+        "Check supporting material: Liquid water can become water vapor.",
+        "Check supporting material: The substance remains water. Its physical state changes.",
+        "Check supporting material: What happens when we heat an ice cube?",
+        "Check supporting material: Its molecules vibrate around fixed positions.",
+        "Check supporting material: They leave their fixed positions and move past one another.",
+        "Check supporting material: It condenses into liquid water.",
+        "Check supporting material: No. It is still a water molecule."
+      ],
+      "wordCount": 203,
+      "longest": 14
+    },
+    "timing": [
+      [[1, 3.65], [7.3, 9.15], [12.8, 15.65], [19.3, 22.35]],
+      [
+        [26, 28.675],
+        [33.815, 36.54],
+        [41.68, 45.705],
+        [50.845, 52.845],
+        [57.985, 60.86]
+      ],
+      [[66, 70.325], [77.8125, 82.4625], [89.95, 93.3], [100.7875, 103.5125]],
+      [
+        [111, 116.475],
+        [121.84, 125.34],
+        [130.705, 133.805],
+        [139.17, 141.97],
+        [147.335, 150.635]
+      ],
+      [
+        [156, 159.275],
+        [165.71875, 169.34375],
+        [175.7875, 178.1375],
+        [184.58125, 189.55625]
+      ],
+      [[196, 199.125], [210.2375, 214.8875]],
+      [[226, 231.975]]
+    ],
+    "revision": "483f9c28c420037882e3c3f62bf4b19c82bf6a5c591fdec6bb59732d500cb7a8",
+    "status": "draft",
+    "reviewer": null
   }
 ]

@@ -19,7 +19,7 @@ const operands = z.strictObject({
 const wordProblem = z.strictObject({ context: paragraph, question: text });
 export const curriculumSchema = z.strictObject({
   id: slug,
-  subject: z.enum(["Math", "Science"]),
+  subject: z.enum(["Math", "Science", "Physical Science"]),
   gradeLevel: z.int().min(1).max(12),
   curriculumStandard: text,
   topic: text,
@@ -36,14 +36,15 @@ export const visualLessonSchema = z
     schemaVersion: z.literal(1),
     id: slug,
     title: text,
-    subject: z.enum(["Math", "Science"]),
+    subject: z.enum(["Math", "Science", "Physical Science"]),
     gradeLevel: z.number().int().min(1).max(12),
     curriculumStandard: text,
     learningObjective: text,
     concept: definition.extend({ explanation: text }),
     wordProblem: wordProblem.optional(),
     units: z.array(text).optional(),
-    expectedAnswers: z.array(text).length(3).optional(),
+    vocabularyHeading: text.optional(),
+    expectedAnswers: z.array(text).min(3).max(4).optional(),
     calculation: operands
       .extend({
         convertedLeft: fraction,
@@ -62,6 +63,7 @@ export const visualLessonSchema = z
       .array(
         z.strictObject({
           title: text,
+          durationSeconds: z.int().positive().optional(),
           storyboard: z
             .array(
               z.strictObject({
@@ -88,6 +90,27 @@ export const visualLessonSchema = z
     durationSeconds: z.number().int(),
   })
   .superRefine((lesson, ctx) => {
+    if (
+      lesson.scenes.some((s) => s.durationSeconds !== undefined) &&
+      (lesson.scenes.some((s) => !s.durationSeconds) ||
+        lesson.scenes.reduce((n, s) => n + (s.durationSeconds ?? 0), 0) !==
+          lesson.durationSeconds)
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["scenes"],
+        message: "Timed scenes must cover the lesson exactly.",
+      });
+    }
+    if (
+      lesson.expectedAnswers &&
+      lesson.expectedAnswers.length !== lesson.reviewQuestions?.length
+    )
+      ctx.addIssue({
+        code: "custom",
+        path: ["expectedAnswers"],
+        message: "Match each question to one answer.",
+      });
     const migrated =
       lesson.id === "equivalent-fractions" &&
       lesson.subject === "Math" &&

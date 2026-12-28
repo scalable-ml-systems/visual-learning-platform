@@ -1,0 +1,77 @@
+{
+  "id": "states-of-matter",
+  "gradeLevel": 8,
+  "subject": "Physical Science",
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "learningObjective": "Understand how adding or removing thermal energy changes the movement and arrangement of particles in solids, liquids and gases.",
+  "units": [],
+  "vocabulary": [
+    {
+      "term": "Matter",
+      "meaning": "Anything that has mass and occupies space."
+    },
+    {
+      "term": "Particle",
+      "meaning": "A tiny unit of matter. In this example, each particle represents a water molecule."
+    },
+    {
+      "term": "Solid",
+      "meaning": "Has a definite shape and volume."
+    },
+    {
+      "term": "Liquid",
+      "meaning": "Has a definite volume and takes the shape of its container."
+    },
+    {
+      "term": "Gas",
+      "meaning": "Has no definite shape or volume. It spreads throughout its available space."
+    },
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    }
+  ],
+  "topic": "Three States of Matter",
+  "references": [
+    {
+      "id": "standard",
+      "source": "Massachusetts Grade 6–8 Science Instructional Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf",
+      "text": "Use a model to connect changes in thermal energy with the state, temperature, motion and relative positions of particles in a pure substance."
+    },
+    {
+      "id": "motion",
+      "source": "ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html",
+      "text": "Water molecules move even when water appears still. A higher temperature corresponds to faster average motion in the liquid."
+    },
+    {
+      "id": "ice",
+      "source": "ACS · Freezing · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html",
+      "text": "Water molecules form an open arrangement in ice. They still vibrate. Near melting, liquid water is denser than ice."
+    },
+    {
+      "id": "melt",
+      "source": "ACS · Melting · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson5.html",
+      "text": "When ice melts, water molecules leave their ordered sites and can move past each other."
+    },
+    {
+      "id": "vapor",
+      "source": "ACS · Evaporation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson2.html",
+      "text": "Molecules can leave the liquid surface. Warming water increases the rate of evaporation under otherwise similar conditions."
+    },
+    {
+      "id": "condense",
+      "source": "ACS · Condensation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson3.html",
+      "text": "Water vapor is invisible. Cooling can bring water molecules together as visible liquid droplets."
+    },
+    {
+      "id": "phase",
+      "source": "OpenStax · Phase Transitions · https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "text": "At fixed pressure, pure water stays at its melting or boiling temperature during the corresponding equilibrium phase change."
+    },
+    {
+      "id": "provided",
+      "source": "Supplied Three States of Matter lesson brief · concept and model requirements",
+      "text": "The substance remains water. Its physical state changes. A gas fills its available space. A liquid takes its container’s shape while maintaining nearly the same volume."
+    }
+  ]
+}

@@ -33,11 +33,16 @@ export default function VisualLessonPlayer({
   const [review, setReview] = useState(false);
   const [error, setError] = useState("");
   const { wordProblem, concept } = lesson;
+  const compact = lesson.vocabulary.length > 4;
   return (
     <main className="grid min-h-dvh md:grid-cols-[35%_65%]">
       <section
         aria-label="Learn"
-        className="min-w-0 space-y-4 bg-slate-50 p-5 text-lg leading-snug text-slate-900 lg:p-7 lg:text-xl"
+        className={
+          compact
+            ? "min-w-0 space-y-3 bg-slate-50 p-5 text-lg leading-snug text-slate-900 lg:p-6"
+            : "min-w-0 space-y-4 bg-slate-50 p-5 text-lg leading-snug text-slate-900 lg:p-7 lg:text-xl"
+        }
       >
         <h1 className="text-3xl font-bold tracking-tight lg:text-4xl">
           {lesson.title}
@@ -58,17 +63,30 @@ export default function VisualLessonPlayer({
           <p>{concept.meaning}</p>
           <p>{concept.explanation}</p>
         </div>
-        <dl className="space-y-3 border-t border-slate-300 pt-4">
+        {lesson.vocabularyHeading && (
+          <h2 className="border-t border-slate-300 pt-3 text-xl font-bold">
+            {lesson.vocabularyHeading}
+          </h2>
+        )}
+        <dl
+          className={
+            compact ? "space-y-2" : "space-y-3 border-t border-slate-300 pt-4"
+          }
+        >
           {lesson.vocabulary.map(({ term, meaning }, i) => (
             <div key={term}>
               <dt
                 className={
-                  i % 2 ? "font-bold text-amber-800" : "font-bold text-teal-800"
+                  compact
+                    ? "inline font-bold text-teal-800"
+                    : i % 2
+                      ? "font-bold text-amber-800"
+                      : "font-bold text-teal-800"
                 }
               >
                 {term}
-              </dt>
-              <dd>{meaning}</dd>
+              </dt>{" "}
+              <dd className={compact ? "inline" : undefined}>{meaning}</dd>
             </div>
           ))}
         </dl>

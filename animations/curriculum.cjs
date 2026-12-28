@@ -19,15 +19,15 @@ function audit(lesson, input, source) {
   }
   if (lesson.title !== curriculum.topic) throw Error("Topic mismatch");
   if (
-    lesson.reviewQuestions?.length !== 3 ||
-    lesson.expectedAnswers?.length !== 3
+    ![3, 4].includes(lesson.reviewQuestions?.length) ||
+    lesson.expectedAnswers?.length !== lesson.reviewQuestions?.length
   )
-    throw Error("Supply three questions and answers");
+    throw Error("Supply three or four matched questions and answers");
   const refs = new Map(curriculum.references.map((r) => [r.id, r.text]));
   if (refs.size !== curriculum.references.length)
     throw Error("Duplicate reference ID");
   const issues = [];
-  if (lesson.subject === "Science")
+  if (lesson.subject !== "Math")
     issues.push(
       "Check each scientific claim, condition and unit against the original material. Exact wording alone cannot establish accuracy.",
     );
