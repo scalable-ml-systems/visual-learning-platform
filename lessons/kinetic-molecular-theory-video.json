@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "kinetic-molecular-theory",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "learningObjective": "Understand that particles are constantly moving and that temperature is related to their average kinetic energy.",
+  "vocabulary": [
+    {
+      "term": "Kinetic Energy",
+      "meaning": "The energy an object has because of its motion."
+    },
+    {
+      "term": "Temperature",
+      "meaning": "A measure related to the average kinetic energy of the particles in a substance."
+    },
+    {
+      "term": "Thermal Energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    }
+  ],
+  "units": [
+    "°C"
+  ],
+  "title": "Kinetic Molecular Theory",
+  "durationSeconds": 180,
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1.15
+  },
+  "animation": {
+    "source": "kinetic_molecular_theory.py",
+    "scene": "Lesson"
+  },
+  "video": "/videos/kinetic-molecular-theory.mp4",
+  "poster": "/videos/kinetic-molecular-theory.jpg",
+  "captions": "/videos/kinetic-molecular-theory.vtt",
+  "scenes": [
+    {
+      "title": "Two glasses of water",
+      "durationSeconds": 22,
+      "lines": [
+        "Both glasses contain water.",
+        "One is cold, and the other is warm.",
+        "What is different about the molecules inside?"
+      ],
+      "storyboard": [
+        {
+          "action": "equal",
+          "reference": "glasses",
+          "visual": "Compare equal water levels in identical glasses."
+        },
+        {
+          "action": "temperatures",
+          "reference": "glasses",
+          "visual": "Highlight the cold and warm thermometer readings in order."
+        },
+        {
+          "action": "question",
+          "reference": "motion",
+          "visual": "Frame the same region of both glasses for magnification."
+        }
+      ]
+    },
+    {
+      "title": "The molecular world",
+      "durationSeconds": 30,
+      "lines": [
+        "Water is made of tiny molecules.",
+        "These molecules are constantly moving.",
+        "On average, the molecules in warm water move faster than those in cold water."
+      ],
+      "storyboard": [
+        {
+          "action": "zoom",
+          "reference": "motion",
+          "visual": "Magnify both samples together. Each symbol represents one water molecule."
+        },
+        {
+          "action": "moving",
+          "reference": "motion",
+          "visual": "Observe the changing directions and different speeds within each sample."
+        },
+        {
+          "action": "average",
+          "reference": "motion",
+          "visual": "Compare the two groups. Individual speeds overlap."
+        }
+      ]
+    },
+    {
+      "title": "Kinetic energy",
+      "durationSeconds": 30,
+      "lines": [
+        "The energy of motion is called kinetic energy.",
+        "For identical molecules, faster movement means greater kinetic energy."
+      ],
+      "storyboard": [
+        {
+          "action": "track",
+          "reference": "energy",
+          "visual": "Follow one moving molecule in each sample. Arrow length shows speed."
+        },
+        {
+          "action": "energy",
+          "reference": "energy",
+          "visual": "Compare the energy bars for the two highlighted molecules."
+        }
+      ]
+    },
+    {
+      "title": "Adding thermal energy",
+      "durationSeconds": 30,
+      "lines": [
+        "As water absorbs thermal energy, its temperature rises while it remains a liquid.",
+        "Its molecules move faster on average, and their average kinetic energy increases."
+      ],
+      "storyboard": [
+        {
+          "action": "heat",
+          "reference": "standard",
+          "visual": "Heat the left sample from 10°C to 50°C. Hold the right sample at 50°C."
+        },
+        {
+          "action": "increase",
+          "reference": "energy",
+          "visual": "The average energy bar rises together with the thermometer and average speed."
+        }
+      ]
+    },
+    {
+      "title": "Removing thermal energy",
+      "durationSeconds": 30,
+      "lines": [
+        "When water cools, it loses thermal energy.",
+        "Its molecules move more slowly on average.",
+        "Their average kinetic energy decreases."
+      ],
+      "storyboard": [
+        {
+          "action": "cool",
+          "reference": "standard",
+          "visual": "Remove thermal energy from the left sample. Both samples stay liquid."
+        },
+        {
+          "action": "slower",
+          "reference": "motion",
+          "visual": "The left thermometer falls as average speed decreases."
+        },
+        {
+          "action": "decrease",
+          "reference": "energy",
+          "visual": "Watch the left energy bar decrease. The particles continue moving."
+        }
+      ]
+    },
+    {
+      "title": "Compare the two samples",
+      "durationSeconds": 38,
+      "lines": [
+        "Higher temperature means faster average particle motion and greater average kinetic energy.",
+        "Lower temperature means slower average particle motion and lower average kinetic energy."
+      ],
+      "storyboard": [
+        {
+          "action": "higher",
+          "reference": "energy",
+          "visual": "Read the warm-water comparison from temperature to motion to kinetic energy."
+        },
+        {
+          "action": "lower",
+          "reference": "energy",
+          "visual": "Complete the parallel cold-water comparison. Both samples keep moving."
+        }
+      ]
+    }
+  ],
+  "importantInformation": [
+    [
+      {
+        "strong": "Why do molecules move faster in warm water than in cold water?"
+      }
+    ],
+    [
+      "Matter is made of particles."
+    ],
+    [
+      "Particles are constantly moving."
+    ]
+  ],
+  "concept": {
+    "term": "Key concepts",
+    "meaning": "Higher temperature means greater average kinetic energy.",
+    "explanation": "Lower temperature means lower average kinetic energy."
+  },
+  "vocabularyHeading": "Remember",
+  "reviewQuestions": [
+    "Which glass has greater average molecular kinetic energy?",
+    "What happens to molecular motion when water cools?",
+    "What is kinetic energy?",
+    "Do molecules in cold water stop moving?"
+  ],
+  "expectedAnswers": [
+    "The warm water.",
+    "Molecules move more slowly on average.",
+    "Energy associated with motion.",
+    "No. They continue moving."
+  ]
+}

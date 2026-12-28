@@ -1,20 +1,45 @@
 {
-  "id":"kinetic-molecular-theory",
-  "subject":"Physical Science",
-  "gradeLevel":8,
-  "curriculumStandard":"Massachusetts 8.MS-PS1-4",
-  "topic":"Kinetic Molecular Theory",
-  "learningObjective":"Understand that particles are constantly moving and that temperature is related to their average kinetic energy.",
-  "units":["°C"],
-  "vocabulary":[
-    {"term":"Kinetic Energy","meaning":"The energy an object has because of its motion."},
-    {"term":"Temperature","meaning":"A measure related to the average kinetic energy of the particles in a substance."},
-    {"term":"Thermal Energy","meaning":"Energy associated with the motion and interactions of particles."}
+  "id": "kinetic-molecular-theory",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "topic": "Kinetic Molecular Theory",
+  "learningObjective": "Understand that particles are constantly moving and that temperature is related to their average kinetic energy.",
+  "units": ["°C"],
+  "vocabulary": [
+    {
+      "term": "Kinetic Energy",
+      "meaning": "The energy an object has because of its motion."
+    },
+    {
+      "term": "Temperature",
+      "meaning": "A measure related to the average kinetic energy of the particles in a substance."
+    },
+    {
+      "term": "Thermal Energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    }
   ],
-  "references":[
-    {"id":"standard","source":"Massachusetts Science Curriculum Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf","text":"Model how temperature and particle motion change as thermal energy enters or leaves a substance. This lesson focuses on liquid water."},
-    {"id":"motion","source":"ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html","text":"Water molecules move at both temperatures. They move faster on average in warmer water than in colder water."},
-    {"id":"energy","source":"Science Lesson 02 · supplied definitions and narration","text":"For identical molecules, faster movement means greater kinetic energy. Temperature is related to average kinetic energy. Thermal energy involves particle motion and interactions."},
-    {"id":"glasses","source":"Science Lesson 02 · supplied comparison","text":"Two identical glasses hold equal amounts of liquid water at 10°C and 50°C. Neither freezes nor boils."}
+  "references": [
+    {
+      "id": "standard",
+      "source": "Massachusetts Science Curriculum Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf",
+      "text": "Model how temperature and particle motion change as thermal energy enters or leaves a substance. This lesson focuses on liquid water."
+    },
+    {
+      "id": "motion",
+      "source": "ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html",
+      "text": "Water molecules move at both temperatures. They move faster on average in warmer water than in colder water."
+    },
+    {
+      "id": "energy",
+      "source": "Science Lesson 02 · supplied definitions and narration",
+      "text": "For identical molecules, faster movement means greater kinetic energy. Temperature is related to average kinetic energy. Thermal energy involves particle motion and interactions."
+    },
+    {
+      "id": "glasses",
+      "source": "Science Lesson 02 · supplied comparison",
+      "text": "Two identical glasses hold equal amounts of liquid water at 10°C and 50°C. Neither freezes nor boils."
+    }
   ]
 }
