@@ -1,85 +1,140 @@
 {
-  "concept": "Compare how much of each pizza was eaten. The size of each slice matters, too.",
-  "beats": [
+  "schemaVersion": 1,
+  "id": "equivalent-fractions",
+  "subject": "Math",
+  "title": "Equivalent Fractions",
+  "learningObjective": "Compare fractions of equal-sized wholes. Explain how different numbers of equal parts can represent the same amount.",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 4.NF.A.1 (foundational review for Grade 8)",
+  "concept": {
+    "term": "Equivalent fractions",
+    "meaning": "Different fractions that represent the same value.",
+    "explanation": "Compare how much of each pizza was eaten. The size of each slice matters, too."
+  },
+  "wordProblem": {
+    "context": [
+      "Gregory and Alex each order a pizza of the ",
+      {
+        "strong": "same size"
+      },
+      "."
+    ],
+    "question": "Who ate more pizza?"
+  },
+  "importantInformation": [
     [
-      "Who ate more pizza?",
-      "Gregory and Alex each ordered a pizza of the same size. Who ate more pizza?"
+      "Gregory's pizza has ",
+      {
+        "strong": "4 equal slices"
+      },
+      ". He eats ",
+      {
+        "strong": "2 slices"
+      },
+      "."
     ],
     [
-      "Start with equal wholes.",
-      "Each circle represents one whole pizza. The circles have the same area."
-    ],
-    [
-      "Gregory’s pizza has 4 equal slices.",
-      "Cut Gregory’s pizza into four equal slices. Each slice is one fourth of the pizza."
-    ],
-    [
-      "The denominator counts all equal parts.",
-      "Write four below the fraction bar. This number is the denominator."
-    ],
-    [
-      "Gregory eats 2 slices.",
-      "The striped slices show what Gregory ate. Count them. One, two."
-    ],
-    [
-      "The numerator counts the parts eaten.",
-      "Write two above the bar. The numerator counts the slices Gregory ate. He ate two fourths."
-    ],
-    [
-      "Alex’s pizza has 8 equal slices.",
-      "Now look at Alex’s pizza. It has eight equal slices. Each slice is one eighth."
-    ],
-    [
-      "Write 8 below the bar.",
-      "Eight slices make the whole pizza, so Alex’s denominator is eight."
-    ],
-    [
-      "Alex eats 4 slices.",
-      "Count the striped slices on Alex’s pizza. One, two, three, four."
-    ],
-    [
-      "Write 4 above the bar.",
-      "Alex ate four of the eight equal slices. We write this as four eighths."
-    ],
-    [
-      "Does twice as many slices mean twice as much?",
-      "Alex ate twice as many slices. Look closely at the size of each slice."
-    ],
-    [
-      "Two eighths fit into one fourth.",
-      "Follow the outlined pieces. Two of Alex’s slices cover the same area as one of Gregory’s."
-    ],
-    [
-      "Split each fourth in two.",
-      "Imagine cutting every slice of Gregory’s pizza in half. Watch the striped area."
-    ],
-    [
-      "The total doubles from 4 to 8.",
-      "Four times two gives eight equal slices in the whole pizza."
-    ],
-    [
-      "The striped count doubles from 2 to 4.",
-      "Two times two gives four striped slices. The amount of pizza stayed the same."
-    ],
-    [
-      "Both striped areas match.",
-      "Gregory’s two fourths cover exactly the same area as Alex’s four eighths."
-    ],
-    [
-      "Look past the extra cuts.",
-      "Now remove the smaller dividing lines. How much of each pizza is striped?"
-    ],
-    [
-      "Each person ate one half.",
-      "Each striped region covers one of two equal parts. Each person ate half a pizza."
-    ],
-    [
-      "Equivalent fractions have the same value.",
-      "Two fourths, four eighths, and one half are equivalent fractions. They all name the same amount."
-    ],
-    [
-      "Gregory and Alex ate the same amount.",
-      "Alex ate twice as many slices, but each slice was half as large. They ate the same amount."
+      "Alex's pizza has ",
+      {
+        "strong": "8 equal slices"
+      },
+      ". He eats ",
+      {
+        "strong": "4 slices"
+      },
+      "."
     ]
-  ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Numerator",
+      "meaning": "The top number tells us how many equal parts we are counting."
+    },
+    {
+      "term": "Denominator",
+      "meaning": "The bottom number tells us how many equal parts make up the whole."
+    }
+  ],
+  "reviewQuestions": [
+    "Who ate more pizza?",
+    "How can two fourths and four eighths cover the same area?"
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "Two pizzas of the same size",
+      "lines": [
+        "Gregory and Alex each have a pizza of the same size.",
+        "Who eats more pizza?"
+      ]
+    },
+    {
+      "title": "Gregory’s pizza",
+      "lines": [
+        "Gregory's pizza has four equal slices.",
+        "He eats two slices.",
+        "That's two fourths."
+      ]
+    },
+    {
+      "title": "Alex’s pizza",
+      "lines": [
+        "Alex's pizza has eight equal slices.",
+        "He eats four slices.",
+        "That's four eighths."
+      ],
+      "pronunciation": {
+        "eɪtθs": "eɪθs"
+      }
+    },
+    {
+      "title": "Split each fourth in half",
+      "lines": [
+        "Watch what happens when we cut each of Gregory's four slices in half."
+      ]
+    },
+    {
+      "title": "More slices, same area",
+      "lines": [
+        "We now have eight equal slices.",
+        "The amount of pizza eaten stays the same."
+      ]
+    },
+    {
+      "title": "Equivalent fractions",
+      "lines": [
+        "Two fourths and four eighths are equivalent fractions.",
+        "Both represent one half."
+      ],
+      "pronunciation": {
+        "eɪtθs": "eɪθs"
+      }
+    },
+    {
+      "title": "Reading a fraction",
+      "lines": [
+        "The numerator counts the equal parts.",
+        "The denominator tells us how many equal parts make up the whole."
+      ]
+    },
+    {
+      "title": "Who ate more pizza?",
+      "lines": [
+        "Gregory and Alex ate the same amount of pizza.",
+        "Each ate half a pizza."
+      ]
+    }
+  ],
+  "animation": {
+    "source": "equivalent_fractions.py",
+    "scene": "Pizza",
+    "labels": ["Gregory", "Alex"]
+  },
+  "video": "/videos/equivalent-fractions.mp4",
+  "captions": "/videos/equivalent-fractions.vtt",
+  "poster": "/videos/equivalent-fractions.jpg",
+  "durationSeconds": 90
 }

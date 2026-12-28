@@ -1,0 +1,420 @@
+[
+  {
+    "lesson": {
+      "schemaVersion": 1,
+      "id": "adding-fractions",
+      "title": "Adding Fractions with Unlike Denominators",
+      "subject": "Math",
+      "gradeLevel": 8,
+      "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational review for Grade 8)",
+      "learningObjective": "Use equivalent fractions to add two amounts of water measured in liters.",
+      "concept": {
+        "term": "Adding unlike fractions",
+        "meaning": "Find a common denominator. Add the numerators. Keep the common denominator.",
+        "explanation": "Use equal-sized parts of the same whole."
+      },
+      "wordProblem": {
+        "context": [
+          "Gregory drinks ",
+          { "strong": "1/2 liter" },
+          " of water in the morning. He drinks ",
+          { "strong": "1/4 liter" },
+          " in the afternoon."
+        ],
+        "question": "How much water did he drink altogether?"
+      },
+      "units": ["liter"],
+      "expectedAnswers": [
+        "Splitting each half into two equal parts gives two filled quarters. The water level stays the same.",
+        "The parts are still quarters. Four quarters make a whole liter.",
+        "Gregory drank 3/4 liter."
+      ],
+      "calculation": {
+        "left": { "numerator": 1, "denominator": 2 },
+        "right": { "numerator": 1, "denominator": 4 },
+        "unit": "liter",
+        "convertedLeft": { "numerator": 2, "denominator": 4 },
+        "convertedRight": { "numerator": 1, "denominator": 4 },
+        "sum": { "numerator": 3, "denominator": 4 }
+      },
+      "importantInformation": [
+        ["Each container holds one liter."],
+        ["Find the ", { "strong": "total" }, " by combining both amounts."]
+      ],
+      "vocabulary": [
+        {
+          "term": "Numerator",
+          "meaning": "The number of equal parts being counted."
+        },
+        {
+          "term": "Denominator",
+          "meaning": "The number of equal parts in one whole."
+        },
+        {
+          "term": "Common denominator",
+          "meaning": "A denominator shared by two or more fractions."
+        },
+        {
+          "term": "Unlike denominators",
+          "meaning": "Fractions with different denominators."
+        }
+      ],
+      "reviewQuestions": [
+        "Why can we rewrite 1/2 liter as 2/4 liter?",
+        "Why does the denominator stay four?",
+        "How much water did Gregory drink altogether?"
+      ],
+      "narration": { "voice": "af_heart", "speed": 1 },
+      "scenes": [
+        {
+          "title": "How much water altogether?",
+          "storyboard": [
+            {
+              "action": "introduce",
+              "visual": "Show two empty containers labeled Morning and Afternoon.",
+              "reference": "step-1"
+            },
+            {
+              "action": "ask",
+              "visual": "Show a question mark where the total will go.",
+              "reference": "step-1"
+            },
+            {
+              "action": "whole",
+              "visual": "Mark the same one-liter capacity on both containers.",
+              "reference": "step-1"
+            }
+          ],
+          "lines": [
+            "Gregory drinks water in the morning and again in the afternoon.",
+            "How much water did he drink altogether?",
+            "Each container holds one liter."
+          ]
+        },
+        {
+          "title": "Measure the morning water",
+          "storyboard": [
+            {
+              "action": "half",
+              "visual": "Divide the morning liter in half and fill the lower half.",
+              "reference": "step-2"
+            },
+            {
+              "action": "denominator",
+              "visual": "Highlight the two below the fraction bar.",
+              "reference": "step-2"
+            },
+            {
+              "action": "numerator",
+              "visual": "Highlight the one above the bar and the filled part.",
+              "reference": "step-2"
+            }
+          ],
+          "lines": [
+            "Gregory drinks half a liter in the morning.",
+            "The denominator is two because the whole liter has two equal parts.",
+            "The numerator is one because the water fills one of those parts."
+          ]
+        },
+        {
+          "title": "Measure the afternoon water",
+          "storyboard": [
+            {
+              "action": "quarter",
+              "visual": "Partition the afternoon container into fourths and fill one.",
+              "reference": "step-3"
+            },
+            {
+              "action": "four",
+              "visual": "Trace the four equal intervals.",
+              "reference": "step-3"
+            },
+            {
+              "action": "one",
+              "visual": "Connect the numerator to the filled quarter.",
+              "reference": "step-3"
+            }
+          ],
+          "lines": [
+            "In the afternoon, Gregory drinks one quarter of a liter.",
+            "Four equal parts make one whole liter.",
+            "The water fills just one of those parts."
+          ]
+        },
+        {
+          "title": "Unlike denominators",
+          "storyboard": [
+            {
+              "action": "plus",
+              "visual": "Show the plus sign between the measurements.",
+              "reference": "operation"
+            },
+            {
+              "action": "compare",
+              "visual": "Highlight both denominators.",
+              "reference": "operation"
+            },
+            {
+              "action": "sizes",
+              "visual": "Outline the two water levels for comparison.",
+              "reference": "operation"
+            }
+          ],
+          "lines": [
+            "We need addition because we are combining two amounts.",
+            "Look at the denominators, two and four.",
+            "One half is larger than one quarter, so the parts have different sizes."
+          ]
+        },
+        {
+          "title": "Make equal-sized parts",
+          "storyboard": [
+            {
+              "action": "level",
+              "visual": "Mark the top of the morning water.",
+              "reference": "step-4"
+            },
+            {
+              "action": "split",
+              "visual": "Add two new marks to divide the morning liter into quarters.",
+              "reference": "step-4"
+            },
+            {
+              "action": "steady",
+              "visual": "Emphasize the unchanged waterline.",
+              "reference": "step-4"
+            }
+          ],
+          "lines": [
+            "Watch the water level in the morning container.",
+            "Split each half into two equal parts.",
+            "The water level stays the same."
+          ]
+        },
+        {
+          "title": "One half equals two quarters",
+          "storyboard": [
+            {
+              "action": "count",
+              "visual": "Outline the two filled quarters in sequence.",
+              "reference": "step-5"
+            },
+            {
+              "action": "rename",
+              "visual": "Show the equivalent fractions beneath the morning container.",
+              "reference": "step-5"
+            },
+            {
+              "action": "common",
+              "visual": "Show two fourths and one fourth with matching denominators.",
+              "reference": "step-5"
+            }
+          ],
+          "lines": [
+            "Count the quarters filled in the morning container.",
+            "One half equals two quarters.",
+            "Four is our common denominator because both amounts now use quarters."
+          ]
+        },
+        {
+          "title": "Add the numerators",
+          "storyboard": [
+            {
+              "action": "start",
+              "visual": "Copy two blue quarters into the total container.",
+              "reference": "step-6"
+            },
+            {
+              "action": "add",
+              "visual": "Stack one amber quarter above the two blue quarters.",
+              "reference": "step-6"
+            },
+            {
+              "action": "sum",
+              "visual": "Display three fourths below the total.",
+              "reference": "step-6"
+            }
+          ],
+          "lines": [
+            "Start with the two morning quarters.",
+            "Add the one afternoon quarter.",
+            "Two plus one makes three quarters."
+          ]
+        },
+        {
+          "title": "Check the total",
+          "storyboard": [
+            {
+              "action": "keep",
+              "visual": "Highlight all three denominators.",
+              "reference": "step-7"
+            },
+            {
+              "action": "check",
+              "visual": "Mark the half-liter and one-liter levels on the total.",
+              "reference": "step-7"
+            },
+            {
+              "action": "answer",
+              "visual": "Emphasize the total and its liter unit.",
+              "reference": "step-7"
+            }
+          ],
+          "lines": [
+            "The denominator stays four because four quarters still make one liter.",
+            "Three quarters is more than half a liter and less than a full liter.",
+            "Gregory drank three quarters of a liter altogether."
+          ]
+        }
+      ],
+      "animation": {
+        "source": "adding_fractions.py",
+        "scene": "Water",
+        "labels": ["Morning", "Afternoon", "Total"]
+      },
+      "video": "/videos/adding-fractions.mp4",
+      "captions": "/videos/adding-fractions.vtt",
+      "poster": "/videos/adding-fractions.jpg",
+      "durationSeconds": 180
+    },
+    "report": {
+      "curriculum": {
+        "id": "adding-fractions",
+        "subject": "Math",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational review for Grade 8)",
+        "topic": "Adding Fractions with Unlike Denominators",
+        "learningObjective": "Use equivalent fractions to add two amounts of water measured in liters.",
+        "wordProblem": {
+          "context": [
+            "Gregory drinks ",
+            { "strong": "1/2 liter" },
+            " of water in the morning. He drinks ",
+            { "strong": "1/4 liter" },
+            " in the afternoon."
+          ],
+          "question": "How much water did he drink altogether?"
+        },
+        "vocabulary": [
+          {
+            "term": "Numerator",
+            "meaning": "The number of equal parts being counted."
+          },
+          {
+            "term": "Denominator",
+            "meaning": "The number of equal parts in one whole."
+          },
+          {
+            "term": "Common denominator",
+            "meaning": "A denominator shared by two or more fractions."
+          },
+          {
+            "term": "Unlike denominators",
+            "meaning": "Fractions with different denominators."
+          }
+        ],
+        "units": ["liter"],
+        "fractionAddition": {
+          "left": { "numerator": 1, "denominator": 2 },
+          "right": { "numerator": 1, "denominator": 4 },
+          "unit": "liter"
+        },
+        "references": [
+          {
+            "id": "step-1",
+            "source": "lessons/adding-fractions.json",
+            "text": "Each container holds one liter."
+          },
+          {
+            "id": "step-2",
+            "source": "lessons/adding-fractions.json",
+            "text": "Gregory drinks half a liter in the morning."
+          },
+          {
+            "id": "step-3",
+            "source": "lessons/adding-fractions.json",
+            "text": "He drinks a quarter of a liter in the afternoon. How can we add halves and quarters?"
+          },
+          {
+            "id": "step-4",
+            "source": "lessons/adding-fractions.json",
+            "text": "Divide the morning liter into four equal parts. The water level stays the same."
+          },
+          {
+            "id": "step-5",
+            "source": "lessons/adding-fractions.json",
+            "text": "One half equals two quarters. Both fractions now have the same denominator."
+          },
+          {
+            "id": "step-6",
+            "source": "lessons/adding-fractions.json",
+            "text": "We divide both liters into equal-sized parts. Now we can count the quarters together."
+          },
+          {
+            "id": "step-7",
+            "source": "lessons/adding-fractions.json",
+            "text": "Two quarters plus one quarter make three quarters. Gregory drank three quarters of a liter altogether."
+          },
+          {
+            "id": "rule",
+            "source": "lessons/adding-fractions.json",
+            "text": "Find a common denominator. Add the numerators. Keep the common denominator."
+          },
+          {
+            "id": "operation",
+            "source": "lessons/adding-fractions.json",
+            "text": "Addition, because we are combining two amounts."
+          }
+        ]
+      },
+      "issues": [
+        "Check against step-1: Gregory drinks water in the morning and again in the afternoon.",
+        "Check against step-1: How much water did he drink altogether?",
+        "Check against step-2: The denominator is two because the whole liter has two equal parts.",
+        "Check against step-2: The numerator is one because the water fills one of those parts.",
+        "Check against step-3: In the afternoon, Gregory drinks one quarter of a liter.",
+        "Check against step-3: Four equal parts make one whole liter.",
+        "Check against step-3: The water fills just one of those parts.",
+        "Check against operation: We need addition because we are combining two amounts.",
+        "Check against operation: Look at the denominators, two and four.",
+        "Check against operation: One half is larger than one quarter, so the parts have different sizes.",
+        "Check against step-4: Watch the water level in the morning container.",
+        "Check against step-4: Split each half into two equal parts.",
+        "Check against step-4: The water level stays the same.",
+        "Check against step-5: Count the quarters filled in the morning container.",
+        "Check against step-5: One half equals two quarters.",
+        "Check against step-5: Four is our common denominator because both amounts now use quarters.",
+        "Check against step-6: Start with the two morning quarters.",
+        "Check against step-6: Add the one afternoon quarter.",
+        "Check against step-6: Two plus one makes three quarters.",
+        "Check against step-7: The denominator stays four because four quarters still make one liter.",
+        "Check against step-7: Three quarters is more than half a liter and less than a full liter.",
+        "Check against step-7: Gregory drank three quarters of a liter altogether.",
+        "Check supporting material: Use equal-sized parts of the same whole.",
+        "Check supporting material: Find the total by combining both amounts.",
+        "Check supporting material: Splitting each half into two equal parts gives two filled quarters. The water level stays the same.",
+        "Check supporting material: The parts are still quarters. Four quarters make a whole liter.",
+        "Check supporting material: Gregory drank 3/4 liter."
+      ],
+      "wordCount": 204,
+      "longest": 14
+    },
+    "timing": [
+      [[1, 4.925], [9.096875, 11.846875], [16.01875, 18.56875]],
+      [[22.740625, 25.540625], [29.7125, 34.3125], [38.484375, 42.809375]],
+      [[46.98125, 50.75625], [54.928125, 57.878125], [62.05, 64.85]],
+      [[69.021875, 72.646875], [76.81875, 79.56875], [83.740625, 88.540625]],
+      [[92.7125, 95.8875], [100.059375, 102.834375], [107.00625, 109.30625]],
+      [[113.478125, 116.503125], [120.675, 123.05], [127.221875, 132.021875]],
+      [[136.19375, 138.61875], [142.790625, 145.115625], [149.2875, 151.8125]],
+      [
+        [155.984375, 160.584375],
+        [164.75625, 169.13125],
+        [173.303125, 176.828125]
+      ]
+    ],
+    "revision": "6eb5f0e3a751cfab4feb658bdb51657caf095b7ea11520e950fdb1d2ec007434",
+    "status": "draft",
+    "reviewer": null
+  }
+]

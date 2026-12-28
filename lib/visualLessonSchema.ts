@@ -1,0 +1,113 @@
+import { z } from "zod";
+
+const text = z.string().trim().min(1);
+const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const paragraph = z
+  .array(z.union([z.string().min(1), z.strictObject({ strong: text })]))
+  .min(1);
+const definition = z.strictObject({ term: text, meaning: text });
+
+const fraction = z.strictObject({
+  numerator: z.int().nonnegative(),
+  denominator: z.int().positive(),
+});
+const operands = z.strictObject({
+  left: fraction,
+  right: fraction,
+  unit: text,
+});
+const wordProblem = z.strictObject({ context: paragraph, question: text });
+export const curriculumSchema = z.strictObject({
+  id: slug,
+  subject: z.enum(["Math", "Science"]),
+  gradeLevel: z.int().min(1).max(12),
+  curriculumStandard: text,
+  topic: text,
+  learningObjective: text,
+  wordProblem: wordProblem.optional(),
+  vocabulary: z.array(definition).min(1),
+  units: z.array(text),
+  fractionAddition: operands.optional(),
+  references: z.array(z.strictObject({ id: slug, source: text, text })).min(1),
+});
+
+export const visualLessonSchema = z
+  .strictObject({
+    schemaVersion: z.literal(1),
+    id: slug,
+    title: text,
+    subject: z.enum(["Math", "Science"]),
+    gradeLevel: z.number().int().min(1).max(12),
+    curriculumStandard: text,
+    learningObjective: text,
+    concept: definition.extend({ explanation: text }),
+    wordProblem: wordProblem.optional(),
+    units: z.array(text).optional(),
+    expectedAnswers: z.array(text).length(3).optional(),
+    calculation: operands
+      .extend({
+        convertedLeft: fraction,
+        convertedRight: fraction,
+        sum: fraction,
+      })
+      .optional(),
+    importantInformation: z.array(paragraph).min(1),
+    vocabulary: z.array(definition).min(1),
+    reviewQuestions: z.array(text).min(1).optional(),
+    narration: z.strictObject({
+      voice: z.string().regex(/^a[fm]_[a-z0-9]+$/),
+      speed: z.number().min(0.5).max(2),
+    }),
+    scenes: z
+      .array(
+        z.strictObject({
+          title: text,
+          storyboard: z
+            .array(
+              z.strictObject({
+                action: z.string().regex(/^[a-z][a-z0-9_]*$/),
+                visual: text,
+                reference: slug,
+              }),
+            )
+            .min(1)
+            .optional(),
+          pronunciation: z.record(text, text).optional(),
+          lines: z.array(text.regex(/^[^\r\n]+$/)).min(1),
+        }),
+      )
+      .min(1),
+    animation: z.strictObject({
+      source: z.string().regex(/^[a-z][a-z0-9_]*\.py$/),
+      scene: z.string().regex(/^[A-Z][a-zA-Z0-9_]*$/),
+      labels: z.array(text).optional(),
+    }),
+    video: z.string().regex(/^\/videos\/[a-z0-9-]+\.mp4$/),
+    captions: z.string().regex(/^\/videos\/[a-z0-9-]+\.vtt$/),
+    poster: z.string().regex(/^\/videos\/[a-z0-9-]+\.jpg$/),
+    durationSeconds: z.number().int(),
+  })
+  .superRefine((lesson, ctx) => {
+    const migrated =
+      lesson.id === "equivalent-fractions" &&
+      lesson.subject === "Math" &&
+      lesson.durationSeconds === 90;
+    if (
+      !migrated &&
+      (lesson.durationSeconds < 180 || lesson.durationSeconds > 300)
+    )
+      ctx.addIssue({
+        code: "custom",
+        path: ["durationSeconds"],
+        message: "Visual lessons must last 180–300 seconds.",
+      });
+    for (const key of ["video", "captions", "poster"] as const) {
+      if (!lesson[key].startsWith(`/videos/${lesson.id}.`))
+        ctx.addIssue({
+          code: "custom",
+          path: [key],
+          message: "Asset name must match the lesson ID.",
+        });
+    }
+  });
+export type VisualLesson = z.infer<typeof visualLessonSchema>;
