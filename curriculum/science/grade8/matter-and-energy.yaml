@@ -1,0 +1,101 @@
+curriculumId: matter-and-energy-grade8
+subject: Physical Science
+grade: 8
+unit: Matter and Energy
+learningObjectives:
+  - Model how temperature and particle motion change as thermal energy enters or leaves a substance.
+  - Explain heat transfer through conduction, convection, and radiation.
+  - Model atoms and use the periodic table to identify elements.
+standards:
+  - id: 8.MS-PS1-4
+    lessons: [three-states-of-matter, kinetic-molecular-theory, changes-of-state, heating-and-cooling-curves]
+  - id: 7.MS-PS3-6(MA)
+    lessons: [conduction, convection, radiation]
+  - id: 8.MS-PS1-1
+    lessons: [atoms-and-elements]
+references:
+  - id: mass-grade8-guidelines
+    source: https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf
+    title: Massachusetts Science and Technology/Engineering Curriculum Framework (2016)
+    approved: true
+  - id: acs-molecules-motion
+    source: https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html
+    title: ACS Molecules in Motion
+    approved: true
+lessons:
+  - id: three-states-of-matter
+    sequence: 1
+    title: Three States of Matter
+    standard: 8.MS-PS1-4
+    prerequisites: []
+    durationSeconds: 240
+    vocabulary: [matter, particle, solid, liquid, gas, thermal-energy]
+    assessmentQuestions: 4
+  - id: kinetic-molecular-theory
+    sequence: 2
+    title: Kinetic Molecular Theory
+    standard: 8.MS-PS1-4
+    prerequisites: [three-states-of-matter]
+    durationSeconds: 180
+    vocabulary: [kinetic-energy, temperature, thermal-energy]
+    assessmentQuestions: 4
+  - id: changes-of-state
+    sequence: 3
+    title: Changes of State
+    standard: 8.MS-PS1-4
+    prerequisites: [three-states-of-matter, kinetic-molecular-theory]
+    durationSeconds: 240
+    vocabulary: [melting, freezing, vaporization, condensation]
+    assessmentQuestions: 4
+  - id: heating-and-cooling-curves
+    sequence: 4
+    title: Heating and Cooling Curves
+    standard: 8.MS-PS1-4
+    prerequisites: [changes-of-state]
+    durationSeconds: 240
+    vocabulary: [temperature, thermal-energy, phase-change]
+    assessmentQuestions: 4
+  - id: conduction
+    sequence: 5
+    title: Conduction
+    standard: 7.MS-PS3-6(MA)
+    gradeNote: Grade 7 prerequisite reinforcement
+    prerequisites: [kinetic-molecular-theory]
+    durationSeconds: 240
+    vocabulary: [conduction, thermal-energy, temperature]
+    assessmentQuestions: 4
+  - id: convection
+    sequence: 6
+    title: Convection
+    standard: 7.MS-PS3-6(MA)
+    gradeNote: Grade 7 prerequisite reinforcement
+    prerequisites: [conduction]
+    durationSeconds: 240
+    vocabulary: [convection, fluid, thermal-energy]
+    assessmentQuestions: 4
+  - id: radiation
+    sequence: 7
+    title: Radiation
+    standard: 7.MS-PS3-6(MA)
+    gradeNote: Grade 7 prerequisite reinforcement
+    prerequisites: [conduction, convection]
+    durationSeconds: 240
+    vocabulary: [radiation, electromagnetic-wave, thermal-energy]
+    assessmentQuestions: 4
+  - id: atoms-and-elements
+    sequence: 8
+    title: Atoms and Elements
+    standard: 8.MS-PS1-1
+    prerequisites: [kinetic-molecular-theory]
+    durationSeconds: 240
+    vocabulary: [atom, element, molecule, compound]
+    assessmentQuestions: 4
+  - id: periodic-table
+    sequence: 9
+    title: Periodic Table
+    standard: supporting enrichment for 8.MS-PS1-1
+    prerequisites: [atoms-and-elements]
+    durationSeconds: 240
+    vocabulary: [element, atomic-number, periodic-table]
+    assessmentQuestions: 4
+instructionalStyle: concise, grade-appropriate language; one concept per lesson; real-world question; narrated, continuous visual model; generous pauses; no mandatory response; no background music.

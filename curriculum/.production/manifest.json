@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "lessons": {
+    "three-states-of-matter": {
+      "lessonId": "three-states-of-matter",
+      "status": "rendered",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": "/home/nbethala/projects/visual-learning-platform/lessons/states-of-matter-video.json",
+        "catalog": "/home/nbethala/projects/visual-learning-platform/lessons/visual-catalog.json",
+        "video": "/videos/states-of-matter.mp4"
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.631Z"
+    },
+    "kinetic-molecular-theory": {
+      "lessonId": "kinetic-molecular-theory",
+      "status": "rendered",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": "/home/nbethala/projects/visual-learning-platform/lessons/kinetic-molecular-theory-video.json",
+        "catalog": "/home/nbethala/projects/visual-learning-platform/lessons/visual-catalog.json",
+        "video": "/videos/kinetic-molecular-theory.mp4"
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "changes-of-state": {
+      "lessonId": "changes-of-state",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "heating-and-cooling-curves": {
+      "lessonId": "heating-and-cooling-curves",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "conduction": {
+      "lessonId": "conduction",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "convection": {
+      "lessonId": "convection",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "radiation": {
+      "lessonId": "radiation",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "atoms-and-elements": {
+      "lessonId": "atoms-and-elements",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    },
+    "periodic-table": {
+      "lessonId": "periodic-table",
+      "status": "planned",
+      "version": 1,
+      "inputHash": "04f25836c2c28b0834dbcaa3416cbfc33ed18a590d83eca335efb438a3314cc5",
+      "outputPaths": {
+        "specification": null,
+        "catalog": null,
+        "video": null
+      },
+      "validationErrors": [],
+      "lastUpdated": "2026-12-28T22:13:27.632Z"
+    }
+  }
+}

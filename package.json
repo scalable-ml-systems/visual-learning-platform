@@ -8,9 +8,12 @@
     "start": "next start",
     "lint": "biome check",
     "format": "biome format --write",
-    "test": "tsc --ignoreConfig --module node16 --target es2022 --jsx react-jsx --skipLibCheck --rootDir . --outDir .next/tests --resolveJsonModule components/LessonPlayer.tsx components/VisualLessonPlayer.tsx lib/loadLesson.ts app/api/explain/route.ts && node tests/math.test.cjs && node tests/ai.test.cjs && node tests/forces.test.cjs && node tests/navigation.test.cjs && node tests/visual.test.cjs && node tests/production.test.cjs",
+    "test": "tsc --ignoreConfig --module node16 --target es2022 --jsx react-jsx --skipLibCheck --rootDir . --outDir .next/tests --resolveJsonModule components/LessonPlayer.tsx components/VisualLessonPlayer.tsx lib/loadLesson.ts app/api/explain/route.ts && node tests/math.test.cjs && node tests/ai.test.cjs && node tests/forces.test.cjs && node tests/navigation.test.cjs && node tests/visual.test.cjs && node tests/production.test.cjs && node tests/curriculum.test.cjs",
     "visual:build": "bash animations/render.sh",
-    "visual:brief": "node animations/brief.cjs"
+    "visual:brief": "node animations/brief.cjs",
+    "curriculum:validate": "bash scripts/curriculum/run.sh validate",
+    "curriculum:plan": "bash scripts/curriculum/run.sh plan",
+    "curriculum:status": "bash scripts/curriculum/run.sh status"
   },
   "dependencies": {
     "motion": "15.0.3",
