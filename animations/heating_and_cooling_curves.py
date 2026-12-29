@@ -1,6 +1,6 @@
 """Qualitative visual model for Heating and Cooling Curves; diagram is illustrative, not measured data."""
 import numpy as np
-from manim import Arrow, Axes, Circle, Create, Dot, Line, Polygon, Rectangle, Text, Transform, VGroup, WHITE, YELLOW, BLUE, RED, GREEN, config
+from manim import Arrow, Axes, Circle, Create, Dot, DOWN, Line, Polygon, Rectangle, Text, Transform, VGroup, WHITE, YELLOW, BLUE, RED, GREEN, config
 from visual_scene import VisualScene
 
 config.background_color = "#101B31"

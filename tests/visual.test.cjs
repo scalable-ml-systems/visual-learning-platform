@@ -10,7 +10,7 @@ test("migrated visual lesson has matching local media and timed narration", () =
   assert.equal(pizza.durationSeconds, 90);
 });
 
-test("a science lesson can omit word problems and review questions", () => {
+test("lesson duration follows measured narration instead of a fixed range", () => {
   const science = {
     ...pizza,
     id: "motion",
@@ -22,13 +22,32 @@ test("a science lesson can omit word problems and review questions", () => {
     captions: "/videos/motion.vtt",
     poster: "/videos/motion.jpg",
   };
-  for (const durationSeconds of [180, 300])
+  for (const durationSeconds of [75.25, 90, 180, 300, 301])
     visualLessonSchema.parse({ ...science, durationSeconds });
-  for (const durationSeconds of [90, 179, 301])
+  for (const durationSeconds of [0, -1])
     assert.equal(
       visualLessonSchema.safeParse({ ...science, durationSeconds }).success,
       false,
     );
+});
+
+test("shared pacing values support short pauses and line-level classifications", () => {
+  const pacing = require("../animations/pacing.json");
+  assert.deepEqual(pacing.pausesSeconds, {
+    sentence: 0.65,
+    concept: 1.25,
+    definition: 2,
+    question: 3,
+    sceneTransition: 1.5,
+  });
+  const periodic = require("../lessons/periodic-table-video.json");
+  assert.ok(
+    periodic.scenes.every(
+      (scene) => scene.pauseTypes?.length === scene.lines.length,
+    ),
+  );
+  assert.equal(periodic.durationSeconds, 75.25);
+  assert.equal(periodic.narration.speed, 1);
 });
 
 test("rejects empty content, unsafe paths, wrong assets and invalid narration", () => {

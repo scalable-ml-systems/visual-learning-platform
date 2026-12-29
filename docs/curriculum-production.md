@@ -87,6 +87,76 @@ cached audio/video assets for one lesson with the existing M4.4 cache test:
 bash animations/test-build.sh changes-of-state
 ```
 
+## Content review and approval (M4.5.4)
+
+The review workflow uses local JSON files. It does not call an inference API
+and never approves extracted claims automatically.
+
+```sh
+npm run curriculum:claims -- matter-and-energy
+npm run curriculum:review -- matter-and-energy
+npm run curriculum:status -- matter-and-energy
+```
+
+`curriculum:claims` refreshes the source-alignment report and extracts the
+lesson claims into `knowledge/science/matter-and-energy.json`. The JSON Schema
+is in `knowledge/schemas/claim.schema.json`. The append-only human decision
+history and current consolidated report are stored in
+`knowledge/reviews/matter-and-energy.json`.
+
+The initial nine-lesson reconciliation is 2 rendered, 6 authored, 0 pending,
+and 1 needs-review. The content checker found 269 REVIEW occurrences, which
+deduplicate to 260 unique factual claims and 9 repeated occurrences. The 15
+INFO findings are instructional prompts, kept in the extracted review data
+without being treated as scientific claims. This is review-work reuse only;
+the 269 findings are preserved and none are marked verified by extraction.
+Twenty-seven claims currently have source metadata without a valid web URL;
+their recorded evidence and section remain visible, and they stay pending
+until a parent can verify the source.
+
+The review token is configured once as `CURRICULUM_REVIEW_TOKEN` in the
+repository's ignored `.env.local` file. `.env*` is excluded by `.gitignore`.
+If the variable is missing, generate it without printing it to the terminal:
+
+```sh
+printf '\nCURRICULUM_REVIEW_TOKEN=%s\n' "$(openssl rand -hex 32)" >> .env.local
+chmod 600 .env.local
+```
+
+The token uses 32 random bytes encoded as hex, exceeding the 24-character
+minimum. Keep `.env.local` private. Start the app with:
+
+```sh
+npm run dev
+```
+
+On first visit to `/review` in a browser, enter the value from `.env.local`
+once. The server validates the existing token and issues a signed
+`HttpOnly; SameSite=Strict` session cookie with a 30-day lifetime. The server
+validates the cookie against the configured token for every review request;
+it never trusts a client-supplied session flag. HTTPS localhost also receives
+the `Secure` cookie attribute. Later visits restore the session automatically.
+Use **Sign Out** to clear it. Claim decisions remain restricted to same-origin
+loopback requests. The review page displays claim wording, conditions,
+evidence, source section, affected lessons, and draft preview links. Parents
+can approve, reject, or leave claims pending and record notes.
+
+Lesson approval is a separate two-step human action. First record a visual
+review for the current video revision, including visuals, narration, captions,
+and synchronization. Then explicitly approve the lesson. The final action
+requires valid rendered media, no ERROR findings, every associated factual
+claim approved, and that current-revision visual review. It writes the exact
+revision approval to `curriculum/approvals.json`, registers that revision in
+`lessons/visual-catalog.json`, and marks the manifest lesson approved. Only an
+approved catalog entry appears in the learner catalog. A changed claim context
+or evidence hash marks an inherited claim approval STALE and records the
+invalidation in review history.
+
+The history array is append-only: each claim decision, stale invalidation,
+visual review, and final lesson approval records the reviewer, timestamp,
+content version or video revision, prior and new status, and notes. Keep
+`CURRICULUM_REVIEW_TOKEN` private and use the page only on the local machine.
+
 ## Review and approve
 
 Open the draft URL in the batch report and review scientific accuracy,

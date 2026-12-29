@@ -61,7 +61,7 @@
   "scenes": [
     {
       "title": "A chart for elements",
-      "durationSeconds": 48,
+      "pauseTypes": ["sentence", "question", "concept"],
       "lines": [
         "A chemistry chart contains boxes for elements.",
         "How can one box identify an element?",
@@ -87,7 +87,7 @@
     },
     {
       "title": "Find the symbol",
-      "durationSeconds": 48,
+      "pauseTypes": ["definition", "definition", "sentence"],
       "lines": [
         "A cell shows a chemical symbol and element name.",
         "The symbol is a short label for that element.",
@@ -113,7 +113,7 @@
     },
     {
       "title": "Read atomic number",
-      "durationSeconds": 48,
+      "pauseTypes": ["definition", "sentence", "concept"],
       "lines": [
         "The atomic number tells the number of protons.",
         "For oxygen, the atomic number is eight.",
@@ -139,7 +139,7 @@
     },
     {
       "title": "Notice the order",
-      "durationSeconds": 48,
+      "pauseTypes": ["concept", "sentence", "concept"],
       "lines": [
         "The table places elements in increasing atomic number.",
         "Hydrogen is 1, helium is 2, and lithium is 3.",
@@ -165,7 +165,7 @@
     },
     {
       "title": "Use the cell as a guide",
-      "durationSeconds": 48,
+      "pauseTypes": ["concept", "concept", "concept"],
       "lines": [
         "A cell links an element name, symbol, and atomic number.",
         "Atomic number connects the chart to proton count.",
@@ -198,5 +198,5 @@
   "video": "/videos/periodic-table.mp4",
   "captions": "/videos/periodic-table.vtt",
   "poster": "/videos/periodic-table.jpg",
-  "durationSeconds": 240
+  "durationSeconds": 75.25
 }

@@ -23,7 +23,7 @@ const lessonSchema = z
     standard: z.string().min(1),
     gradeNote: z.string().optional(),
     prerequisites: z.array(slug),
-    durationSeconds: z.number().int().min(180).max(300),
+    durationSeconds: z.number().int().positive(),
     vocabulary: z.array(slug).min(1),
     assessmentQuestions: z.literal(4),
   })
@@ -285,6 +285,20 @@ function command(action, id, opts = {}) {
       console.log(
         `${item.id}\t${record?.status || item.status}\t${record?.inputHash || "untracked"}\t${record?.lastUpdated || "not recorded"}`,
       );
+    }
+    const reviewReportPath = path.join(root, "knowledge/reviews", `${id}.json`);
+    if (fs.existsSync(reviewReportPath)) {
+      const reviewReport = JSON.parse(
+        fs.readFileSync(reviewReportPath, "utf8"),
+      ).latestReport;
+      if (reviewReport) {
+        console.log(
+          `CLAIMS\t${reviewReport.claims.uniqueScientificClaims} unique\t${reviewReport.claims.statuses.APPROVED} approved\t${reviewReport.claims.pendingHumanReviews} pending or stale`,
+        );
+        console.log(
+          `LESSON APPROVAL\t${reviewReport.lessonsEligibleForApproval.length} eligible\t${reviewReport.lessonsBlockedFromApproval.length} blocked`,
+        );
+      }
     }
   }
 }

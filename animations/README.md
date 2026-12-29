@@ -38,9 +38,15 @@ Use the existing file as a format example.
    Important information and optional word problem context are arrays of
    text fragments. Use `{"strong":"equal parts"}` for emphasis. Include key
    vocabulary. Optional review questions appear in Learn when paused.
-2. Use 180–300 seconds. Equivalent Fractions retains the learner-requested
-   90-second cut. Write one short spoken sentence per entry in each scene's
-   lines. Set narration.voice and narration.speed in JSON. The default example
+2. Treat 3–5 minutes as a guideline, not a target. Never stretch a lesson to
+   reach a fixed duration. `animations/pacing.json` sets concise sentence,
+   concept, definition, question and scene-transition pauses. A scene may set
+   one `pauseTypes` value per narration line. Measure cached Kokoro clip
+   durations, then end after the final purposeful pause and frame alignment.
+   Learners control pause, replay and speed with the existing player controls.
+   Equivalent Fractions retains its learner-requested 90-second cut. Write one
+   short spoken sentence per entry in each scene's lines. Set narration.voice
+   and narration.speed in JSON. The default example
    uses af_heart at 1.0. Optional pronunciation entries replace phoneme
    sequences for that scene only. Verify speech and caption text separately.
 3. Put a deterministic `class Name(VisualScene):` in the Python file named

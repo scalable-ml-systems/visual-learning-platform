@@ -148,6 +148,38 @@ test("duplicate findings merge lesson associations without losing paths", () => 
   assert.equal(merged[0].lessonAssociations.length, 2);
 });
 
+test("claims with changed supporting excerpts or source sections are not duplicates", () => {
+  const base = {
+    lessonId: "one",
+    claimPath: "concept.meaning",
+    claim: "Particles are in constant motion.",
+    classification: "REVIEW",
+    category: "unreviewed-paraphrase-or-unsupported",
+    referenceId: "source",
+    sourceUrl: "https://example.org/science",
+    sourceSection: "Motion",
+    supportingEvidence: "Molecules move constantly.",
+    sourceApproved: true,
+    reason: "Needs review.",
+  };
+  const grouped = deduplicate([
+    base,
+    { ...base, lessonId: "two", claimPath: "concept.explanation" },
+    {
+      ...base,
+      lessonId: "three",
+      supportingEvidence: "Particles move at all times.",
+    },
+    { ...base, lessonId: "four", sourceSection: "Temperature and motion" },
+  ]);
+  assert.equal(grouped.length, 3);
+  assert.equal(
+    grouped.find((item) => item.supportingEvidence === base.supportingEvidence)
+      .lessonAssociations.length,
+    2,
+  );
+});
+
 test("the unit reevaluation covers all nine lessons", () => {
   assert.equal(lessonIds.length, 9);
   assert.ok(lessonIds.includes("changes-of-state"));

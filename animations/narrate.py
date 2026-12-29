@@ -1,6 +1,7 @@
-"""Generate cached scene WAVs and a sample-accurate timeline with local Kokoro."""
+"""Generate cached scene speech and a narration-driven, frame-aligned timeline."""
 import hashlib
 import json
+import math
 import os
 import wave
 from pathlib import Path
@@ -12,6 +13,14 @@ CACHE = HERE / ".cache"
 RATE = 24000
 MODEL = "kokoro-v1.0.onnx"
 VOICES = "voices-v1.0.bin"
+FRAME_RATE = 16
+DEFAULT_PACING = {
+    "sentence": 0.65,
+    "concept": 1.25,
+    "definition": 2.0,
+    "question": 3.0,
+    "sceneTransition": 1.5,
+}
 
 
 def save(path, samples):
@@ -29,9 +38,14 @@ def narrate(lesson, folder):
     scenes = [dict(scene) for scene in lesson["scenes"]]
     voice = lesson["narration"]["voice"]
     speed = float(lesson["narration"]["speed"])
+    pacing = json.loads((HERE / "pacing.json").read_text())
+    pauses = {**DEFAULT_PACING, **pacing["pausesSeconds"]}
+    frame_rate = int(pacing.get("frameRate", FRAME_RATE))
+    if speed != float(lesson["narration"]["speed"]):
+        raise ValueError("Narration speed must remain the authored Kokoro speed")
     folder.mkdir(exist_ok=True, parents=True)
     engine = None
-    lengths = []
+    peak = 0
     for scene in scenes:
         key = json.dumps([MODEL, VOICES, voice, speed, scene["lines"]])
         pronunciation = scene.get("pronunciation", {})
@@ -59,44 +73,63 @@ def narrate(lesson, folder):
             print("Narration cache hit:", scene["title"])
         with np.load(path) as data:
             scene["clips"] = list(data.values())
-        lengths.extend(map(len, scene["clips"]))
+        peak = max(peak, *(float(np.max(np.abs(clip))) for clip in scene["clips"]))
 
-    # Allocate the remaining time to processing gaps between spoken sentences.
-    total = lesson["durationSeconds"] * RATE
-    gap = (total - sum(lengths)) // len(lengths)
-    if gap < RATE:
-        raise ValueError("Increase durationSeconds to allow at least one second between lines")
-    track = np.zeros(total, dtype=np.int16)
-    peak = max(abs(c).max() for s in scenes for c in s["clips"])
-    cues = ["WEBVTT\n"]
+    track_parts = []
     cursor = 0
-    for i, scene in enumerate(scenes, 1):
-        start = cursor
-        # Reserve a one-second lead and distribute remaining time within each scene.
-        budget = scene.get("durationSeconds")
-        if budget:
-            gap = (budget * RATE - sum(map(len, scene["clips"]))) // len(scene["clips"])
-            if gap < RATE:
-                raise ValueError(f"Not enough processing time in scene {i}")
-        cursor += RATE
-        scene["timing"] = []
-        for line, clip in zip(scene["lines"], scene.pop("clips"), strict=True):
-            end = cursor + len(clip)
-            track[cursor:end] = np.rint(clip * (24576 / peak))
-            scene["timing"].append([cursor / RATE, end / RATE])
-            cues.append(f"{stamp(cursor)} --> {stamp(end)}\n{line}\n")
-            cursor = end + gap
-        cursor -= RATE
-        if budget:
-            cursor = start + budget * RATE
-        if i == len(scenes):
-            cursor = total
-        scene["start"] = start / RATE
-        scene["end"] = cursor / RATE
-        wav = folder / f"scene-{i:02}.wav"
-        save(wav, track[start:cursor])
-        with wave.open(str(wav)) as f:
-            print(wav.name, f"{f.getnframes()/RATE:.3f}s", scene["timing"])
-    save(folder / "voice.wav", track)
-    (folder / "timeline.json").write_text(json.dumps(scenes, indent=2))
+    cues = ["WEBVTT\n"]
+    timeline = []
+    speech_samples = 0
+    for scene_index, scene in enumerate(scenes):
+        scene_start = cursor
+        pause_types = scene.get("pauseTypes", ["sentence"] * len(scene["lines"]))
+        if len(pause_types) != len(scene["lines"]):
+            raise ValueError(f"Scene {scene_index + 1} pauseTypes must match narration lines")
+        timings = []
+        pauses_after = []
+        clips = scene.pop("clips")
+        for line_index, (line, clip, pause_type) in enumerate(
+            zip(scene["lines"], clips, pause_types, strict=True)
+        ):
+            if pause_type not in pauses:
+                raise ValueError(f"Unknown pause type: {pause_type}")
+            clip = np.rint(clip * (24576 / peak)).astype(np.int16)
+            start = cursor
+            track_parts.append(clip)
+            cursor += len(clip)
+            speech_samples += len(clip)
+            timings.append([start / RATE, cursor / RATE])
+            cues.append(f"{stamp(start)} --> {stamp(cursor)}\n{line}\n")
+            is_last_line = line_index == len(scene["lines"]) - 1
+            is_last_scene = scene_index == len(scenes) - 1
+            kind = "sceneTransition" if is_last_line and not is_last_scene else pause_type
+            pause_count = round(pauses[kind] * RATE)
+            pauses_after.append({"type": kind, "durationSeconds": pause_count / RATE})
+            track_parts.append(np.zeros(pause_count, dtype=np.int16))
+            cursor += pause_count
+        scene_end = cursor
+        timeline.append({
+            **{key: value for key, value in scene.items() if key != "durationSeconds"},
+            "timing": timings,
+            "pausesAfter": pauses_after,
+            "start": scene_start / RATE,
+            "end": scene_end / RATE,
+        })
+
+    samples = np.concatenate(track_parts) if track_parts else np.zeros(0, dtype=np.int16)
+    frame_samples = RATE // frame_rate
+    padded_samples = math.ceil(len(samples) / frame_samples) * frame_samples
+    if padded_samples > len(samples):
+        samples = np.pad(samples, (0, padded_samples - len(samples)))
+    duration = padded_samples / RATE
+    lesson["durationSeconds"] = duration
+    (folder / "lesson.json").write_text(json.dumps(lesson, indent=2) + "\n")
+    save(folder / "voice.wav", samples)
+    (folder / "timeline.json").write_text(json.dumps(timeline, indent=2) + "\n")
     (folder / "captions.vtt").write_text("\n".join(cues))
+    for index, scene in enumerate(timeline, 1):
+        start = round(scene["start"] * RATE)
+        end = round(scene["end"] * RATE)
+        save(folder / f"scene-{index:02}.wav", samples[start:end])
+    pause_samples = len(samples) - speech_samples
+    print(f"Pacing: {speech_samples / RATE:.2f}s speech + {pause_samples / RATE:.2f}s pauses = {duration:.2f}s")

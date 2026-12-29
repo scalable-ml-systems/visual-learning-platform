@@ -26,6 +26,9 @@ function keyFor(item) {
     audit.normalizeText(item.claim),
     item.referenceId ?? "",
     item.sourceUrl ?? "",
+    item.sourceSection ?? "",
+    audit.normalizeText(item.supportingEvidence ?? ""),
+    item.sourceApproved === true ? "approved-source" : "unapproved-source",
     item.reason,
   ].join("\u0000");
 }

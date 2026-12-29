@@ -36,7 +36,9 @@ function authorBrief(id) {
   return `Use $lesson-player and animations/README.md. Author a draft from curriculum/${id}.json.
 Keep the supplied objective, standard, terminology, definitions, units and givens.
 Complete lessons/${id}-video.json and animations/${starter.animation.source}.
-Write one concept for 180–300 seconds. Use short sentences, measured pauses,
+Write one concept targeting 3–5 minutes when the content supports it. Use
+measured narration and brief, purposeful pauses. Do not pad to meet a duration
+target. Use short sentences,
 one storyboard action and source ID per narration line, and three optional
 verbal questions with expected answers. Use VisualScene.play_storyboard
 and implement each beat_<action>. Review the source examples in adding-fractions.

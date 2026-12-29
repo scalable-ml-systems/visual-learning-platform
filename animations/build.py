@@ -24,7 +24,7 @@ def build(lesson):
     narrate(lesson, folder)
     animation = lesson["animation"]
     source = HERE / animation["source"]
-    inputs = [source, HERE / "visual_scene.py", Path(__file__), *sorted(HERE.glob("measures.py")), manifest,
+    inputs = [source, HERE / "visual_scene.py", HERE / "pacing.json", Path(__file__), *sorted(HERE.glob("measures.py")), manifest,
               folder / "timeline.json", folder / "voice.wav"]
     fingerprint = [digest(path) for path in inputs]
     video = folder / "final.mp4"

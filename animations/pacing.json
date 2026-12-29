@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "frameRate": 16,
+  "pausesSeconds": {
+    "sentence": 0.65,
+    "concept": 1.25,
+    "definition": 2,
+    "question": 3,
+    "sceneTransition": 1.5
+  }
+}

@@ -47,7 +47,7 @@ Create `lessons/<lesson-id>-video.json` and
 `adding-fractions` and `states-of-matter` lesson examples, and the shared
 `VisualScene` contract:
 
-- Keep the lesson between 180 and 300 seconds. Teach one central concept.
+- Treat 3–5 minutes as a guideline, not a target. Teach one central concept.
 - Start with a familiar real-world question. Explain the visible example
   before introducing an abstract model or notation.
 - Keep Learn content concise for the 35/65 layout. Include the concept,
@@ -59,7 +59,7 @@ Create `lessons/<lesson-id>-video.json` and
   Use `self.lesson`, `self.timeline`, `self.cue`, `self.at`, and `self.until`
   where useful to align transformations with spoken sentences.
 - Use purposeful continuous visuals, large readable labels, stable colors,
-  source-backed representations, and quiet processing gaps. Keep particles
+  source-backed representations, and brief configured processing pauses. Keep particles
   or mathematical quantities consistent where the model requires it. Label
   simplifications as models. Add no decorative motion or music.
 - Include four optional verbal review questions and four expected answers.
@@ -105,6 +105,41 @@ separate review report; do not treat generated text as scientific evidence.
    manifest state, and whether the lesson was rendered. Keep drafts out of
    the approved learner catalog.
 
+## Reusable claims and human approval (M4.5.4)
+
+1. For an existing unit with a content-validation report, run
+   `npm run curriculum:claims -- <unit-id>` to extract factual claims and
+   preserve each lesson and claim-path association. Run
+   `npm run curriculum:review -- <unit-id>` for the consolidated review and
+   lesson-readiness report. Run `npm run curriculum:status -- <unit-id>` to
+   see manifest and claim readiness together.
+2. Treat extracted claims as `PENDING`. Exact text matches, source approval,
+   repeated phrasing, keyword overlap, and generated output never count as a
+   human approval. Reuse approval only when the canonical statement, grade,
+   lesson context, conditions, and source evidence hash are unchanged.
+3. If content, context, or supporting evidence changes, the prior approval
+   becomes `STALE`; do not carry it forward. Deterministic contradictions stay
+   `ERROR`, unsupported or paraphrased facts remain `PENDING`, and rejected
+   claims block lesson approval until their content is corrected and reviewed.
+4. Use `/review` on localhost for claim review. The existing token lives in
+   ignored `.env.local`; validate it at first browser login and use the
+   server-signed 30-day HttpOnly, SameSite cookie afterward. Every review
+   request still requires same-origin loopback authorization and a named human
+   reviewer. Keep the token local. Record evidence, rationale, and notes for
+   every decision. Do not place approval credentials in JSON, lesson content,
+   source files, or the learner interface.
+5. Claim approval is separate from lesson approval. A parent must first
+   review the rendered draft's visuals, narration, captions, and synchronization
+   for its current revision. A second explicit action approves that lesson
+   only after structural/media checks pass, no ERROR remains, and every factual
+   claim used by the lesson has status `APPROVED`. The exact revision is then
+   written through `curriculum/approvals.json` and the existing visual catalog
+   registration path. Never set status `approved` from an authoring command.
+6. Keep the append-only history under `knowledge/reviews/<unit-id>.json`.
+   Do not delete or rewrite historical decisions. After updating any lesson
+   material, rerun claims extraction and review readiness; resolve `STALE`
+   entries before final approval.
+
 ## Invocation examples
 
 Ask Codex with the skill name and unit ID. For example:
@@ -116,7 +151,8 @@ Ask Codex with the skill name and unit ID. For example:
 - Resume: `$curriculum-builder matter-and-energy; resume interrupted authoring, preserve existing files, and finish only missing outputs.`
 - Review: `$curriculum-builder matter-and-energy; review changes-of-state for source support, instructional clarity, storyboard coverage, and schema compatibility. Do not render or approve.`
 
-The lesson selector is conversational input to Codex, not a new CLI. The
-deterministic local commands remain `curriculum:validate`, `curriculum:plan`,
-and `curriculum:status`. Rendering remains the existing
+The lesson selector is conversational input to Codex, not a new authoring CLI.
+The deterministic local commands include `curriculum:validate`,
+`curriculum:plan`, `curriculum:status`, `curriculum:claims`, and
+`curriculum:review`. Rendering remains the existing
 `npm run visual:build -- <lesson-id>` command and is separate from authoring.

@@ -65,4 +65,5 @@ function register(id) {
 }
 module.exports = approvalFor;
 module.exports.registrationFor = registrationFor;
+module.exports.register = register;
 if (require.main === module) register(process.argv[2]);

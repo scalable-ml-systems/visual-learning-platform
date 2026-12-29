@@ -127,6 +127,9 @@ export const visualLessonSchema = z
         z.strictObject({
           title: text,
           durationSeconds: z.int().positive().optional(),
+          pauseTypes: z
+            .array(z.enum(["sentence", "concept", "definition", "question"]))
+            .optional(),
           storyboard: z
             .array(
               z.strictObject({
@@ -150,7 +153,7 @@ export const visualLessonSchema = z
     video: z.string().regex(/^\/videos\/[a-z0-9-]+\.mp4$/),
     captions: z.string().regex(/^\/videos\/[a-z0-9-]+\.vtt$/),
     poster: z.string().regex(/^\/videos\/[a-z0-9-]+\.jpg$/),
-    durationSeconds: z.number().int(),
+    durationSeconds: z.number().positive(),
   })
   .superRefine((lesson, ctx) => {
     if (
@@ -174,19 +177,14 @@ export const visualLessonSchema = z
         path: ["expectedAnswers"],
         message: "Match each question to one answer.",
       });
-    const migrated =
-      lesson.id === "equivalent-fractions" &&
-      lesson.subject === "Math" &&
-      lesson.durationSeconds === 90;
-    if (
-      !migrated &&
-      (lesson.durationSeconds < 180 || lesson.durationSeconds > 300)
-    )
-      ctx.addIssue({
-        code: "custom",
-        path: ["durationSeconds"],
-        message: "Visual lessons must last 180–300 seconds.",
-      });
+    for (const [index, scene] of lesson.scenes.entries()) {
+      if (scene.pauseTypes && scene.pauseTypes.length !== scene.lines.length)
+        ctx.addIssue({
+          code: "custom",
+          path: ["scenes", index, "pauseTypes"],
+          message: "Add one pause type for each narration line.",
+        });
+    }
     for (const key of ["video", "captions", "poster"] as const) {
       if (!lesson[key].startsWith(`/videos/${lesson.id}.`))
         ctx.addIssue({

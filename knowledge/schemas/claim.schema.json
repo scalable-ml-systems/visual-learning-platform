@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visual-learning-platform.local/knowledge/claim.schema.json",
+  "title": "Reusable curriculum knowledge claim",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claimId",
+    "subject",
+    "topic",
+    "gradeRange",
+    "claimType",
+    "sourceFindingClassification",
+    "sourceFindingCategory",
+    "sourceFindingReason",
+    "canonicalStatement",
+    "approvedSimplifiedWording",
+    "conditionsAndLimitations",
+    "lessonContexts",
+    "evidence",
+    "lessonAssociations",
+    "reviewStatus",
+    "reviewer",
+    "reviewDate",
+    "version",
+    "contentHash",
+    "reviewNotes"
+  ],
+  "properties": {
+    "claimId": { "type": "string", "pattern": "^claim-[a-f0-9]{20}$" },
+    "subject": { "type": "string", "minLength": 1 },
+    "topic": { "type": "string", "minLength": 1 },
+    "gradeRange": { "type": "string", "minLength": 1 },
+    "claimType": {
+      "enum": [
+        "definition",
+        "relationship",
+        "physical-law",
+        "numerical-fact",
+        "phase-change-relationship"
+      ]
+    },
+    "sourceFindingClassification": { "enum": ["ERROR", "REVIEW"] },
+    "sourceFindingCategory": { "type": "string", "minLength": 1 },
+    "sourceFindingReason": { "type": "string", "minLength": 1 },
+    "canonicalStatement": { "type": "string", "minLength": 1 },
+    "approvedSimplifiedWording": { "type": "string", "minLength": 1 },
+    "conditionsAndLimitations": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "lessonContexts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lessonId", "topic", "gradeLevel", "curriculumStandard"],
+        "properties": {
+          "lessonId": { "type": "string", "minLength": 1 },
+          "topic": { "type": "string", "minLength": 1 },
+          "gradeLevel": { "type": "integer", "minimum": 1 },
+          "curriculumStandard": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "referenceId",
+        "sourceUrl",
+        "sourceSection",
+        "supportingEvidence",
+        "sourceApproved"
+      ],
+      "properties": {
+        "referenceId": { "type": ["string", "null"] },
+        "sourceUrl": { "type": ["string", "null"], "format": "uri" },
+        "sourceSection": { "type": ["string", "null"] },
+        "supportingEvidence": { "type": ["string", "null"] },
+        "sourceApproved": { "type": "boolean" }
+      }
+    },
+    "lessonAssociations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["lessonId", "claimPath"],
+        "properties": {
+          "lessonId": { "type": "string", "minLength": 1 },
+          "claimPath": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "reviewStatus": { "enum": ["APPROVED", "PENDING", "REJECTED", "STALE"] },
+    "reviewer": { "type": ["string", "null"] },
+    "reviewDate": { "type": ["string", "null"], "format": "date-time" },
+    "version": { "type": "integer", "minimum": 1 },
+    "contentHash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "reviewNotes": { "type": "string" }
+  }
+}
