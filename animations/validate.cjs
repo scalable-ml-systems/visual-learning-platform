@@ -15,9 +15,9 @@ function validate(id, published = false) {
   if (!source.includes(`class ${lesson.animation.scene}(VisualScene):`))
     throw Error("Missing Manim scene");
   if (id !== "equivalent-fractions") {
-    const { issues } = auditLesson(lesson, source);
+    const { summary } = auditLesson(lesson, source);
     console.error(
-      `Draft review: ${issues.length} items require human attention.`,
+      `Content audit: ${summary.ERROR} error(s), ${summary.REVIEW} review item(s), ${summary.INFO} info item(s).`,
     );
   }
   if (published) {

@@ -106,13 +106,19 @@ function upsertLessonRecord(
       ? detectedStatus
       : previous.status;
   manifest.lessons[id] = {
+    ...(previous ?? {}),
     lessonId: id,
     status,
     version: previous
       ? previous.version + (previous.inputHash === inputHash ? 0 : 1)
       : 1,
     inputHash,
-    outputPaths,
+    ...(previous?.renderInputHash
+      ? { renderInputHash: previous.renderInputHash }
+      : {}),
+    outputPaths: previous?.outputPaths
+      ? { ...previous.outputPaths, ...outputPaths }
+      : outputPaths,
     validationErrors,
     lastUpdated: now,
   };

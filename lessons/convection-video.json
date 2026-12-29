@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "convection",
+  "title": "Convection",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+  "learningObjective": "Explain how convection transfers thermal energy through the circulation of a fluid.",
+  "wordProblem": {
+    "context": ["Why does water circulate when a pot is heated from below?"],
+    "question": "Why does water circulate when a pot is heated from below?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Convection",
+    "meaning": "Energy transfer by movement of a fluid.",
+    "explanation": "A fluid warmed from below can rise while cooler, denser fluid sinks. This circulation moves thermal energy through the fluid."
+  },
+  "importantInformation": [
+    ["Liquids and gases are fluids because they can flow."],
+    [
+      "In this model, fluid warmed near the bottom becomes less dense and rises relative to cooler fluid."
+    ],
+    [
+      "Cooler, denser fluid sinks, helping form a circulating convection current."
+    ],
+    ["The arrows show a simplified pattern; they are not measured flow paths."]
+  ],
+  "vocabulary": [
+    {
+      "term": "Convection",
+      "meaning": "Thermal energy transfer through the movement of a fluid."
+    },
+    {
+      "term": "Fluid",
+      "meaning": "A substance that can flow, such as a liquid or gas."
+    },
+    {
+      "term": "Density",
+      "meaning": "How much mass is in a given volume."
+    },
+    {
+      "term": "Convection current",
+      "meaning": "A circulating pattern of fluid movement caused by temperature and density differences."
+    }
+  ],
+  "reviewQuestions": [
+    "What is a fluid?",
+    "In this example, what happens to warm fluid?",
+    "What happens to cooler, denser fluid?",
+    "How does convection transfer thermal energy?"
+  ],
+  "expectedAnswers": [
+    "A substance that can flow, such as a liquid or gas.",
+    "It rises relative to the cooler surrounding fluid.",
+    "It sinks, helping the circulation continue.",
+    "Through the movement and circulation of a fluid."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "A pot on the stove",
+      "durationSeconds": 48,
+      "lines": [
+        "A pot of water is warmed from below.",
+        "What happens to the water near the heat source?",
+        "Water is a fluid, so it can move through the pot."
+      ],
+      "storyboard": [
+        {
+          "action": "pot",
+          "visual": "Show a pot of water above a burner.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "question",
+          "visual": "Pause with the lower water region highlighted.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "fluid",
+          "visual": "Label water as a fluid that can flow.",
+          "reference": "noaa-convection"
+        }
+      ]
+    },
+    {
+      "title": "Warm fluid rises",
+      "durationSeconds": 48,
+      "lines": [
+        "Fluid near the bottom warms and becomes less dense.",
+        "The warmer fluid rises through the surrounding water.",
+        "Show the upward part of a convection current."
+      ],
+      "storyboard": [
+        {
+          "action": "warm",
+          "visual": "Highlight the lower warmed region and show a qualitative density label.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "rise",
+          "visual": "Move a group of fluid markers upward together.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "up_arrow",
+          "visual": "Trace an upward arrow inside the pot.",
+          "reference": "noaa-convection"
+        }
+      ]
+    },
+    {
+      "title": "Cool fluid sinks",
+      "durationSeconds": 48,
+      "lines": [
+        "Higher in the pot, the rising fluid can cool.",
+        "Cooler, denser fluid sinks toward the bottom.",
+        "The rising and sinking movements form a circulation."
+      ],
+      "storyboard": [
+        {
+          "action": "cool",
+          "visual": "Move the upper region marker to a cooler color and label it.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "sink",
+          "visual": "Trace a downward path along the side of the container.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "circulate",
+          "visual": "Connect upward and downward paths into a loop.",
+          "reference": "noaa-convection"
+        }
+      ]
+    },
+    {
+      "title": "Energy moves with the fluid",
+      "durationSeconds": 48,
+      "lines": [
+        "The moving fluid carries energy through the pot.",
+        "This transfer by fluid motion is convection.",
+        "The fluid circulates; it does not stay in one place."
+      ],
+      "storyboard": [
+        {
+          "action": "carry",
+          "visual": "Move a small thermal-energy marker with the rising fluid.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "name",
+          "visual": "Highlight the word CONVECTION beside the loop.",
+          "reference": "ma-7ms-ps3-6"
+        },
+        {
+          "action": "motion",
+          "visual": "Animate the loop direction once and then pause.",
+          "reference": "noaa-convection"
+        }
+      ]
+    },
+    {
+      "title": "Connect cause and effect",
+      "durationSeconds": 48,
+      "lines": [
+        "Heating from below starts the temperature difference.",
+        "Warm fluid rises and cooler fluid sinks.",
+        "That circulation transfers thermal energy by convection."
+      ],
+      "storyboard": [
+        {
+          "action": "cause",
+          "visual": "Show heat source below the pot and mark the warmed lower region.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "compare",
+          "visual": "Hold the full loop with warm-up and cool-down labels.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "recap",
+          "visual": "End on the complete labeled convection model.",
+          "reference": "ma-7ms-ps3-6"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "convection.py",
+    "scene": "Lesson",
+    "labels": ["Convection", "Fluid", "Density", "Convection current"]
+  },
+  "video": "/videos/convection.mp4",
+  "captions": "/videos/convection.vtt",
+  "poster": "/videos/convection.jpg",
+  "durationSeconds": 240
+}

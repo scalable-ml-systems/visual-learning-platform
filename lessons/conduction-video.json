@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "conduction",
+  "title": "Conduction",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+  "learningObjective": "Use a particle model to explain how conduction transfers thermal energy through contact from a warmer region to a cooler one.",
+  "wordProblem": {
+    "context": ["Why can the handle of a metal spoon warm up in hot soup?"],
+    "question": "Why can the handle of a metal spoon warm up in hot soup?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Conduction",
+    "meaning": "Thermal energy transfer through contact.",
+    "explanation": "Particles in a warmer region interact with nearby cooler particles and transfer energy. The material does not travel as a whole from hot to cold."
+  },
+  "importantInformation": [
+    ["A metal spoon touching hot soup is a familiar example of conduction."],
+    [
+      "Thermal energy transfers from the warmer soup into the cooler spoon through particle interactions."
+    ],
+    [
+      "The spoon’s particles remain part of the spoon; energy transfer does not mean the spoon material flows into the soup."
+    ],
+    [
+      "The particle drawing is a simplified model, not measured molecular motion."
+    ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Conduction",
+      "meaning": "Transfer of thermal energy through particle interactions in touching matter."
+    },
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    },
+    {
+      "term": "Temperature",
+      "meaning": "A measure related to the average kinetic energy of particles."
+    },
+    {
+      "term": "Kinetic energy",
+      "meaning": "Energy an object has because of its motion."
+    }
+  ],
+  "reviewQuestions": [
+    "In which direction does thermal energy transfer in the spoon example?",
+    "What allows conduction in this example?",
+    "Does the spoon’s material flow into the soup?",
+    "What is conduction?"
+  ],
+  "expectedAnswers": [
+    "From the warmer soup toward the cooler spoon.",
+    "The spoon and soup touch, so nearby particles interact.",
+    "No. Energy transfers; the material does not flow from one object to the other.",
+    "Thermal energy transfer through interactions between touching matter."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "A spoon in warm soup",
+      "durationSeconds": 48,
+      "lines": [
+        "A metal spoon rests in warm soup.",
+        "Why can its handle become warmer?",
+        "The spoon touches the soup, creating a path for energy transfer."
+      ],
+      "storyboard": [
+        {
+          "action": "spoon",
+          "visual": "Show a spoon partly immersed in a warm bowl of soup.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "question",
+          "visual": "Pause on the spoon handle and soup as the observation.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "contact",
+          "visual": "Highlight the boundary where spoon and soup touch.",
+          "reference": "acs-heat-conduction"
+        }
+      ]
+    },
+    {
+      "title": "Particles at the boundary",
+      "durationSeconds": 48,
+      "lines": [
+        "The soup is warmer than the spoon at first.",
+        "A particle model shows faster average motion in the warmer region.",
+        "The model keeps each particle the same size."
+      ],
+      "storyboard": [
+        {
+          "action": "compare",
+          "visual": "Label soup warmer and spoon cooler without adding numeric measurements.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "particles",
+          "visual": "Show identical particle symbols on both sides with different motion marks.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "model",
+          "visual": "Label the particles as a simplified model, not to scale.",
+          "reference": "ma-7ms-ps3-6"
+        }
+      ]
+    },
+    {
+      "title": "Energy passes through contact",
+      "durationSeconds": 48,
+      "lines": [
+        "Nearby particles interact where the objects touch.",
+        "Thermal energy transfers from the warmer soup into the cooler spoon.",
+        "Energy moves across the contact; the metal itself does not flow."
+      ],
+      "storyboard": [
+        {
+          "action": "interact",
+          "visual": "Connect nearby particle symbols at the spoon-soup boundary.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "transfer",
+          "visual": "Animate a labeled energy arrow from soup toward spoon.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "matter",
+          "visual": "Keep spoon outline fixed while the energy arrow moves.",
+          "reference": "acs-heat-conduction"
+        }
+      ]
+    },
+    {
+      "title": "The spoon warms",
+      "durationSeconds": 48,
+      "lines": [
+        "As energy spreads through the spoon, its temperature rises.",
+        "The warmer and cooler regions move toward thermal balance.",
+        "The transfer slows as the temperature difference becomes smaller."
+      ],
+      "storyboard": [
+        {
+          "action": "spread",
+          "visual": "Trace an energy arrow from the immersed bowl end toward the handle.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "balance",
+          "visual": "Show both regions with closer temperature labels, without inventing values.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "difference",
+          "visual": "Fade the arrow while retaining the touching objects.",
+          "reference": "acs-heat-conduction"
+        }
+      ]
+    },
+    {
+      "title": "Name the process",
+      "durationSeconds": 48,
+      "lines": [
+        "Conduction transfers thermal energy through contact.",
+        "Energy moves from warmer regions toward cooler regions.",
+        "A spoon in soup is one everyday example of conduction."
+      ],
+      "storyboard": [
+        {
+          "action": "definition",
+          "visual": "Highlight the word CONDUCTION beside the contact model.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "direction",
+          "visual": "Show a single hot-to-cool arrow across the touching boundary.",
+          "reference": "ma-7ms-ps3-6"
+        },
+        {
+          "action": "recap",
+          "visual": "Return to the spoon and soup with the key idea visible.",
+          "reference": "acs-heat-conduction"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "conduction.py",
+    "scene": "Lesson",
+    "labels": ["Conduction", "Thermal energy", "Temperature", "Kinetic energy"]
+  },
+  "video": "/videos/conduction.mp4",
+  "captions": "/videos/conduction.vtt",
+  "poster": "/videos/conduction.jpg",
+  "durationSeconds": 240
+}

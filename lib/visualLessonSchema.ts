@@ -17,19 +17,82 @@ const operands = z.strictObject({
   unit: text,
 });
 const wordProblem = z.strictObject({ context: paragraph, question: text });
-export const curriculumSchema = z.strictObject({
-  id: slug,
-  subject: z.enum(["Math", "Science", "Physical Science"]),
-  gradeLevel: z.int().min(1).max(12),
-  curriculumStandard: text,
-  topic: text,
-  learningObjective: text,
-  wordProblem: wordProblem.optional(),
-  vocabulary: z.array(definition).min(1),
-  units: z.array(text),
-  fractionAddition: operands.optional(),
-  references: z.array(z.strictObject({ id: slug, source: text, text })).min(1),
-});
+export const curriculumSchema = z
+  .strictObject({
+    id: slug,
+    subject: z.enum(["Math", "Science", "Physical Science"]),
+    gradeLevel: z.int().min(1).max(12),
+    curriculumStandard: text,
+    topic: text,
+    learningObjective: text,
+    wordProblem: wordProblem.optional(),
+    vocabulary: z.array(definition).min(1),
+    units: z.array(text),
+    fractionAddition: operands.optional(),
+    references: z
+      .array(
+        z
+          .strictObject({
+            id: slug,
+            source: text,
+            text,
+            section: text.optional(),
+            approved: z.boolean().optional(),
+            reviewedParaphrases: z
+              .array(
+                z.strictObject({
+                  text,
+                  reviewer: text,
+                  reviewedAt: text,
+                  rationale: text,
+                }),
+              )
+              .optional(),
+          })
+          .superRefine((reference, ctx) => {
+            for (const [index, paraphrase] of (
+              reference.reviewedParaphrases ?? []
+            ).entries()) {
+              if (Number.isNaN(Date.parse(paraphrase.reviewedAt)))
+                ctx.addIssue({
+                  code: "custom",
+                  path: ["reviewedParaphrases", index, "reviewedAt"],
+                  message: "Use a valid review timestamp.",
+                });
+            }
+          }),
+      )
+      .min(1),
+    claimEvidence: z
+      .array(
+        z.strictObject({
+          claimPath: text,
+          reference: slug,
+        }),
+      )
+      .optional(),
+  })
+  .superRefine((input, ctx) => {
+    const references = new Set(
+      input.references.map((reference) => reference.id),
+    );
+    const claimPaths = new Set<string>();
+    for (const [index, evidence] of (input.claimEvidence ?? []).entries()) {
+      if (!references.has(evidence.reference))
+        ctx.addIssue({
+          code: "custom",
+          path: ["claimEvidence", index, "reference"],
+          message: `Unknown reference ${evidence.reference}.`,
+        });
+      if (claimPaths.has(evidence.claimPath))
+        ctx.addIssue({
+          code: "custom",
+          path: ["claimEvidence", index, "claimPath"],
+          message: `Duplicate claim path ${evidence.claimPath}.`,
+        });
+      claimPaths.add(evidence.claimPath);
+    }
+  });
 
 export const visualLessonSchema = z
   .strictObject({

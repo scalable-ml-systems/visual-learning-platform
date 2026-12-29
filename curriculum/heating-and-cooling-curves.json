@@ -1,0 +1,107 @@
+{
+  "id": "heating-and-cooling-curves",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "topic": "Heating and Cooling Curves",
+  "learningObjective": "Interpret a heating or cooling curve to connect temperature changes and phase changes with thermal energy transfer.",
+  "wordProblem": {
+    "context": [
+      "What does a flat section on a heating curve tell us about a substance?"
+    ],
+    "question": "What does a flat section on a heating curve tell us about a substance?"
+  },
+  "vocabulary": [
+    {
+      "term": "Heating curve",
+      "meaning": "A graph that shows how a substance’s temperature changes as thermal energy is added."
+    },
+    {
+      "term": "Cooling curve",
+      "meaning": "A graph that shows how a substance’s temperature changes as thermal energy is removed."
+    },
+    {
+      "term": "Phase change",
+      "meaning": "A physical change from one state of matter to another."
+    },
+    {
+      "term": "Plateau",
+      "meaning": "A nearly flat part of a graph where the measured temperature stays constant."
+    }
+  ],
+  "units": [],
+  "references": [
+    {
+      "id": "ma-8ms-ps1-4",
+      "source": "https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf",
+      "text": "Develop a model that describes and predicts changes in particle motion, relative spatial arrangement, temperature, and state when thermal energy is added or removed.",
+      "section": "Massachusetts Science and Technology/Engineering Curriculum Framework — 8.MS-PS1-4",
+      "approved": true
+    },
+    {
+      "id": "openstax-curves",
+      "source": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "text": "During a phase change at fixed pressure, the temperature remains constant while thermal energy is transferred.",
+      "section": "OpenStax Chemistry 2e, Section 10.3 — Heating and Cooling Curves",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "importantInformation.0",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "importantInformation.3",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "openstax-curves"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "openstax-curves"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "id": "changes-of-state",
+  "title": "Changes of State",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "learningObjective": "Model how adding or removing thermal energy changes particle motion and causes changes of state.",
+  "units": [],
+  "wordProblem": {
+    "context": [
+      "An ice cube melts on a warm counter. Later, water vapor cools and liquid droplets form."
+    ],
+    "question": "Which changes of state happened, and how did thermal energy move?"
+  },
+  "concept": {
+    "term": "Change of state",
+    "meaning": "A physical change from one state of matter to another.",
+    "explanation": "Adding or removing thermal energy changes particle motion and arrangement. The substance stays the same."
+  },
+  "importantInformation": [
+    ["Thermal energy moves from warmer surroundings into colder ice."],
+    [
+      "Melting changes a solid into a liquid. Vaporization changes a liquid into a gas."
+    ],
+    [
+      "Condensation changes a gas into a liquid. Freezing changes a liquid into a solid."
+    ],
+    ["Water vapor is invisible. Visible mist contains tiny liquid droplets."],
+    [
+      "Molecular drawings are simplified models. Particle motion and spacing are not to scale."
+    ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    },
+    {
+      "term": "Kinetic energy",
+      "meaning": "Energy an object has because of its motion."
+    },
+    { "term": "Melting", "meaning": "A change from a solid to a liquid." },
+    { "term": "Vaporization", "meaning": "A change from a liquid to a gas." },
+    {
+      "term": "Evaporation",
+      "meaning": "Vaporization that occurs at the surface of a liquid."
+    },
+    { "term": "Condensation", "meaning": "A change from a gas to a liquid." },
+    { "term": "Freezing", "meaning": "A change from a liquid to a solid." },
+    {
+      "term": "Phase change",
+      "meaning": "A physical change from one state of matter to another."
+    }
+  ],
+  "reviewQuestions": [
+    "What happens to a substance when it melts?",
+    "What is the change from liquid water to water vapor called?",
+    "What happens during condensation?",
+    "Does a water molecule become a new substance during a state change?"
+  ],
+  "expectedAnswers": [
+    "It changes from a solid to a liquid.",
+    "Vaporization. Evaporation is vaporization at a liquid's surface.",
+    "A gas changes into a liquid as it loses thermal energy and its molecules slow down.",
+    "No. A state change is a physical change, so the substance remains water."
+  ],
+  "narration": { "voice": "af_heart", "speed": 1 },
+  "scenes": [
+    {
+      "title": "An ice cube on the counter",
+      "durationSeconds": 30,
+      "lines": [
+        "An ice cube rests on a warm kitchen counter.",
+        "What happens to the solid ice?",
+        "Where does the ice go when it melts?",
+        "Let's use a particle model to follow the change."
+      ],
+      "storyboard": [
+        {
+          "action": "counter",
+          "visual": "Show one ice cube resting on a warm counter.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "observe",
+          "visual": "Pause on the ice cube and its familiar setting.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "question",
+          "visual": "Frame the cube before revealing the molecular model.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "model",
+          "visual": "Replace the cube with a labeled simplified water-molecule model.",
+          "reference": "ma-8ms-ps1-4"
+        }
+      ]
+    },
+    {
+      "title": "Melting: solid to liquid",
+      "durationSeconds": 45,
+      "lines": [
+        "Thermal energy moves from warmer surroundings into colder ice.",
+        "Before melting, added energy makes ice molecules move faster.",
+        "During melting, the temperature stays steady at constant pressure.",
+        "Added energy changes the arrangement as ice becomes liquid.",
+        "Melting changes a solid into a liquid."
+      ],
+      "storyboard": [
+        {
+          "action": "transfer",
+          "visual": "Draw energy arrows from the warmer counter toward the ice model.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "motion",
+          "visual": "Vibrate each water molecule around its position, then briefly pause.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "plateau",
+          "visual": "Show a qualitative horizontal temperature segment during melting at constant pressure.",
+          "reference": "openstax-phase-plateau"
+        },
+        {
+          "action": "arrangement",
+          "visual": "Loosen the open ordered pattern while preserving molecule size and count.",
+          "reference": "acs-melting"
+        },
+        {
+          "action": "liquid",
+          "visual": "Show the same molecules close together and moving past one another.",
+          "reference": "acs-melting"
+        }
+      ]
+    },
+    {
+      "title": "Vaporization: liquid to gas",
+      "durationSeconds": 40,
+      "lines": [
+        "In liquid water, molecules move past one another and stay close.",
+        "With enough energy, liquid water can become water vapor.",
+        "Vaporization changes a liquid into a gas.",
+        "Evaporation is vaporization at the liquid surface."
+      ],
+      "storyboard": [
+        {
+          "action": "surface",
+          "visual": "Mark the liquid surface and the molecules moving beneath it.",
+          "reference": "acs-evaporation"
+        },
+        {
+          "action": "vaporize",
+          "visual": "Spread the same number of model molecules through the available space.",
+          "reference": "acs-evaporation"
+        },
+        {
+          "action": "vaporization",
+          "visual": "Label the direction liquid to gas as vaporization.",
+          "reference": "acs-evaporation"
+        },
+        {
+          "action": "evaporation",
+          "visual": "Highlight molecules leaving at the liquid surface.",
+          "reference": "acs-evaporation"
+        }
+      ]
+    },
+    {
+      "title": "Condensation: gas to liquid",
+      "durationSeconds": 45,
+      "lines": [
+        "Water vapor is an invisible gas.",
+        "Visible mist is made of tiny liquid droplets.",
+        "When water vapor cools, it loses thermal energy.",
+        "Its molecules slow down and come together as liquid.",
+        "Gas changing to liquid is condensation."
+      ],
+      "storyboard": [
+        {
+          "action": "invisible",
+          "visual": "Show separated model molecules with the text water vapor, without a visible gas cloud.",
+          "reference": "acs-evaporation"
+        },
+        {
+          "action": "mist",
+          "visual": "Show a small labeled droplet cluster distinct from the invisible vapor model.",
+          "reference": "acs-condensation"
+        },
+        {
+          "action": "cool",
+          "visual": "Point a thermal-energy-out arrow away from the gas model.",
+          "reference": "acs-condensation"
+        },
+        {
+          "action": "closer",
+          "visual": "Move the same molecule symbols closer together while keeping each symbol the same size.",
+          "reference": "acs-condensation"
+        },
+        {
+          "action": "condensation",
+          "visual": "Label the change gas to liquid as condensation.",
+          "reference": "acs-condensation"
+        }
+      ]
+    },
+    {
+      "title": "Freezing: liquid to solid",
+      "durationSeconds": 40,
+      "lines": [
+        "Liquid water can lose more thermal energy and freeze.",
+        "Freezing changes liquid water into solid ice.",
+        "In ice, water molecules occupy fixed positions but still vibrate.",
+        "Water molecules in ice have a more open arrangement than in liquid water."
+      ],
+      "storyboard": [
+        {
+          "action": "energy_out",
+          "visual": "Show thermal energy leaving the liquid model.",
+          "reference": "acs-freezing"
+        },
+        {
+          "action": "freezing",
+          "visual": "Label liquid to solid as freezing.",
+          "reference": "acs-freezing"
+        },
+        {
+          "action": "fixed_positions",
+          "visual": "Arrange the same molecules in the open ice pattern and gently vibrate them.",
+          "reference": "acs-freezing"
+        },
+        {
+          "action": "open_ice",
+          "visual": "Compare the wider gaps in the ice model with the closer liquid pattern.",
+          "reference": "acs-freezing"
+        }
+      ]
+    },
+    {
+      "title": "Review the changes",
+      "durationSeconds": 40,
+      "lines": [
+        "Adding thermal energy can move water from solid to liquid to gas.",
+        "Removing thermal energy can move it from gas to liquid to solid.",
+        "Melting, vaporization, condensation, and freezing are changes of state.",
+        "They are physical changes, so no new substance forms.",
+        "The same water molecules are represented in each model."
+      ],
+      "storyboard": [
+        {
+          "action": "add_energy",
+          "visual": "Reveal solid to liquid to gas with melting and vaporization labels.",
+          "reference": "ma-8ms-ps1-4"
+        },
+        {
+          "action": "remove_energy",
+          "visual": "Reveal gas to liquid to solid with condensation and freezing labels.",
+          "reference": "ma-8ms-ps1-4"
+        },
+        {
+          "action": "phase_change",
+          "visual": "Place all four phase-change names beside their matching arrows.",
+          "reference": "ma-8ms-ps1-4"
+        },
+        {
+          "action": "physical_change",
+          "visual": "Keep the water label through every state transition.",
+          "reference": "acs-physical-change"
+        },
+        {
+          "action": "recap",
+          "visual": "End on the energy arrows and the same-size water molecule symbols.",
+          "reference": "acs-physical-change"
+        }
+      ]
+    }
+  ],
+  "animation": { "source": "changes_of_state.py", "scene": "Lesson" },
+  "video": "/videos/changes-of-state.mp4",
+  "poster": "/videos/changes-of-state.jpg",
+  "captions": "/videos/changes-of-state.vtt",
+  "durationSeconds": 240
+}

@@ -81,7 +81,7 @@ Open the [review page](http://localhost:3000/review/visual/adding-fractions) to 
 
 ## Plan a curriculum unit
 
-The curriculum scripts require Bash and Python 3 with PyYAML. Pass the filename without its extension from [curriculum/science/grade8](curriculum/science/grade8). For example, to validate the unit, inspect planned work, and check lesson status, run
+The curriculum scripts require Bash and Python 3 with PyYAML. On WSL2 Ubuntu, install PyYAML for the system interpreter with `sudo apt update && sudo apt install python3-yaml`, then verify it with `python3 -c 'import yaml; print(yaml.__version__)'`. Pass the curriculum filename without its extension from [curriculum/science/grade8](curriculum/science/grade8). For example, to validate the unit, inspect planned work, and check lesson status, run
 
 ```bash
 npm run curriculum:validate -- matter-and-energy

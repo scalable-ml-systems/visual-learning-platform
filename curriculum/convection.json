@@ -1,0 +1,105 @@
+{
+  "id": "convection",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+  "topic": "Convection",
+  "learningObjective": "Explain how convection transfers thermal energy through the circulation of a fluid.",
+  "wordProblem": {
+    "context": ["Why does water circulate when a pot is heated from below?"],
+    "question": "Why does water circulate when a pot is heated from below?"
+  },
+  "vocabulary": [
+    {
+      "term": "Convection",
+      "meaning": "Thermal energy transfer through the movement of a fluid."
+    },
+    {
+      "term": "Fluid",
+      "meaning": "A substance that can flow, such as a liquid or gas."
+    },
+    {
+      "term": "Density",
+      "meaning": "How much mass is in a given volume."
+    },
+    {
+      "term": "Convection current",
+      "meaning": "A circulating pattern of fluid movement caused by temperature and density differences."
+    }
+  ],
+  "units": [],
+  "references": [
+    {
+      "id": "ma-7ms-ps3-6",
+      "source": "https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf",
+      "text": "Use a model to explain how thermal energy is transferred out of hotter regions or objects and into colder ones by convection, conduction, and radiation.",
+      "section": "Massachusetts Science and Technology/Engineering Curriculum Framework — 7.MS-PS3-6(MA)",
+      "approved": true
+    },
+    {
+      "id": "noaa-convection",
+      "source": "https://psl.noaa.gov/outreach/education/pdf/Convection.pdf",
+      "text": "Convection is the process of warm fluids rising and cool fluids sinking. A fluid is a substance that tends to flow, such as a liquid or a gas.",
+      "section": "NOAA, A Tale of Ups and Downs — Convection / How Convection Works",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "importantInformation.0",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "importantInformation.3",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "noaa-convection"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "noaa-convection"
+    }
+  ]
+}

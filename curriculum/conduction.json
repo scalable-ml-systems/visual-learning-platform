@@ -1,0 +1,105 @@
+{
+  "id": "conduction",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+  "topic": "Conduction",
+  "learningObjective": "Use a particle model to explain how conduction transfers thermal energy through contact from a warmer region to a cooler one.",
+  "wordProblem": {
+    "context": ["Why can the handle of a metal spoon warm up in hot soup?"],
+    "question": "Why can the handle of a metal spoon warm up in hot soup?"
+  },
+  "vocabulary": [
+    {
+      "term": "Conduction",
+      "meaning": "Transfer of thermal energy through particle interactions in touching matter."
+    },
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    },
+    {
+      "term": "Temperature",
+      "meaning": "A measure related to the average kinetic energy of particles."
+    },
+    {
+      "term": "Kinetic energy",
+      "meaning": "Energy an object has because of its motion."
+    }
+  ],
+  "units": [],
+  "references": [
+    {
+      "id": "ma-7ms-ps3-6",
+      "source": "https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf",
+      "text": "Use a model to explain how thermal energy is transferred out of hotter regions or objects and into colder ones by convection, conduction, and radiation.",
+      "section": "Massachusetts Science and Technology/Engineering Curriculum Framework — 7.MS-PS3-6(MA)",
+      "approved": true
+    },
+    {
+      "id": "acs-heat-conduction",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson1.html",
+      "text": "When objects at different temperatures touch, thermal energy transfers from the warmer object to the cooler object through particle interactions. The material itself does not flow from one object to the other.",
+      "section": "ACS Middle School Chemistry, Lesson 2.1 — Heat, Temperature, and Conduction",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "importantInformation.0",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "importantInformation.3",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "acs-heat-conduction"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "acs-heat-conduction"
+    }
+  ]
+}

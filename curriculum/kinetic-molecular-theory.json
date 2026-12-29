@@ -24,22 +24,76 @@
     {
       "id": "standard",
       "source": "Massachusetts Science Curriculum Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf",
-      "text": "Model how temperature and particle motion change as thermal energy enters or leaves a substance. This lesson focuses on liquid water."
+      "text": "Model how temperature and particle motion change as thermal energy enters or leaves a substance. This lesson focuses on liquid water.",
+      "section": "Massachusetts Grade 6–8 Science Instructional Guidelines — relevant learning standard",
+      "approved": true
     },
     {
       "id": "motion",
       "source": "ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html",
-      "text": "Water molecules move at both temperatures. They move faster on average in warmer water than in colder water."
+      "text": "Water molecules move at both temperatures. They move faster on average in warmer water than in colder water.",
+      "section": "ACS Middle School Chemistry, Lesson 1.2 — Molecules in Motion, Key Concepts",
+      "approved": true
     },
     {
       "id": "energy",
       "source": "Science Lesson 02 · supplied definitions and narration",
-      "text": "For identical molecules, faster movement means greater kinetic energy. Temperature is related to average kinetic energy. Thermal energy involves particle motion and interactions."
+      "text": "For identical molecules, faster movement means greater kinetic energy. Temperature is related to average kinetic energy. Thermal energy involves particle motion and interactions.",
+      "section": "User-supplied lesson brief — definitions and narration",
+      "approved": false
     },
     {
       "id": "glasses",
       "source": "Science Lesson 02 · supplied comparison",
-      "text": "Two identical glasses hold equal amounts of liquid water at 10°C and 50°C. Neither freezes nor boils."
+      "text": "Two identical glasses hold equal amounts of liquid water at 10°C and 50°C. Neither freezes nor boils.",
+      "section": "User-supplied lesson brief — comparison conditions",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "motion"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "motion"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "motion"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "motion"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "energy"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "energy"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "energy"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "glasses"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "motion"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "energy"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "motion"
     }
   ]
 }

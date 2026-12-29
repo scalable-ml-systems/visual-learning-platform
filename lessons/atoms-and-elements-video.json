@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "atoms-and-elements",
+  "title": "Atoms and Elements",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-1",
+  "learningObjective": "Use a particle model to distinguish atoms, molecules, elements, and compounds.",
+  "wordProblem": {
+    "context": ["What tiny particles make up the materials around us?"],
+    "question": "What tiny particles make up the materials around us?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Atoms and elements",
+    "meaning": "Matter is made from atoms, which can join in different arrangements.",
+    "explanation": "An element contains one type of atom. Atoms can connect to form molecules, including compounds made from different elements."
+  },
+  "importantInformation": [
+    ["Atoms are tiny building blocks of matter."],
+    ["A molecule is made from two or more connected atoms."],
+    ["An element is a substance made of only one type of atom."],
+    ["A compound contains atoms of different elements joined in a substance."],
+    ["The circles and bonds are simplified models, not pictures to scale."]
+  ],
+  "vocabulary": [
+    {
+      "term": "Atom",
+      "meaning": "A tiny building block of matter."
+    },
+    {
+      "term": "Molecule",
+      "meaning": "Two or more atoms connected together."
+    },
+    {
+      "term": "Element",
+      "meaning": "A substance made of only one type of atom."
+    },
+    {
+      "term": "Compound",
+      "meaning": "A substance whose molecules contain atoms of different elements."
+    }
+  ],
+  "reviewQuestions": [
+    "What is an atom?",
+    "How many atoms are in a molecule?",
+    "What makes a substance an element?",
+    "What distinguishes a compound in this lesson’s model?"
+  ],
+  "expectedAnswers": [
+    "A tiny building block of matter.",
+    "A molecule has two or more connected atoms.",
+    "It contains only one type of atom.",
+    "Its molecules contain atoms from different elements."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "Look closely at matter",
+      "durationSeconds": 48,
+      "lines": [
+        "A glass of water and a piece of metal look different.",
+        "Both materials are made from tiny particles.",
+        "A particle model helps us look beyond what eyes can see."
+      ],
+      "storyboard": [
+        {
+          "action": "materials",
+          "visual": "Show a water glass and a metal block as familiar materials.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "tiny",
+          "visual": "Reveal small particle symbols inside both objects.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "model",
+          "visual": "Label the particle drawing a simplified model.",
+          "reference": "acs-atoms"
+        }
+      ]
+    },
+    {
+      "title": "An atom",
+      "durationSeconds": 48,
+      "lines": [
+        "An atom is a tiny building block of matter.",
+        "Use one circle to represent one atom in this model.",
+        "The circle is a symbol, not the atom’s actual size."
+      ],
+      "storyboard": [
+        {
+          "action": "atom",
+          "visual": "Highlight a single labeled atom circle.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "symbol",
+          "visual": "Keep one circle and label it ATOM.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "scale",
+          "visual": "Add “model symbol; not to scale” beside the circle.",
+          "reference": "acs-atoms"
+        }
+      ]
+    },
+    {
+      "title": "Atoms can connect",
+      "durationSeconds": 48,
+      "lines": [
+        "A molecule has two or more connected atoms.",
+        "Join two different atom symbols to model a molecule.",
+        "A compound has atoms from different elements."
+      ],
+      "storyboard": [
+        {
+          "action": "connect",
+          "visual": "Move two labeled atom symbols next to a connecting bond.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "molecule",
+          "visual": "Bracket the connected pair and label MOLECULE.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "compound",
+          "visual": "Show two atom types joined and label the arrangement compound.",
+          "reference": "ma-8ms-ps1-1"
+        }
+      ]
+    },
+    {
+      "title": "One type or more than one",
+      "durationSeconds": 48,
+      "lines": [
+        "An element contains only one type of atom.",
+        "A model of oxygen gas uses pairs of the same atom type.",
+        "A water molecule model contains hydrogen and oxygen atoms."
+      ],
+      "storyboard": [
+        {
+          "action": "element",
+          "visual": "Show several identical atom symbols and label one element type.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "same_type",
+          "visual": "Connect two same-type symbols as an oxygen molecule model.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "water",
+          "visual": "Show two hydrogen symbols with one oxygen symbol in a water molecule model.",
+          "reference": "acs-atoms"
+        }
+      ]
+    },
+    {
+      "title": "Compare the models",
+      "durationSeconds": 48,
+      "lines": [
+        "Atoms are the building blocks; molecules are connected atoms.",
+        "An element has one atom type; a compound has different types.",
+        "These models help describe how substances are made."
+      ],
+      "storyboard": [
+        {
+          "action": "compare",
+          "visual": "Show one atom beside a connected molecule model.",
+          "reference": "acs-atoms"
+        },
+        {
+          "action": "sort",
+          "visual": "Place one-type and mixed-type atom groups under element and compound labels.",
+          "reference": "ma-8ms-ps1-1"
+        },
+        {
+          "action": "recap",
+          "visual": "End with the four vocabulary terms and labeled examples.",
+          "reference": "ma-8ms-ps1-1"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "atoms_and_elements.py",
+    "scene": "Lesson",
+    "labels": ["Atom", "Molecule", "Element", "Compound"]
+  },
+  "video": "/videos/atoms-and-elements.mp4",
+  "captions": "/videos/atoms-and-elements.vtt",
+  "poster": "/videos/atoms-and-elements.jpg",
+  "durationSeconds": 240
+}

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "periodic-table",
+  "title": "Periodic Table",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "supporting enrichment for 8.MS-PS1-1",
+  "learningObjective": "Read the element symbol and atomic number in a periodic table cell and explain how atomic number orders the elements.",
+  "wordProblem": {
+    "context": ["How can a chart help us identify an element quickly?"],
+    "question": "How can a chart help us identify an element quickly?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Reading the periodic table",
+    "meaning": "A chart organizes information about elements and their atoms.",
+    "explanation": "Each element has an identifying atomic number and symbol. The periodic table arranges elements by increasing atomic number and reveals relationships."
+  },
+  "importantInformation": [
+    ["Each periodic table cell gives information about an element."],
+    ["The atomic number equals the number of protons in an atom’s nucleus."],
+    ["Elements are ordered by increasing atomic number."],
+    [
+      "This lesson supports the unit’s atomic-model standard as enrichment; it is not direct standards coverage."
+    ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Element",
+      "meaning": "A substance made of only one type of atom."
+    },
+    {
+      "term": "Atomic number",
+      "meaning": "The number of protons in an atom’s nucleus."
+    },
+    {
+      "term": "Chemical symbol",
+      "meaning": "A one- or two-letter abbreviation for an element."
+    },
+    {
+      "term": "Periodic table",
+      "meaning": "A chart that organizes elements and information about their atoms."
+    }
+  ],
+  "reviewQuestions": [
+    "What does atomic number count?",
+    "What does an element symbol represent?",
+    "How are elements ordered across the periodic table?",
+    "Does this lesson claim direct coverage of a separate Massachusetts standard?"
+  ],
+  "expectedAnswers": [
+    "The number of protons in an atom’s nucleus.",
+    "It is a one- or two-letter abbreviation for an element.",
+    "By increasing atomic number.",
+    "No. It is supporting enrichment for 8.MS-PS1-1."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "A chart for elements",
+      "durationSeconds": 48,
+      "lines": [
+        "A chemistry chart contains boxes for elements.",
+        "How can one box identify an element?",
+        "Let’s read the information in a single cell."
+      ],
+      "storyboard": [
+        {
+          "action": "chart",
+          "visual": "Show a simplified periodic-table grid with a few element cells.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "question",
+          "visual": "Pause with the grid visible but no cell enlarged yet.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "cell",
+          "visual": "Enlarge one cell while keeping the rest of the grid behind it.",
+          "reference": "acs-periodic"
+        }
+      ]
+    },
+    {
+      "title": "Find the symbol",
+      "durationSeconds": 48,
+      "lines": [
+        "A cell shows a chemical symbol and element name.",
+        "The symbol is a short label for that element.",
+        "For example, the symbol O identifies oxygen."
+      ],
+      "storyboard": [
+        {
+          "action": "symbol",
+          "visual": "Highlight the symbol and name fields in a sample cell.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "name",
+          "visual": "Connect the symbol field to the element name.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "oxygen",
+          "visual": "Show O with the name oxygen in the sample cell.",
+          "reference": "acs-periodic"
+        }
+      ]
+    },
+    {
+      "title": "Read atomic number",
+      "durationSeconds": 48,
+      "lines": [
+        "The atomic number tells the number of protons.",
+        "For oxygen, the atomic number is eight.",
+        "That number identifies the proton count in an oxygen atom."
+      ],
+      "storyboard": [
+        {
+          "action": "atomic_number",
+          "visual": "Point to the atomic-number field in the oxygen cell.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "oxygen_number",
+          "visual": "Display the number 8 above the symbol O.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "protons",
+          "visual": "Show eight proton marks in a simple labeled nucleus model.",
+          "reference": "acs-periodic"
+        }
+      ]
+    },
+    {
+      "title": "Notice the order",
+      "durationSeconds": 48,
+      "lines": [
+        "The table places elements in increasing atomic number.",
+        "Hydrogen is 1, helium is 2, and lithium is 3.",
+        "The number sequence helps organize the chart."
+      ],
+      "storyboard": [
+        {
+          "action": "increasing",
+          "visual": "Show three neighboring sample cells with numbers 1, 2, and 3.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "sequence",
+          "visual": "Highlight H, He, and Li in ascending order.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "organize",
+          "visual": "Trace the sequence arrow across the sample row.",
+          "reference": "acs-periodic"
+        }
+      ]
+    },
+    {
+      "title": "Use the cell as a guide",
+      "durationSeconds": 48,
+      "lines": [
+        "A cell links an element name, symbol, and atomic number.",
+        "Atomic number connects the chart to proton count.",
+        "The periodic table is a useful map of element information."
+      ],
+      "storyboard": [
+        {
+          "action": "cell_summary",
+          "visual": "Return to a large labeled element cell.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "connect",
+          "visual": "Connect its atomic number to a small nucleus proton model.",
+          "reference": "acs-periodic"
+        },
+        {
+          "action": "recap",
+          "visual": "Show the sample grid and the final “enrichment” note.",
+          "reference": "ma-8ms-ps1-1"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "periodic_table.py",
+    "scene": "Lesson",
+    "labels": ["Element", "Atomic number", "Chemical symbol", "Periodic table"]
+  },
+  "video": "/videos/periodic-table.mp4",
+  "captions": "/videos/periodic-table.vtt",
+  "poster": "/videos/periodic-table.jpg",
+  "durationSeconds": 240
+}

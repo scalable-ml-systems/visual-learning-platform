@@ -19,9 +19,7 @@
       "meaning": "Energy associated with the motion and interactions of particles."
     }
   ],
-  "units": [
-    "°C"
-  ],
+  "units": ["°C"],
   "title": "Kinetic Molecular Theory",
   "durationSeconds": 180,
   "narration": {
@@ -181,12 +179,8 @@
         "strong": "Why do molecules move faster in warm water than in cold water?"
       }
     ],
-    [
-      "Matter is made of particles."
-    ],
-    [
-      "Particles are constantly moving."
-    ]
+    ["Matter is made of particles."],
+    ["Particles are constantly moving."]
   ],
   "concept": {
     "term": "Key concepts",

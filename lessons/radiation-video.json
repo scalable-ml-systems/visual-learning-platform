@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "radiation",
+  "title": "Radiation",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+  "learningObjective": "Explain how radiation transfers thermal energy by electromagnetic waves without requiring direct contact.",
+  "wordProblem": {
+    "context": ["How can sunlight warm your skin across open space?"],
+    "question": "How can sunlight warm your skin across open space?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Radiation",
+    "meaning": "Energy transfer by electromagnetic waves.",
+    "explanation": "Radiation can carry energy from a warmer source to another object without direct contact between them."
+  },
+  "importantInformation": [
+    ["Sunlight can travel through space and warm Earth’s surface."],
+    ["Radiation transfers energy by electromagnetic waves."],
+    ["Unlike conduction, radiation does not require touching objects."],
+    [
+      "The drawn waves are a simplified model; they do not show the actual scale or wavelength."
+    ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Radiation",
+      "meaning": "Energy transfer by electromagnetic waves."
+    },
+    {
+      "term": "Electromagnetic wave",
+      "meaning": "A traveling pattern that can carry energy through space."
+    },
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    },
+    {
+      "term": "Transfer",
+      "meaning": "Movement of energy from one object or region to another."
+    }
+  ],
+  "reviewQuestions": [
+    "Does radiation require two objects to touch?",
+    "What familiar example shows radiation?",
+    "What carries energy in radiation?",
+    "How is radiation different from conduction?"
+  ],
+  "expectedAnswers": [
+    "No. Radiation transfers energy by electromagnetic waves without direct contact.",
+    "Sunlight transferring energy to Earth’s surface.",
+    "Electromagnetic waves.",
+    "Radiation does not need direct contact between objects."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "Sunlight reaches Earth",
+      "durationSeconds": 48,
+      "lines": [
+        "Sunlight crosses space before reaching Earth.",
+        "How can energy travel across that gap?",
+        "This transfer does not need the Sun and Earth to touch."
+      ],
+      "storyboard": [
+        {
+          "action": "sun",
+          "visual": "Show the Sun and Earth separated by open space.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "question",
+          "visual": "Pause on the visible gap between the two objects.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "gap",
+          "visual": "Keep the space empty and label no direct contact.",
+          "reference": "noaa-radiation"
+        }
+      ]
+    },
+    {
+      "title": "Energy travels as waves",
+      "durationSeconds": 48,
+      "lines": [
+        "Radiation transfers energy by electromagnetic waves.",
+        "Draw a simple wave path from the Sun toward Earth.",
+        "The wave drawing is a model, not a picture of visible light alone."
+      ],
+      "storyboard": [
+        {
+          "action": "definition",
+          "visual": "Introduce the label RADIATION beside the Sun-Earth diagram.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "wave",
+          "visual": "Trace a wave-shaped line across the gap.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "model",
+          "visual": "Add “simplified wave model” while keeping the source objects fixed.",
+          "reference": "noaa-radiation"
+        }
+      ]
+    },
+    {
+      "title": "Earth absorbs energy",
+      "durationSeconds": 48,
+      "lines": [
+        "Energy carried by radiation reaches Earth’s surface.",
+        "The surface absorbs some of that energy and warms.",
+        "The Sun and Earth remain separated during transfer."
+      ],
+      "storyboard": [
+        {
+          "action": "arrive",
+          "visual": "Move a small energy marker along the wave to Earth.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "absorb",
+          "visual": "Highlight the receiving surface and show a warmer label.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "separate",
+          "visual": "Keep a clear gap between the Sun and Earth icons.",
+          "reference": "noaa-radiation"
+        }
+      ]
+    },
+    {
+      "title": "Compare transfer pathways",
+      "durationSeconds": 48,
+      "lines": [
+        "Conduction transfers energy through contact.",
+        "Convection transfers energy through moving fluid.",
+        "Radiation transfers energy by waves without direct contact."
+      ],
+      "storyboard": [
+        {
+          "action": "conduction",
+          "visual": "Show two touching regions with an energy arrow for conduction.",
+          "reference": "acs-heat-conduction"
+        },
+        {
+          "action": "convection",
+          "visual": "Show a circulating fluid loop labeled convection.",
+          "reference": "noaa-convection"
+        },
+        {
+          "action": "radiation",
+          "visual": "Show the open-space wave path labeled radiation.",
+          "reference": "noaa-radiation"
+        }
+      ]
+    },
+    {
+      "title": "Name the process",
+      "durationSeconds": 48,
+      "lines": [
+        "Radiation can transfer energy across open space.",
+        "Electromagnetic waves carry energy from source to receiver.",
+        "Sunlight warming Earth is a familiar example."
+      ],
+      "storyboard": [
+        {
+          "action": "recap",
+          "visual": "Return to the Sun-Earth wave model and highlight radiation.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "waves",
+          "visual": "Trace the wave once, then leave it still for processing.",
+          "reference": "noaa-radiation"
+        },
+        {
+          "action": "example",
+          "visual": "End with the sunlight example and concise definition.",
+          "reference": "noaa-radiation"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "radiation.py",
+    "scene": "Lesson",
+    "labels": [
+      "Radiation",
+      "Electromagnetic wave",
+      "Thermal energy",
+      "Transfer"
+    ]
+  },
+  "video": "/videos/radiation.mp4",
+  "captions": "/videos/radiation.vtt",
+  "poster": "/videos/radiation.jpg",
+  "durationSeconds": 240
+}

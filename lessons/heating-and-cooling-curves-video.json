@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "heating-and-cooling-curves",
+  "title": "Heating and Cooling Curves",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "learningObjective": "Interpret a heating or cooling curve to connect temperature changes and phase changes with thermal energy transfer.",
+  "wordProblem": {
+    "context": [
+      "What does a flat section on a heating curve tell us about a substance?"
+    ],
+    "question": "What does a flat section on a heating curve tell us about a substance?"
+  },
+  "units": [],
+  "concept": {
+    "term": "Heating and cooling curves",
+    "meaning": "Graphs that connect temperature to energy transfer.",
+    "explanation": "A sloped section shows temperature changing within one state. A plateau shows a phase change at fixed pressure."
+  },
+  "importantInformation": [
+    [
+      "A curve is a model of how temperature changes as thermal energy enters or leaves a substance."
+    ],
+    [
+      "During a phase change at fixed pressure, temperature can remain constant while thermal energy is transferred."
+    ],
+    [
+      "A sloped segment represents one state warming or cooling. A plateau represents a state change."
+    ],
+    [
+      "The graph is qualitative; its drawn slope and length are not measured data."
+    ]
+  ],
+  "vocabulary": [
+    {
+      "term": "Heating curve",
+      "meaning": "A graph that shows how a substance’s temperature changes as thermal energy is added."
+    },
+    {
+      "term": "Cooling curve",
+      "meaning": "A graph that shows how a substance’s temperature changes as thermal energy is removed."
+    },
+    {
+      "term": "Phase change",
+      "meaning": "A physical change from one state of matter to another."
+    },
+    {
+      "term": "Plateau",
+      "meaning": "A nearly flat part of a graph where the measured temperature stays constant."
+    }
+  ],
+  "reviewQuestions": [
+    "What does a sloped section show?",
+    "What does a plateau show?",
+    "What happens to temperature as thermal energy is removed between phase changes?",
+    "Are the drawn segment lengths measured data?"
+  ],
+  "expectedAnswers": [
+    "The temperature is changing while the substance remains in one state.",
+    "A phase change is happening while temperature stays constant at fixed pressure.",
+    "It decreases.",
+    "No. This is a qualitative model of a heating or cooling curve."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "A familiar warming example",
+      "durationSeconds": 48,
+      "lines": [
+        "A pot of ice water warms on a stove.",
+        "How could a graph show what happens as energy enters?",
+        "A heating curve connects temperature with added thermal energy."
+      ],
+      "storyboard": [
+        {
+          "action": "pot",
+          "visual": "Show a pot with ice and water on a stove.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "question",
+          "visual": "Pause on the familiar heating example before showing a graph.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "curve",
+          "visual": "Introduce a labeled temperature-versus-energy graph.",
+          "reference": "openstax-curves"
+        }
+      ]
+    },
+    {
+      "title": "Sloped sections",
+      "durationSeconds": 48,
+      "lines": [
+        "First, the ice warms while it remains solid.",
+        "On a sloped segment, the temperature changes within one state.",
+        "As thermal energy enters, the temperature rises between phase changes."
+      ],
+      "storyboard": [
+        {
+          "action": "solid",
+          "visual": "Show a solid region and trace a rising graph segment.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "slope",
+          "visual": "Highlight a sloped section and label temperature changing.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "warming",
+          "visual": "Add an arrow for thermal energy entering and extend the rising segment.",
+          "reference": "ma-8ms-ps1-4"
+        }
+      ]
+    },
+    {
+      "title": "A plateau during melting",
+      "durationSeconds": 48,
+      "lines": [
+        "At the melting point, ice and liquid water can coexist.",
+        "During melting at fixed pressure, temperature stays constant.",
+        "The plateau marks a phase change, not a temperature rise."
+      ],
+      "storyboard": [
+        {
+          "action": "melting",
+          "visual": "Show ice and liquid water together at the phase-change point.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "plateau",
+          "visual": "Trace a flat segment and keep the temperature marker still.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "phase_change",
+          "visual": "Label the flat segment phase change and pause for processing.",
+          "reference": "openstax-curves"
+        }
+      ]
+    },
+    {
+      "title": "Cooling follows the same idea",
+      "durationSeconds": 48,
+      "lines": [
+        "A cooling curve shows temperature as thermal energy leaves.",
+        "Sloped sections show cooling within one state.",
+        "A plateau can mark freezing while temperature stays constant."
+      ],
+      "storyboard": [
+        {
+          "action": "cooling",
+          "visual": "Reverse the energy arrow and show a cooling-curve direction.",
+          "reference": "ma-8ms-ps1-4"
+        },
+        {
+          "action": "cool_slope",
+          "visual": "Highlight a downward sloped section.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "freezing",
+          "visual": "Highlight a flat freezing segment and label the state change.",
+          "reference": "openstax-curves"
+        }
+      ]
+    },
+    {
+      "title": "Read the whole curve",
+      "durationSeconds": 48,
+      "lines": [
+        "Heating and cooling curves organize a sequence of changes.",
+        "Slopes show temperature change; plateaus show phase changes.",
+        "The curve helps us connect observations to a particle model."
+      ],
+      "storyboard": [
+        {
+          "action": "summary",
+          "visual": "Display a complete qualitative curve with sloped and flat sections.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "compare",
+          "visual": "Color-code one slope and one plateau with concise labels.",
+          "reference": "openstax-curves"
+        },
+        {
+          "action": "model_limit",
+          "visual": "Add a “qualitative model” label and hold the final comparison.",
+          "reference": "ma-8ms-ps1-4"
+        }
+      ]
+    }
+  ],
+  "animation": {
+    "source": "heating_and_cooling_curves.py",
+    "scene": "Lesson",
+    "labels": ["Heating curve", "Cooling curve", "Phase change", "Plateau"]
+  },
+  "video": "/videos/heating-and-cooling-curves.mp4",
+  "captions": "/videos/heating-and-cooling-curves.vtt",
+  "poster": "/videos/heating-and-cooling-curves.jpg",
+  "durationSeconds": 240
+}

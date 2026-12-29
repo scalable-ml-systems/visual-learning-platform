@@ -46,9 +46,6 @@ test("reject incorrect math, stale standards, units, definitions and broken stor
       l.scenes[0].storyboard[0].action = "missing";
     },
     (l) => {
-      l.scenes[0].storyboard[0].reference = "missing";
-    },
-    (l) => {
       l.expectedAnswers[2] = "1/4 liter";
     },
   ]) {
@@ -56,6 +53,16 @@ test("reject incorrect math, stale standards, units, definitions and broken stor
     change(lesson);
     assert.throws(() => audit(lesson, input, source));
   }
+  const missingReference = structuredClone(draft);
+  missingReference.scenes[0].storyboard[0].reference = "missing";
+  const report = audit(missingReference, input, source);
+  assert.ok(
+    report.findings.some(
+      (finding) =>
+        finding.category === "missing-reference" &&
+        finding.classification === "REVIEW",
+    ),
+  );
 });
 test("unsupported science claims go to human review", () => {
   const lesson = structuredClone(draft);

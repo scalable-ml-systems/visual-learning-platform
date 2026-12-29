@@ -1,0 +1,178 @@
+{
+  "id": "changes-of-state",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+  "topic": "Changes of State",
+  "learningObjective": "Model how adding or removing thermal energy changes particle motion and causes changes of state.",
+  "wordProblem": {
+    "context": [
+      "An ice cube melts on a warm counter. Later, water vapor cools and liquid droplets form."
+    ],
+    "question": "Which changes of state happened, and how did thermal energy move?"
+  },
+  "vocabulary": [
+    {
+      "term": "Thermal energy",
+      "meaning": "Energy associated with the motion and interactions of particles."
+    },
+    {
+      "term": "Kinetic energy",
+      "meaning": "Energy an object has because of its motion."
+    },
+    {
+      "term": "Melting",
+      "meaning": "A change from a solid to a liquid."
+    },
+    {
+      "term": "Vaporization",
+      "meaning": "A change from a liquid to a gas."
+    },
+    {
+      "term": "Evaporation",
+      "meaning": "Vaporization that occurs at the surface of a liquid."
+    },
+    {
+      "term": "Condensation",
+      "meaning": "A change from a gas to a liquid."
+    },
+    {
+      "term": "Freezing",
+      "meaning": "A change from a liquid to a solid."
+    },
+    {
+      "term": "Phase change",
+      "meaning": "A physical change from one state of matter to another."
+    }
+  ],
+  "units": [],
+  "references": [
+    {
+      "id": "ma-8ms-ps1-4",
+      "source": "https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf",
+      "text": "Develop a model that describes and predicts changes in particle motion, relative spatial arrangement, temperature, and state.",
+      "section": "Massachusetts Science and Technology/Engineering Curriculum Framework — 8.MS-PS1-4",
+      "approved": true
+    },
+    {
+      "id": "acs-melting",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson5.html",
+      "text": "The water molecules moved faster. As the ice melts, the orderly arrangement collapses and the water molecules move past each other.",
+      "section": "ACS Middle School Chemistry, Lesson 2.5 — Changing State: Melting",
+      "approved": false
+    },
+    {
+      "id": "acs-evaporation",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson2.html",
+      "text": "Evaporation occurs when molecules in a liquid gain enough energy that they overcome attractions from other molecules and break away to become a gas.",
+      "section": "ACS Middle School Chemistry, Lesson 2.2 — Changing State: Evaporation",
+      "approved": false
+    },
+    {
+      "id": "acs-condensation",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson3.html",
+      "text": "In condensation, a gas (like water vapor) changes state to become a liquid (water). A real cloud is made up of tiny droplets of water.",
+      "section": "ACS Middle School Chemistry, Lesson 2.3 — Changing State: Condensation",
+      "approved": false
+    },
+    {
+      "id": "acs-freezing",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html",
+      "text": "The molecules in ice are in fixed positions but still vibrate. The molecules in ice are further apart than in liquid water.",
+      "section": "ACS Middle School Chemistry, Lesson 2.4 — Changing State: Freezing",
+      "approved": false
+    },
+    {
+      "id": "openstax-phase-plateau",
+      "source": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "text": "Plateaus in the curve (regions of constant temperature) are exhibited when the substance undergoes phase transitions.",
+      "section": "OpenStax Chemistry 2e, Section 10.3 — Heating and Cooling Curves",
+      "approved": false
+    },
+    {
+      "id": "acs-physical-change",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson1.html",
+      "text": "A physical change, such as a state change or dissolving, does not create a new substance.",
+      "section": "ACS Middle School Chemistry, Lesson 6.1 — What Is a Chemical Reaction?",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "acs-physical-change"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "ma-8ms-ps1-4"
+    },
+    {
+      "claimPath": "importantInformation.0",
+      "reference": "acs-melting"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "acs-melting"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "acs-condensation"
+    },
+    {
+      "claimPath": "importantInformation.3",
+      "reference": "acs-condensation"
+    },
+    {
+      "claimPath": "importantInformation.4",
+      "reference": "ma-8ms-ps1-4"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "ma-8ms-ps1-4"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "acs-melting"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "acs-melting"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "acs-evaporation"
+    },
+    {
+      "claimPath": "vocabulary.4.meaning",
+      "reference": "acs-evaporation"
+    },
+    {
+      "claimPath": "vocabulary.5.meaning",
+      "reference": "acs-condensation"
+    },
+    {
+      "claimPath": "vocabulary.6.meaning",
+      "reference": "acs-freezing"
+    },
+    {
+      "claimPath": "vocabulary.7.meaning",
+      "reference": "acs-physical-change"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "acs-melting"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "acs-evaporation"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "acs-condensation"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "acs-physical-change"
+    }
+  ]
+}

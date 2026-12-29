@@ -36,42 +36,108 @@
     {
       "id": "standard",
       "source": "Massachusetts Grade 6–8 Science Instructional Guidelines · https://www.doe.mass.edu/stem/ste/g6-g8.pdf",
-      "text": "Use a model to connect changes in thermal energy with the state, temperature, motion and relative positions of particles in a pure substance."
+      "text": "Use a model to connect changes in thermal energy with the state, temperature, motion and relative positions of particles in a pure substance.",
+      "section": "Massachusetts Grade 6–8 Science Instructional Guidelines — relevant learning standard",
+      "approved": true
     },
     {
       "id": "motion",
       "source": "ACS · Molecules in Motion · https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html",
-      "text": "Water molecules move even when water appears still. A higher temperature corresponds to faster average motion in the liquid."
+      "text": "Water molecules move even when water appears still. A higher temperature corresponds to faster average motion in the liquid.",
+      "section": "ACS Middle School Chemistry, Lesson 1.2 — Molecules in Motion, Key Concepts",
+      "approved": true
     },
     {
       "id": "ice",
       "source": "ACS · Freezing · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html",
-      "text": "Water molecules form an open arrangement in ice. They still vibrate. Near melting, liquid water is denser than ice."
+      "text": "Water molecules form an open arrangement in ice. They still vibrate. Near melting, liquid water is denser than ice.",
+      "section": "ACS Middle School Chemistry, Lesson 2.4 — Changing State: Freezing",
+      "approved": true
     },
     {
       "id": "melt",
       "source": "ACS · Melting · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson5.html",
-      "text": "When ice melts, water molecules leave their ordered sites and can move past each other."
+      "text": "When ice melts, water molecules leave their ordered sites and can move past each other.",
+      "section": "ACS Middle School Chemistry, Lesson 2.5 — Changing State: Melting",
+      "approved": true
     },
     {
       "id": "vapor",
       "source": "ACS · Evaporation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson2.html",
-      "text": "Molecules can leave the liquid surface. Warming water increases the rate of evaporation under otherwise similar conditions."
+      "text": "Molecules can leave the liquid surface. Warming water increases the rate of evaporation under otherwise similar conditions.",
+      "section": "ACS Middle School Chemistry, Lesson 2.2 — Changing State: Evaporation",
+      "approved": false
     },
     {
       "id": "condense",
       "source": "ACS · Condensation · https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson3.html",
-      "text": "Water vapor is invisible. Cooling can bring water molecules together as visible liquid droplets."
+      "text": "Water vapor is invisible. Cooling can bring water molecules together as visible liquid droplets.",
+      "section": "ACS Middle School Chemistry, Lesson 2.3 — Changing State: Condensation",
+      "approved": false
     },
     {
       "id": "phase",
       "source": "OpenStax · Phase Transitions · https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
-      "text": "At fixed pressure, pure water stays at its melting or boiling temperature during the corresponding equilibrium phase change."
+      "text": "At fixed pressure, pure water stays at its melting or boiling temperature during the corresponding equilibrium phase change.",
+      "section": "OpenStax Chemistry 2e, Section 10.3 — Phase Transitions",
+      "approved": false
     },
     {
       "id": "provided",
       "source": "Supplied Three States of Matter lesson brief · concept and model requirements",
-      "text": "The substance remains water. Its physical state changes. A gas fills its available space. A liquid takes its container’s shape while maintaining nearly the same volume."
+      "text": "The substance remains water. Its physical state changes. A gas fills its available space. A liquid takes its container’s shape while maintaining nearly the same volume.",
+      "section": "User-supplied lesson brief — concept and model requirements",
+      "approved": false
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "vapor"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "provided"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "provided"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "standard"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "provided"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "provided"
+    },
+    {
+      "claimPath": "vocabulary.4.meaning",
+      "reference": "provided"
+    },
+    {
+      "claimPath": "vocabulary.5.meaning",
+      "reference": "standard"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "ice"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "melt"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "condense"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "provided"
     }
   ]
 }

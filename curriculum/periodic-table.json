@@ -1,0 +1,112 @@
+{
+  "id": "periodic-table",
+  "subject": "Physical Science",
+  "gradeLevel": 8,
+  "curriculumStandard": "supporting enrichment for 8.MS-PS1-1",
+  "topic": "Periodic Table",
+  "learningObjective": "Read the element symbol and atomic number in a periodic table cell and explain how atomic number orders the elements.",
+  "wordProblem": {
+    "context": ["How can a chart help us identify an element quickly?"],
+    "question": "How can a chart help us identify an element quickly?"
+  },
+  "vocabulary": [
+    {
+      "term": "Element",
+      "meaning": "A substance made of only one type of atom."
+    },
+    {
+      "term": "Atomic number",
+      "meaning": "The number of protons in an atom’s nucleus."
+    },
+    {
+      "term": "Chemical symbol",
+      "meaning": "A one- or two-letter abbreviation for an element."
+    },
+    {
+      "term": "Periodic table",
+      "meaning": "A chart that organizes elements and information about their atoms."
+    }
+  ],
+  "units": [],
+  "references": [
+    {
+      "id": "ma-8ms-ps1-1",
+      "source": "https://www.doe.mass.edu/frameworks/scitech/2016-04.pdf",
+      "text": "Develop a model to describe that (a) atoms combine in a multitude of ways to produce pure substances which make up all of the living and nonliving things that we encounter, (b) atoms form molecules and compounds that range in size from two to thousands of atoms, and (c) mixtures are composed of different proportions of pure substances.",
+      "section": "Massachusetts Science and Technology/Engineering Curriculum Framework — 8.MS-PS1-1",
+      "approved": true
+    },
+    {
+      "id": "acs-periodic",
+      "source": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter4/lesson2.html",
+      "text": "An element is a substance made up of only one type of atom. The atomic number of an atom is equal to the number of protons in its nucleus. The periodic table arranges atoms to show characteristics and relationships.",
+      "section": "ACS Middle School Chemistry, Lesson 4.2 — The Periodic Table",
+      "approved": false
+    },
+    {
+      "id": "unit-mapping",
+      "source": "curriculum/science/grade8/matter-and-energy.yaml",
+      "text": "Periodic Table is supporting enrichment for 8.MS-PS1-1 and does not claim direct standards coverage.",
+      "section": "Lesson 09 — standards mapping and enrichment note",
+      "approved": true
+    }
+  ],
+  "claimEvidence": [
+    {
+      "claimPath": "concept.meaning",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "concept.explanation",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "importantInformation.0",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "importantInformation.1",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "importantInformation.2",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "importantInformation.3",
+      "reference": "unit-mapping"
+    },
+    {
+      "claimPath": "vocabulary.0.meaning",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "vocabulary.1.meaning",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "vocabulary.2.meaning",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "vocabulary.3.meaning",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "expectedAnswers.0",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "expectedAnswers.1",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "expectedAnswers.2",
+      "reference": "acs-periodic"
+    },
+    {
+      "claimPath": "expectedAnswers.3",
+      "reference": "unit-mapping"
+    }
+  ]
+}

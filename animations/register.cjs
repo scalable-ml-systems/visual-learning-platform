@@ -11,6 +11,12 @@ function approvalFor(approval, revision) {
     : { status: "draft", reviewer: null };
 }
 
+function registrationFor(approval, revision, draftOnly = false) {
+  return draftOnly
+    ? { status: "draft", reviewer: null }
+    : approvalFor(approval, revision);
+}
+
 function register(id) {
   if (id === "equivalent-fractions") return;
   const lesson = validate(id, true);
@@ -40,7 +46,11 @@ function register(id) {
     report,
     timing,
     revision,
-    ...approvalFor(approvals[id], revision),
+    ...registrationFor(
+      approvals[id],
+      revision,
+      process.env.VISUAL_DRAFT_ONLY === "1",
+    ),
   };
   const path = "lessons/visual-catalog.json";
   const catalog = JSON.parse(fs.readFileSync(path, "utf8")).filter(
@@ -54,4 +64,5 @@ function register(id) {
   console.log(`${entry.status} /review/visual/${id} (${revision})`);
 }
 module.exports = approvalFor;
+module.exports.registrationFor = registrationFor;
 if (require.main === module) register(process.argv[2]);

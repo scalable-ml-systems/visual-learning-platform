@@ -90,7 +90,15 @@ test("detects existing lesson assets without changing them", () => {
   const states = outputs("three-states-of-matter");
   assert.ok(states.specification);
   assert.ok(states.video);
-  assert.equal(outputs("changes-of-state").specification, null);
+  const produced = outputs("changes-of-state");
+  assert.ok(produced.specification);
+  assert.equal(produced.video, "/videos/changes-of-state.mp4");
+  assert.equal(
+    require("../scripts/curriculum/commands.cjs").readManifest().lessons[
+      "changes-of-state"
+    ].status,
+    "needs-review",
+  );
 });
 test("manifest updates preserve completed state and bump versions only for changed input", () => {
   const manifest = {
@@ -101,7 +109,9 @@ test("manifest updates preserve completed state and bump versions only for chang
         status: "rendered",
         version: 2,
         inputHash: "x",
-        outputPaths: { video: "/a.mp4" },
+        renderInputHash: "render-x",
+        narrationDurationSeconds: 240,
+        outputPaths: { video: "/a.mp4", preview: "/review/visual/a" },
         validationErrors: [],
         lastUpdated: "then",
       },
@@ -114,6 +124,9 @@ test("manifest updates preserve completed state and bump versions only for chang
     now: "later",
   });
   assert.equal(preserved.status, "rendered");
+  assert.equal(preserved.renderInputHash, "render-x");
+  assert.equal(preserved.outputPaths.preview, "/review/visual/a");
+  assert.equal(preserved.narrationDurationSeconds, 240);
   assert.equal(preserved.version, 2);
   assert.equal(preserved.lastUpdated, "later");
   const changed = upsertLessonRecord(manifest, {
