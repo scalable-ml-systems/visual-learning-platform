@@ -99,6 +99,18 @@ npm run curriculum:status -- matter-and-energy
 | `npm run build` | Create a production build of the web app. |
 | `npm start` | Serve the production build locally. |
 
+## AI Evaluation and Benchmarking
+
+The platform evaluates locally hosted language models for
+automated educational content review.
+
+The evaluation covers inference performance, resource
+utilization, mathematical and scientific correctness,
+hallucination detection, and instructional quality.
+
+See [Model Evaluation and Benchmarking](docs/evaluation.md)
+for methodology, datasets, metrics, and results.
+
 ## License
 
 [Apache License 2.0](LICENSE) · [Notices](NOTICE)
