@@ -263,3 +263,26 @@ test("current nine lesson extraction preserves the 269 finding baseline", () => 
   assert.equal(report.reconciliation.uniqueWarningTotal, 260);
   assert.equal(report.reconciliation.duplicateOccurrences, 9);
 });
+
+test("parent review dashboard lists mathematics lessons by subject and unit", () => {
+  const dashboard = engine.dashboard();
+  const lessons = dashboard.report.lessonReadiness;
+  const count = (subject, unit) =>
+    lessons.filter(
+      (lesson) => lesson.subject === subject && lesson.curriculumUnit === unit,
+    ).length;
+  assert.equal(count("Mathematics", "Fractions"), 6);
+  assert.equal(count("Mathematics", "Ratios and Unit Rates"), 4);
+  assert.equal(count("Mathematics", "Proportional Relationships"), 4);
+  assert.equal(count("Mathematics", "Percentages"), 4);
+  assert.equal(count("Mathematics", "Algebra and Equations"), 6);
+  assert.equal(count("Mathematics", "Linear Functions"), 5);
+  const fractions = lessons.filter(
+    (lesson) =>
+      lesson.subject === "Mathematics" && lesson.curriculumUnit === "Fractions",
+  );
+  assert.ok(fractions.every((lesson) => lesson.previewUrl));
+  assert.ok(
+    fractions.every((lesson) => lesson.productionStatus !== "approved"),
+  );
+});

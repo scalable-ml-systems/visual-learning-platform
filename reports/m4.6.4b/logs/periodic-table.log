@@ -1,0 +1,16 @@
+
+===== M4.6.4a pilot verification =====
+Narration cache hit: A chart for elements
+Narration cache hit: Find the symbol
+Narration cache hit: Read atomic number
+Narration cache hit: Notice the order
+Narration cache hit: Use the cell as a guide
+Pacing: 54.39s speech + 10.05s pauses = 64.44s
+Animation cache hit: periodic-table
+5 scenes, 15 captions, measured 64.44s, peak -2.6 dBFS
+Pacing audit: 64.44s video, 48.33s speech, 16.11s silence (25.0%), longest 1.11s, 0 unexplained pauses >2s, 12 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /tmp/m4.6.4a-candidates/periodic-table-video
+Candidate render isolated under /tmp/m4.6.4a-candidates; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 27 review item(s), 2 info item(s).
+

@@ -1,0 +1,1480 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T04:28:25.307Z",
+  "scope": "all",
+  "summary": {
+    "lessonsInspected": 19,
+    "passedLessons": 2,
+    "errors": 30,
+    "reviewFindings": 57,
+    "infoFindings": 10,
+    "duplicateContentFindings": 24,
+    "readability": {
+      "meanLeftPanelWords": 116.8,
+      "sentencesOverConfiguredMaximum": 0,
+      "longestSentenceWords": 21
+    },
+    "mostFrequentDefects": [
+      {
+        "ruleId": "unexplained-academic-term",
+        "count": 26
+      },
+      {
+        "ruleId": "duplicate-sentence",
+        "count": 18
+      },
+      {
+        "ruleId": "terminology-definition-varies",
+        "count": 18
+      },
+      {
+        "ruleId": "left-panel-text-length",
+        "count": 7
+      },
+      {
+        "ruleId": "missing-known-quantities",
+        "count": 5
+      },
+      {
+        "ruleId": "intentional-term-reinforcement",
+        "count": 4
+      },
+      {
+        "ruleId": "missing-result-interpretation",
+        "count": 4
+      },
+      {
+        "ruleId": "repeated-problem-statement",
+        "count": 4
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "lessonId": "adding-fractions",
+      "title": "Adding Fractions with Unlike Denominators",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational review for Grade 8)",
+      "sourceFile": "lessons/adding-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 92,
+        "vocabularyTerms": 4,
+        "sentenceCount": 42,
+        "averageSentenceWords": 7,
+        "preferredSentenceCount": 17,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 14,
+        "paragraphCount": 2,
+        "longestParagraphWords": 7,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "adding-fractions",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/adding-fractions-video.json",
+          "affectedText": "wordProblem.question: How much water did he drink altogether?\nscenes.0.lines.1: How much water did he drink altogether?",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "adding-fractions",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/adding-fractions-video.json",
+          "affectedText": "importantInformation.0: Each container holds one liter.\nscenes.0.lines.2: Each container holds one liter.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "adding-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/adding-fractions-video.json",
+          "affectedText": "Numerator\nadding-fractions: The number of equal parts being counted.\nequivalent-fractions: The top number tells us how many equal parts we are counting.\nsubtracting-fractions: The top number counts the parts being used.",
+          "reason": "The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "adding-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/adding-fractions-video.json",
+          "affectedText": "Denominator\nadding-fractions: The number of equal parts in one whole.\nequivalent-fractions: The bottom number tells us how many equal parts make up the whole.\nsubtracting-fractions: The bottom number tells how many equal parts make one whole.",
+          "reason": "The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "adding-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/adding-fractions-video.json",
+          "affectedText": "Common denominator\nadding-fractions: A denominator shared by two or more fractions.\ncomparing-fractions: A shared denominator that names equal-sized parts.\nsubtracting-fractions: A shared denominator that names equal-sized parts.",
+          "reason": "The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "atoms-and-elements",
+      "title": "Atoms and Elements",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 8.MS-PS1-1",
+      "sourceFile": "lessons/atoms-and-elements-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 137,
+        "vocabularyTerms": 4,
+        "sentenceCount": 34,
+        "averageSentenceWords": 8.1,
+        "preferredSentenceCount": 23,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 12,
+        "paragraphCount": 5,
+        "longestParagraphWords": 12,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "REVIEW",
+          "ruleId": "missing-cause-and-effect",
+          "file": "lessons/atoms-and-elements-video.json",
+          "affectedText": "Matter is made from atoms, which can join in different arrangements. An element contains one type of atom. Atoms can connect to form molecules, including compounds made from different elements. A glass of water and a piece of metal look different. Both materials are made from tiny particles. A particle model helps us look beyond what eyes can see. An atom is a tiny building block of matter. Use one circle to represent one atom in this model. The circle is a symbol, not the atom’s actual size. A molecule has two or more connected atoms. Join two different atom symbols to model a molecule. A compound has atoms from different elements. An element contains only one type of atom. A model of oxyge",
+          "reason": "Cause-and-effect reasoning was not detected in the scientific explanation.",
+          "suggestedCorrection": "State what changes and why, including the relevant condition.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: What tiny particles make up the materials around us?\nwordProblem.question: What tiny particles make up the materials around us?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/atoms-and-elements-video.json",
+          "affectedText": "vocabulary.0.meaning: A tiny building block of matter.\nexpectedAnswers.0: A tiny building block of matter.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/atoms-and-elements-video.json",
+          "affectedText": "scenes.2.lines.0: A molecule has two or more connected atoms.\nexpectedAnswers.1: A molecule has two or more connected atoms.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "137 rendered Learn words",
+          "reason": "Essential left-panel text has 137 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "atoms-and-elements",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/atoms-and-elements-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "changes-of-state",
+      "title": "Changes of State",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+      "sourceFile": "lessons/changes-of-state-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 195,
+        "vocabularyTerms": 8,
+        "sentenceCount": 59,
+        "averageSentenceWords": 7.3,
+        "preferredSentenceCount": 35,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 13,
+        "paragraphCount": 5,
+        "longestParagraphWords": 14,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "excessive-vocabulary-terms",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "8 distinct terms",
+          "reason": "The lesson has 8 distinct vocabulary terms; the configured maximum is 6.",
+          "suggestedCorrection": "Keep only essential vocabulary; preserve necessary academic terminology.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "importantInformation.0: Thermal energy moves from warmer surroundings into colder ice.\nscenes.1.lines.0: Thermal energy moves from warmer surroundings into colder ice.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "concept.meaning: A physical change from one state of matter to another.\nvocabulary.7.meaning: A physical change from one state of matter to another.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "195 rendered Learn words",
+          "reason": "Essential left-panel text has 195 words; the preferred limit is 120 and the maximum is 180.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "excessive-left-panel-text",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "195 words",
+          "reason": "Rendered Learn text exceeds the configured maximum of 180 words.",
+          "suggestedCorrection": "Review repeated and non-essential text without removing academic terminology.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "ratio",
+          "reason": "The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "temperature",
+          "reason": "The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "molecule",
+          "reason": "The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "changes-of-state",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/changes-of-state-video.json",
+          "affectedText": "Kinetic energy\nchanges-of-state: Energy an object has because of its motion.\nconduction: Energy an object has because of its motion.\nkinetic-molecular-theory: The energy an object has because of its motion.",
+          "reason": "The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "comparing-fractions",
+      "title": "Comparing Fractions",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 4.NF.A.2 (foundational prerequisite reinforcement)",
+      "sourceFile": "lessons/comparing-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 89,
+        "vocabularyTerms": 3,
+        "sentenceCount": 32,
+        "averageSentenceWords": 5.8,
+        "preferredSentenceCount": 6,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 11,
+        "paragraphCount": 3,
+        "longestParagraphWords": 10,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "comparing-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-known-quantities",
+          "file": "lessons/comparing-fractions-video.json",
+          "affectedText": "Compare two fractions by renaming them with a common denominator and find the difference between the distances.",
+          "reason": "Known quantities are not identified in the instructional text.",
+          "suggestedCorrection": "Name the supplied quantities in the Learn content or narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-fractions",
+          "severity": "REVIEW",
+          "ruleId": "missing-result-interpretation",
+          "file": "lessons/comparing-fractions-video.json",
+          "affectedText": "Gregory walks three fourths of a mile. Alex walks two thirds of a mile. Who walks farther, and what is the difference? The denominators are four and three. Twelve is a common denominator. Three fourths becomes nine twelfths. Two thirds becomes eight twelfths. Now each part has the same size. Nine twelfths is one twelfth more than eight twelfths. Gregory walks farther. The difference is one twelfth mile. We compare first, then subtract to find how much farther. Five eighths is five eighth-sized parts. Three fourths is six eighths. Alex would walk one eighth mile farther.",
+          "reason": "The narration does not clearly explain or interpret why the result fits the context.",
+          "suggestedCorrection": "Add a short reasonableness check in the story context and retain the units.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-fractions",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/comparing-fractions-video.json",
+          "affectedText": "wordProblem.context: Gregory walks 3/4 mile. Alex walks 2/3 mile.\nexpectedAnswers.0: Gregory walks 3/4 mile. Alex walks 2/3 mile.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "comparing-fractions",
+          "severity": "REVIEW",
+          "ruleId": "redundant-problem-summary",
+          "file": "lessons/comparing-fractions-video.json",
+          "affectedText": "Gregory walks 3/4 mile.",
+          "reason": "The first important-information paragraph restates most of the word problem.",
+          "suggestedCorrection": "Keep the quantities as a concise known-information summary, without repeating the full scenario.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/comparing-fractions-video.json",
+          "affectedText": "Common denominator\nadding-fractions: A denominator shared by two or more fractions.\ncomparing-fractions: A shared denominator that names equal-sized parts.\nsubtracting-fractions: A shared denominator that names equal-sized parts.",
+          "reason": "The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "comparing-unit-prices",
+      "title": "Comparing Unit Prices",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+      "sourceFile": "lessons/comparing-unit-prices-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 113,
+        "vocabularyTerms": 3,
+        "sentenceCount": 61,
+        "averageSentenceWords": 8.8,
+        "preferredSentenceCount": 42,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 15,
+        "paragraphCount": 3,
+        "longestParagraphWords": 16,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "comparing-unit-prices",
+          "severity": "ERROR",
+          "ruleId": "repeated-problem-statement",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: A pack of 4 notebooks costs $6.00. A pack of 6 notebooks costs $8.40.\nimportantInformation.0: A pack of 4 notebooks costs $6.00. A pack of 6 notebooks costs $8.40.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "comparing-unit-prices",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/comparing-unit-prices-video.json",
+          "affectedText": "ratio",
+          "reason": "The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-unit-prices",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/comparing-unit-prices-video.json",
+          "affectedText": "unit rate",
+          "reason": "The configured academic term “unit rate” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-unit-prices",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/comparing-unit-prices-video.json",
+          "affectedText": "Per\ncomparing-unit-prices: For each one item.\nunit-rates: For each one unit of the second quantity.",
+          "reason": "The term “Per” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "comparing-unit-prices",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/comparing-unit-prices-video.json",
+          "affectedText": "For every\ncomparing-unit-prices: Words that show how a quantity pairs with each group of another quantity.\nratio-language: Words that describe how two quantities are paired.",
+          "reason": "The term “For every” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "conduction",
+      "title": "Conduction",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+      "sourceFile": "lessons/conduction-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 156,
+        "vocabularyTerms": 4,
+        "sentenceCount": 33,
+        "averageSentenceWords": 8.8,
+        "preferredSentenceCount": 22,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 20,
+        "paragraphCount": 4,
+        "longestParagraphWords": 20,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "conduction",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: Why can the handle of a metal spoon warm up in hot soup?\nwordProblem.question: Why can the handle of a metal spoon warm up in hot soup?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "conduction",
+          "severity": "INFO",
+          "ruleId": "intentional-term-reinforcement",
+          "file": "lessons/conduction-video.json",
+          "affectedText": "Conduction ↔ Conduction",
+          "reason": "The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.",
+          "suggestedCorrection": "Keep the heading and definition so learners can connect the term to its meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "conduction",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "156 rendered Learn words",
+          "reason": "Essential left-panel text has 156 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "conduction",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/conduction-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "conduction",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/conduction-video.json",
+          "affectedText": "Kinetic energy\nchanges-of-state: Energy an object has because of its motion.\nconduction: Energy an object has because of its motion.\nkinetic-molecular-theory: The energy an object has because of its motion.",
+          "reason": "The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "conduction",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/conduction-video.json",
+          "affectedText": "Temperature\nconduction: A measure related to the average kinetic energy of particles.\nkinetic-molecular-theory: A measure related to the average kinetic energy of the particles in a substance.",
+          "reason": "The term “Temperature” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "convection",
+      "title": "Convection",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+      "sourceFile": "lessons/convection-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 142,
+        "vocabularyTerms": 4,
+        "sentenceCount": 33,
+        "averageSentenceWords": 8.1,
+        "preferredSentenceCount": 21,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 17,
+        "paragraphCount": 4,
+        "longestParagraphWords": 17,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "convection",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: Why does water circulate when a pot is heated from below?\nwordProblem.question: Why does water circulate when a pot is heated from below?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "convection",
+          "severity": "INFO",
+          "ruleId": "intentional-term-reinforcement",
+          "file": "lessons/convection-video.json",
+          "affectedText": "Convection ↔ Convection",
+          "reason": "The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.",
+          "suggestedCorrection": "Keep the heading and definition so learners can connect the term to its meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "convection",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/convection-video.json",
+          "affectedText": "vocabulary.1.meaning: A substance that can flow, such as a liquid or gas.\nexpectedAnswers.0: A substance that can flow, such as a liquid or gas.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "convection",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "142 rendered Learn words",
+          "reason": "Essential left-panel text has 142 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "convection",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/convection-video.json",
+          "affectedText": "temperature",
+          "reason": "The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "convection",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/convection-video.json",
+          "affectedText": "thermal energy",
+          "reason": "The configured academic term “thermal energy” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "dividing-fractions",
+      "title": "Dividing Fractions",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 6.NS.A.1 (Grade 6 prerequisite reinforcement)",
+      "sourceFile": "lessons/dividing-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 96,
+        "vocabularyTerms": 3,
+        "sentenceCount": 30,
+        "averageSentenceWords": 7.2,
+        "preferredSentenceCount": 13,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 13,
+        "paragraphCount": 3,
+        "longestParagraphWords": 10,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "dividing-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-known-quantities",
+          "file": "lessons/dividing-fractions-video.json",
+          "affectedText": "Use equal-sized groups to find how many one-quarter-liter bottles can be filled from one and one-half liters.",
+          "reason": "Known quantities are not identified in the instructional text.",
+          "suggestedCorrection": "Name the supplied quantities in the Learn content or narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "dividing-fractions",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/dividing-fractions-video.json",
+          "affectedText": "wordProblem.question: How many bottles can he fill?\nscenes.0.lines.2: How many bottles can he fill?",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        }
+      ]
+    },
+    {
+      "lessonId": "equivalent-fractions",
+      "title": "Equivalent Fractions",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 4.NF.A.1 (foundational review for Grade 8)",
+      "sourceFile": "lessons/equivalent-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 86,
+        "vocabularyTerms": 2,
+        "sentenceCount": 31,
+        "averageSentenceWords": 6.4,
+        "preferredSentenceCount": 10,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 13,
+        "paragraphCount": 2,
+        "longestParagraphWords": 10,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "REVIEW",
+          "ruleId": "multiple-primary-objectives",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Compare fractions of equal-sized wholes. Explain how different numbers of equal parts can represent the same amount.",
+          "reason": "The objective contains multiple sentences and may describe more than one primary outcome.",
+          "suggestedCorrection": "Keep one measurable objective; move supporting outcomes into the storyboard.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-known-quantities",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Compare fractions of equal-sized wholes. Explain how different numbers of equal parts can represent the same amount.",
+          "reason": "Known quantities are not identified in the instructional text.",
+          "suggestedCorrection": "Name the supplied quantities in the Learn content or narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-mathematical-calculation",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Equivalent Fractions",
+          "reason": "No structured calculation or worked mathematical expression is available for validation.",
+          "suggestedCorrection": "Add the worked calculation to the lesson's deterministic calculation data.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "REVIEW",
+          "ruleId": "missing-result-interpretation",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Gregory and Alex each have a pizza of the same size. Who eats more pizza? Gregory's pizza has four equal slices. He eats two slices. That's two fourths. Alex's pizza has eight equal slices. He eats four slices. That's four eighths. Watch what happens when we cut each of Gregory's four slices in half. We now have eight equal slices. The amount of pizza eaten stays the same. Two fourths and four eighths are equivalent fractions. Both represent one half. The numerator counts the equal parts. The denominator tells us how many equal parts make up the whole. Gregory and Alex ate the same amount of pizza. Each ate half a pizza.",
+          "reason": "The narration does not clearly explain or interpret why the result fits the context.",
+          "suggestedCorrection": "Add a short reasonableness check in the story context and retain the units.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-comprehension-questions",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "2 questions",
+          "reason": "At least 3 optional comprehension questions are required.",
+          "suggestedCorrection": "Add optional verbal questions with matching expected answers.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "ERROR",
+          "ruleId": "repeated-question",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "wordProblem.question: Who ate more pizza?\nreviewQuestions.0: Who ate more pizza?",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Numerator\nadding-fractions: The number of equal parts being counted.\nequivalent-fractions: The top number tells us how many equal parts we are counting.\nsubtracting-fractions: The top number counts the parts being used.",
+          "reason": "The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/equivalent-fractions-video.json",
+          "affectedText": "Denominator\nadding-fractions: The number of equal parts in one whole.\nequivalent-fractions: The bottom number tells us how many equal parts make up the whole.\nsubtracting-fractions: The bottom number tells how many equal parts make one whole.",
+          "reason": "The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "equivalent-ratios",
+      "title": "Equivalent Ratios",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 6.RP.A.3 (Grade 6 prerequisite reinforcement)",
+      "sourceFile": "lessons/equivalent-ratios-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 124,
+        "vocabularyTerms": 3,
+        "sentenceCount": 59,
+        "averageSentenceWords": 9.1,
+        "preferredSentenceCount": 40,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 21,
+        "paragraphCount": 3,
+        "longestParagraphWords": 13,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "equivalent-ratios",
+          "severity": "ERROR",
+          "ruleId": "repeated-problem-statement",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: A juice recipe uses 2 cups of concentrate and 5 cups of water.\nimportantInformation.0: A juice recipe uses 2 cups of concentrate and 5 cups of water.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "equivalent-ratios",
+          "severity": "INFO",
+          "ruleId": "intentional-term-reinforcement",
+          "file": "lessons/equivalent-ratios-video.json",
+          "affectedText": "Equivalent Ratios ↔ Equivalent ratios",
+          "reason": "The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.",
+          "suggestedCorrection": "Keep the heading and definition so learners can connect the term to its meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-ratios",
+          "severity": "REVIEW",
+          "ruleId": "complex-sentence",
+          "file": "lessons/equivalent-ratios-video.json",
+          "affectedText": "concept.meaning: Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.",
+          "reason": "This 21-word sentence uses 2 clause connectors and may be difficult to process in one pass.",
+          "suggestedCorrection": "Break it into short direct sentences where each carries one idea. Keep necessary terminology.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "equivalent-ratios",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "124 rendered Learn words",
+          "reason": "Essential left-panel text has 124 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "heating-and-cooling-curves",
+      "title": "Heating and Cooling Curves",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+      "sourceFile": "lessons/heating-and-cooling-curves-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 178,
+        "vocabularyTerms": 4,
+        "sentenceCount": 34,
+        "averageSentenceWords": 9.2,
+        "preferredSentenceCount": 25,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 17,
+        "paragraphCount": 4,
+        "longestParagraphWords": 17,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: What does a flat section on a heating curve tell us about a substance?\nwordProblem.question: What does a flat section on a heating curve tell us about a substance?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "178 rendered Learn words",
+          "reason": "Essential left-panel text has 178 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "slope",
+          "reason": "The configured academic term “slope” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "temperature",
+          "reason": "The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "thermal energy",
+          "reason": "The configured academic term “thermal energy” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "melting",
+          "reason": "The configured academic term “melting” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "heating-and-cooling-curves",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/heating-and-cooling-curves-video.json",
+          "affectedText": "freezing",
+          "reason": "The configured academic term “freezing” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "kinetic-molecular-theory",
+      "title": "Kinetic Molecular Theory",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+      "sourceFile": "lessons/kinetic-molecular-theory-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 75,
+        "vocabularyTerms": 3,
+        "sentenceCount": 27,
+        "averageSentenceWords": 7.5,
+        "preferredSentenceCount": 12,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 14,
+        "paragraphCount": 3,
+        "longestParagraphWords": 12,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "kinetic-molecular-theory",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/kinetic-molecular-theory-video.json",
+          "affectedText": "molecule",
+          "reason": "The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "kinetic-molecular-theory",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/kinetic-molecular-theory-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "kinetic-molecular-theory",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/kinetic-molecular-theory-video.json",
+          "affectedText": "Kinetic energy\nchanges-of-state: Energy an object has because of its motion.\nconduction: Energy an object has because of its motion.\nkinetic-molecular-theory: The energy an object has because of its motion.",
+          "reason": "The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "kinetic-molecular-theory",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/kinetic-molecular-theory-video.json",
+          "affectedText": "Temperature\nconduction: A measure related to the average kinetic energy of particles.\nkinetic-molecular-theory: A measure related to the average kinetic energy of the particles in a substance.",
+          "reason": "The term “Temperature” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "multiplying-fractions",
+      "title": "Multiplying Fractions",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 5.NF.B.4 (foundational prerequisite reinforcement)",
+      "sourceFile": "lessons/multiplying-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 100,
+        "vocabularyTerms": 3,
+        "sentenceCount": 31,
+        "averageSentenceWords": 6.9,
+        "preferredSentenceCount": 11,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 15,
+        "paragraphCount": 3,
+        "longestParagraphWords": 8,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "multiplying-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-known-quantities",
+          "file": "lessons/multiplying-fractions-video.json",
+          "affectedText": "Model one half of three fourths as an area and calculate the resulting fraction of a cup.",
+          "reason": "Known quantities are not identified in the instructional text.",
+          "suggestedCorrection": "Name the supplied quantities in the Learn content or narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "multiplying-fractions",
+          "severity": "REVIEW",
+          "ruleId": "missing-result-interpretation",
+          "file": "lessons/multiplying-fractions-video.json",
+          "affectedText": "The full recipe uses three fourths cup of milk. Gregory makes half of the recipe. How much milk should he measure? We are finding one fraction of a quantity. That calls for multiplication. The first factor is one half. The full amount is three fourths cup. We show it as three of four equal columns. A second split divides those three columns into two equal rows. The whole grid has eight equal parts. Three parts are in one half of the shaded amount. One half times three fourths equals three eighths. Gregory needs three eighths cup of milk. Three eighths is half of three fourths. Two thirds of three fourths cup is one half cup.",
+          "reason": "The narration does not clearly explain or interpret why the result fits the context.",
+          "suggestedCorrection": "Add a short reasonableness check in the story context and retain the units.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "periodic-table",
+      "title": "Periodic Table",
+      "subject": "Physical Science",
+      "curriculumStandard": "supporting enrichment for 8.MS-PS1-1",
+      "sourceFile": "lessons/periodic-table-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 139,
+        "vocabularyTerms": 4,
+        "sentenceCount": 33,
+        "averageSentenceWords": 8,
+        "preferredSentenceCount": 22,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 15,
+        "paragraphCount": 4,
+        "longestParagraphWords": 15,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "periodic-table",
+          "severity": "REVIEW",
+          "ruleId": "missing-cause-and-effect",
+          "file": "lessons/periodic-table-video.json",
+          "affectedText": "A chart organizes information about elements and their atoms. Each element has an identifying atomic number and symbol. The periodic table arranges elements by increasing atomic number and reveals relationships. A chemistry chart contains boxes for elements. How can one box identify an element? Let’s read the information in a single cell. A cell shows a chemical symbol and element name. The symbol is a short label for that element. For example, the symbol O identifies oxygen. The atomic number tells the number of protons. For oxygen, the atomic number is eight. That number identifies the proton count in an oxygen atom. The table places elements in increasing atomic number. Hydrogen is 1, hel",
+          "reason": "Cause-and-effect reasoning was not detected in the scientific explanation.",
+          "suggestedCorrection": "State what changes and why, including the relevant condition.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "periodic-table",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: How can a chart help us identify an element quickly?\nwordProblem.question: How can a chart help us identify an element quickly?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "periodic-table",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/periodic-table-video.json",
+          "affectedText": "vocabulary.1.meaning: The number of protons in an atom’s nucleus.\nexpectedAnswers.0: The number of protons in an atom’s nucleus.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "periodic-table",
+          "severity": "INFO",
+          "ruleId": "left-panel-text-length",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "139 rendered Learn words",
+          "reason": "Essential left-panel text has 139 words; the preferred limit is 120.",
+          "suggestedCorrection": "Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "periodic-table",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/periodic-table-video.json",
+          "affectedText": "atom",
+          "reason": "The configured academic term “atom” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "radiation",
+      "title": "Radiation",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
+      "sourceFile": "lessons/radiation-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 117,
+        "vocabularyTerms": 4,
+        "sentenceCount": 32,
+        "averageSentenceWords": 7.4,
+        "preferredSentenceCount": 16,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 16,
+        "paragraphCount": 4,
+        "longestParagraphWords": 16,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "radiation",
+          "severity": "REVIEW",
+          "ruleId": "missing-cause-and-effect",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "Energy transfer by electromagnetic waves. Radiation can carry energy from a warmer source to another object without direct contact between them. Sunlight crosses space before reaching Earth. How can energy travel across that gap? This transfer does not need the Sun and Earth to touch. Radiation transfers energy by electromagnetic waves. Draw a simple wave path from the Sun toward Earth. The wave drawing is a model, not a picture of visible light alone. Energy carried by radiation reaches Earth’s surface. The surface absorbs some of that energy and warms. The Sun and Earth remain separated during transfer. Conduction transfers energy through contact. Convection transfers energy through moving",
+          "reason": "Cause-and-effect reasoning was not detected in the scientific explanation.",
+          "suggestedCorrection": "State what changes and why, including the relevant condition.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: How can sunlight warm your skin across open space?\nwordProblem.question: How can sunlight warm your skin across open space?",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "importantInformation.1: Radiation transfers energy by electromagnetic waves.\nscenes.1.lines.0: Radiation transfers energy by electromagnetic waves.",
+          "reason": "The lesson source repeats the same normalized sentence or problem statement across instructional sections.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "INFO",
+          "ruleId": "intentional-term-reinforcement",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "Radiation ↔ Radiation",
+          "reason": "The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.",
+          "suggestedCorrection": "Keep the heading and definition so learners can connect the term to its meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "ERROR",
+          "ruleId": "duplicate-sentence",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "concept.meaning: Energy transfer by electromagnetic waves.\nvocabulary.0.meaning: Energy transfer by electromagnetic waves.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "particle",
+          "reason": "The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "conduction",
+          "reason": "The configured academic term “conduction” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "radiation",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/radiation-video.json",
+          "affectedText": "convection",
+          "reason": "The configured academic term “convection” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "ratio-language",
+      "title": "Understanding Ratios",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 6.RP.A.1 (Grade 6 prerequisite reinforcement)",
+      "sourceFile": "lessons/ratio-language-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 93,
+        "vocabularyTerms": 3,
+        "sentenceCount": 55,
+        "averageSentenceWords": 7.5,
+        "preferredSentenceCount": 33,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 15,
+        "paragraphCount": 3,
+        "longestParagraphWords": 9,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "ratio-language",
+          "severity": "ERROR",
+          "ruleId": "repeated-problem-statement",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: A fruit basket contains 3 apples and 5 oranges.\nimportantInformation.0: A fruit basket contains 3 apples and 5 oranges.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "ratio-language",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/ratio-language-video.json",
+          "affectedText": "For every\ncomparing-unit-prices: Words that show how a quantity pairs with each group of another quantity.\nratio-language: Words that describe how two quantities are paired.",
+          "reason": "The term “For every” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "states-of-matter",
+      "title": "Three States of Matter",
+      "subject": "Physical Science",
+      "curriculumStandard": "Massachusetts 8.MS-PS1-4",
+      "sourceFile": "lessons/states-of-matter-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 96,
+        "vocabularyTerms": 6,
+        "sentenceCount": 44,
+        "averageSentenceWords": 6.7,
+        "preferredSentenceCount": 17,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 14,
+        "paragraphCount": 1,
+        "longestParagraphWords": 8,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "states-of-matter",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/states-of-matter-video.json",
+          "affectedText": "molecule",
+          "reason": "The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "states-of-matter",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/states-of-matter-video.json",
+          "affectedText": "condensation",
+          "reason": "The configured academic term “condensation” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "subtracting-fractions",
+      "title": "Subtracting Fractions with Unlike Denominators",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational prerequisite reinforcement)",
+      "sourceFile": "lessons/subtracting-fractions-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 94,
+        "vocabularyTerms": 3,
+        "sentenceCount": 31,
+        "averageSentenceWords": 6.5,
+        "preferredSentenceCount": 11,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 12,
+        "paragraphCount": 3,
+        "longestParagraphWords": 8,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "subtracting-fractions",
+          "severity": "ERROR",
+          "ruleId": "missing-known-quantities",
+          "file": "lessons/subtracting-fractions-video.json",
+          "affectedText": "Use equivalent fractions and a visual model to subtract fractions with unlike denominators and explain the remaining amount.",
+          "reason": "Known quantities are not identified in the instructional text.",
+          "suggestedCorrection": "Name the supplied quantities in the Learn content or narration.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "subtracting-fractions",
+          "severity": "REVIEW",
+          "ruleId": "missing-result-interpretation",
+          "file": "lessons/subtracting-fractions-video.json",
+          "affectedText": "A bottle starts with three fourths of a liter. Gregory drinks one third of a liter. How much water remains in the bottle? We know the starting amount and the amount taken away. Subtraction finds the amount that remains. We need equal-sized parts before we subtract. The denominators are four and three. Twelve is a common denominator for both fractions. Three fourths becomes nine twelfths. One third becomes four twelfths. Now all parts are the same size. Nine twelfths minus four twelfths leaves five twelfths. Five twelfths of a liter remains. That is less than the original three fourths liter. If two thirds remains and one sixth is used, one half remains.",
+          "reason": "The narration does not clearly explain or interpret why the result fits the context.",
+          "suggestedCorrection": "Add a short reasonableness check in the story context and retain the units.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "subtracting-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/subtracting-fractions-video.json",
+          "affectedText": "Numerator\nadding-fractions: The number of equal parts being counted.\nequivalent-fractions: The top number tells us how many equal parts we are counting.\nsubtracting-fractions: The top number counts the parts being used.",
+          "reason": "The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "subtracting-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/subtracting-fractions-video.json",
+          "affectedText": "Denominator\nadding-fractions: The number of equal parts in one whole.\nequivalent-fractions: The bottom number tells us how many equal parts make up the whole.\nsubtracting-fractions: The bottom number tells how many equal parts make one whole.",
+          "reason": "The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "subtracting-fractions",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/subtracting-fractions-video.json",
+          "affectedText": "Common denominator\nadding-fractions: A denominator shared by two or more fractions.\ncomparing-fractions: A shared denominator that names equal-sized parts.\nsubtracting-fractions: A shared denominator that names equal-sized parts.",
+          "reason": "The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    },
+    {
+      "lessonId": "unit-rates",
+      "title": "Unit Rates",
+      "subject": "Math",
+      "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+      "sourceFile": "lessons/unit-rates-video.json",
+      "component": "components/VisualLessonPlayer.tsx",
+      "metrics": {
+        "essentialLeftPanelWords": 97,
+        "vocabularyTerms": 3,
+        "sentenceCount": 59,
+        "averageSentenceWords": 8,
+        "preferredSentenceCount": 39,
+        "preferredSentenceRange": "8-16",
+        "sentencesOverMaximum": 0,
+        "longestSentenceWords": 15,
+        "paragraphCount": 3,
+        "longestParagraphWords": 8,
+        "hasRenderedLearnDom": true,
+        "hasNarration": true
+      },
+      "findings": [
+        {
+          "lessonId": "unit-rates",
+          "severity": "ERROR",
+          "ruleId": "repeated-problem-statement",
+          "file": "components/VisualLessonPlayer.tsx (rendered Learn DOM)",
+          "affectedText": "wordProblem.context: A cyclist travels 36 miles in 3 hours.\nimportantInformation.0: A cyclist travels 36 miles in 3 hours.",
+          "reason": "The rendered learner DOM contains the same normalized sentence or question more than once.",
+          "suggestedCorrection": "Keep the statement once; preserve deliberate reinforcement by paraphrasing it at the final summary.",
+          "deterministicCorrectionPossible": true
+        },
+        {
+          "lessonId": "unit-rates",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/unit-rates-video.json",
+          "affectedText": "ratio",
+          "reason": "The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "unit-rates",
+          "severity": "REVIEW",
+          "ruleId": "unexplained-academic-term",
+          "file": "lessons/unit-rates-video.json",
+          "affectedText": "quotient",
+          "reason": "The configured academic term “quotient” appears in learner-facing content but has no matching vocabulary definition or concept heading.",
+          "suggestedCorrection": "Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.",
+          "deterministicCorrectionPossible": false
+        },
+        {
+          "lessonId": "unit-rates",
+          "severity": "REVIEW",
+          "ruleId": "terminology-definition-varies",
+          "file": "lessons/unit-rates-video.json",
+          "affectedText": "Per\ncomparing-unit-prices: For each one item.\nunit-rates: For each one unit of the second quantity.",
+          "reason": "The term “Per” has different definitions across selected lessons. The differences may be appropriate by context, but need review.",
+          "suggestedCorrection": "Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.",
+          "deterministicCorrectionPossible": false
+        }
+      ]
+    }
+  ]
+}

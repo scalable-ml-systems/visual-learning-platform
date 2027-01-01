@@ -1,0 +1,809 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:19:35] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/d593e92b                         
+                             a3f36aba86607227a26c22200a                         
+                             863c7502a4b93b8f781337a3ae                         
+                             5e1c.mp4'                                          
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/da9c7323                         
+                             a01e6d01e514fcd7ba6d954457                         
+                             747475f420478e7fc3b3c7c00f                         
+                             bf59.mp4'                                          
+[12/31/26 00:19:36] INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/e7ff7341                         
+                             e83a0fb4577ba383d66ef9e062                         
+                             1202ea0ca64ca882c0c271f60d                         
+                             ff02.mp4'                                          
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/d49156d5                         
+                             847dcf6bf6f65a327f992b0ff4                         
+                             409d648bb1747be96bd57f858a                         
+                             d825.mp4'                                          
+[12/31/26 00:19:37] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/d43d7773                         
+                             14c4772c8d5c1e8d20d4e615a7                         
+                             40f4e67c7bf83bc7869cf56d4a                         
+                             e7a4.mp4'                                          
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/cc858324                         
+                             1881b72eef95755ff5042ad321                         
+                             1991c644b52b7d7d6bb7cf82cb                         
+                             933e.mp4'                                          
+[12/31/26 00:19:38] INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/4222cb95                         
+                             a6e8fedf13257ea874e9a180d7                         
+                             faa490c26bdc3023ecfc6f09ac                         
+                             a5ea.mp4'                                          
+                    INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/248faa89                         
+                             2ff4069ba9b9f218e235c28f07                         
+                             63023106510738ab172518eee6                         
+                             5224.mp4'                                          
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/4514f216                         
+                             72f308fbcf609225c13fbe8420                         
+                             72ecb1b063aea4e69617822bc6                         
+                             5202.mp4'                                          
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a9c22bda                         
+                             c46635981d7bcae348e1922b7e                         
+                             bda8b25a845ea027f86e829b56                         
+                             fa01.mp4'                                          
+                    INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/e4378a19                         
+                             44dffa016fc31692b4f842f715                         
+                             481106a47d918b363f3c89cdc1                         
+                             09bb.mp4'                                          
+[12/31/26 00:19:39] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/9fb5c4dc                         
+                             0994cc2c7d3d8ca5fbb239ee54                         
+                             d51cf2940f1c3a2caa9243d5d7                         
+                             aa03.mp4'                                          
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/426f7a66                         
+                             a66aa5432a4f2cbd800a2e2d99                         
+                             962515b96183d6589c65419d7b                         
+                             82ad.mp4'                                          
+[12/31/26 00:19:40] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/9ee2a14a                         
+                             93a425e1bc0bf6b7ec6c5dfb92                         
+                             b35946eb080be806c74220c843                         
+                             b2b7.mp4'                                          
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/19ac5f55                         
+                             37e349d0e45e2f818fb1163f14                         
+                             4e2d12d45ad2633d08a8e5ab5a                         
+                             636d.mp4'                                          
+[12/31/26 00:19:41] INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/6342eeda                         
+                             136a97197a5cedc912e71d9387                         
+                             ca80fd07685531652908446661                         
+                             0abd.mp4'                                          
+                    INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/79e7a345                         
+                             ad267fe0d67841702fce3ffe44                         
+                             d6e7d7f678d9c27a0bf4a9a0f3                         
+                             bbfe.mp4'                                          
+[12/31/26 00:19:42] INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a8520727                         
+                             a5a4677aaeeaadc295df7a7e04                         
+                             3b55ecf21e741bdcceefc7271a                         
+                             c7fb.mp4'                                          
+[12/31/26 00:19:43] INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/c3837188                         
+                             0a93c7752d3869e0159162c93d                         
+                             b42a0fe1c20fc24b052a36076b                         
+                             2cc3.mp4'                                          
+                    INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/f3fe0158                         
+                             8db3bfd0b7b1d67410484bf634                         
+                             73af5dfec155db943447893901                         
+                             0ea3.mp4'                                          
+                    INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/c01ad4d9                         
+                             a82ecac606e3a8aa3b733710b9                         
+                             e517d5e99f4af623edefbc5761                         
+                             4d53.mp4'                                          
+                    INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/04bbec55                         
+                             3833081f86510b7ae77af2104a                         
+                             a98459f6ab55b71c7502922c99                         
+                             d1d4.mp4'                                          
+[12/31/26 00:19:44] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/dccc2eae                         
+                             14390314b44e9f5ffeb7b0f01b                         
+                             8827c021cfc5cac73e580627d4                         
+                             b848.mp4'                                          
+                    INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/73d88461                         
+                             b2b61572c7a638e1511a20f954                         
+                             0cc302759a634e7567830e8a7b                         
+                             caee.mp4'                                          
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/3cc29999                         
+                             ae8635880587d9ffb4e1891ef9                         
+                             9a8b3c2e1576f13a908df3d5ef                         
+                             d820.mp4'                                          
+[12/31/26 00:19:45] INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a3829d09                         
+                             9098c8e8663c09727f9eef6058                         
+                             88342208c5271080c9ca0a9267                         
+                             67e3.mp4'                                          
+[12/31/26 00:19:46] INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/7ac5b866                         
+                             5e2b950210e4ff3d3969a32445                         
+                             f0ba1bdf2c033051e2477e74d1                         
+                             1e08.mp4'                                          
+                    INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/618e3f9b                         
+                             a056171296c200e66b86ab6b8a                         
+                             8c2ad6233d07b081024aa67e8b                         
+                             4f45.mp4'                                          
+                    INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/65641306                         
+                             0484d2022cc446c50863cf1d6d                         
+                             8482e39b5f2bae51e672cdc18b                         
+                             1009.mp4'                                          
+[12/31/26 00:19:47] INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/ca206c0b                         
+                             e3f1acf1f4c2cdf6b54df181e9                         
+                             59d3e23c372c4cac123f857a66                         
+                             3985.mp4'                                          
+                    INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a78d7597                         
+                             911b71c7741401086515286744                         
+                             f911d752bae2f25573995e4631                         
+                             cf35.mp4'                                          
+[12/31/26 00:19:48] INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/f9c7f128                         
+                             a7139e115ce66495a13a442e05                         
+                             723ecdcef63e8d21378cdc0c61                         
+                             823d.mp4'                                          
+                    INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/0d6b6861                         
+                             11957375b91a2885d87a13c309                         
+                             4ee86c0d2a7febee70fbcfe7d7                         
+                             ad5e.mp4'                                          
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/5eb9c05f                         
+                             da483436254267ef07499d5dba                         
+                             a045c6c5c6918d628379613e5b                         
+                             db53.mp4'                                          
+[12/31/26 00:19:49] INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/3ad183a1                         
+                             32b2ba9f0c92c8bf8de29c2ded                         
+                             b4910a1e6c0e77d5bc43b49ed5                         
+                             77c4.mp4'                                          
+                    INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/60ecaa73                         
+                             85a1df23e4c2bcffd8077f73cd                         
+                             d735a48970dd2e02ca10c3c3da                         
+                             f13b.mp4'                                          
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/7bdf7005                         
+                             210879759441ab98791b4ec4cc                         
+                             a57f2857b9fe87b253d22e03c5                         
+                             a7d0.mp4'                                          
+[12/31/26 00:19:50] INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/5648fff7                         
+                             551078d9f5b3bf426da1d08cd9                         
+                             04a9d74dc9e207db3dc230f55a                         
+                             09ad.mp4'                                          
+[12/31/26 00:19:51] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/4df624e2                         
+                             797b04d54fed98265b6652ec63                         
+                             fa4ea0323d91d9edd4a53410bb                         
+                             ec40.mp4'                                          
+                    INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/4011fc03                         
+                             fc5ff996cf53fbccf26c3cdf6a                         
+                             80d6cb30964694784f99b68414                         
+                             b022.mp4'                                          
+[12/31/26 00:19:52] INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/f127ae48                         
+                             7a9c95a991971dc43a75aab40e                         
+                             d5d03f1a88c7a673d86c23ee15                         
+                             aa38.mp4'                                          
+                    INFO     Animation 41 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/1a9ff0dc                         
+                             e96f8eba474c2fadc18f305f43                         
+                             e1de15a9d24e2a49c98701bc42                         
+                             5d29.mp4'                                          
+                    INFO     Animation 42 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/aff0764b                         
+                             544ffd6b6c540f4c4f7b418dae                         
+                             651fe0c52c728c57d75d99431d                         
+                             539f.mp4'                                          
+                    INFO     Animation 43 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/2e2cd478                         
+                             edd83c3b0acaf2740339630e49                         
+                             fe6f69430e0f9a635291ab729b                         
+                             528e.mp4'                                          
+                    INFO     Animation 44 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/64b3f6d9                         
+                             18c454143f8eb9f41ee72e2c32                         
+                             b54b2a2d61d86b8b1b019c931b                         
+                             7416.mp4'                                          
+[12/31/26 00:19:53] INFO     Animation 45 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/039c2157                         
+                             bbfb4643057567b06950b5f8c3                         
+                             1f33d90b57fe275328cb34125b                         
+                             eb74.mp4'                                          
+[12/31/26 00:19:54] INFO     Animation 46 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/1c782959                         
+                             ffb5b02f0a1b6e2822237e202f                         
+                             4dc24012ba6a733ffcb13e6fd3                         
+                             af71.mp4'                                          
+                    INFO     Animation 47 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/d8933483                         
+                             421a68863cff2028b6aad78a2e                         
+                             ba4d29cf95e628f16be947b744                         
+                             3285.mp4'                                          
+[12/31/26 00:19:55] INFO     Animation 48 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/8c05e3c5                         
+                             9a289fd4dac73e394beb7bc418                         
+                             88161fd451674fcaf26e940ac9                         
+                             5e4c.mp4'                                          
+                    INFO     Animation 49 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/ba51947c                         
+                             7e976310c121d63afe0a0c5921                         
+                             abfb42e9fd05ff22f28ec52cdc                         
+                             38a5.mp4'                                          
+[12/31/26 00:19:56] INFO     Animation 50 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/115d91b6                         
+                             c17d638af7c00b2e1aa2f57776                         
+                             f82041f7c85f8d275a898d98c1                         
+                             9ed2.mp4'                                          
+[12/31/26 00:19:57] INFO     Animation 51 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a9d7f3a5                         
+                             b37f998f94e057a67e7de76bf3                         
+                             597e43168568999f99bf8e3652                         
+                             beca.mp4'                                          
+                    INFO     Animation 52 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/5d74a273                         
+                             194e8b47454b8e017aa03c5ea1                         
+                             8f13e98d85e062097d5fc69f0f                         
+                             af38.mp4'                                          
+                    INFO     Animation 53 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/a3aa6ee5                         
+                             a4edcf9bb0cc63cf74633d2925                         
+                             57595bd52234ef30123446cd97                         
+                             2440.mp4'                                          
+                    INFO     Animation 54 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/1873f639                         
+                             1707e9b3fa332a660c6a176d34                         
+                             bdeadb7789d1f88631081e5ad3                         
+                             66a7.mp4'                                          
+                    INFO     Animation 55 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/6b005918                         
+                             d2254917b2f6d3af98320eb5de                         
+                             4108526c1d0cb719aebb70431e                         
+                             c8cf.mp4'                                          
+[12/31/26 00:19:58] INFO     Animation 56 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/ad83dcde                         
+                             6dfe2ae0fedfafa99dd0b00138                         
+                             3c392f5bc20927cbaef2d950f7                         
+                             8b62.mp4'                                          
+                    INFO     Animation 57 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/aad20bda                         
+                             651c1631bed81e2c9c07a2ad5e                         
+                             0c87800d8275a84e1dd95666c0                         
+                             d565.mp4'                                          
+[12/31/26 00:19:59] INFO     Animation 58 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/cc2536fc                         
+                             a44ed5d99aadc970a4abb88ba5                         
+                             84cb9d76926274bb241aac62e2                         
+                             2e59.mp4'                                          
+[12/31/26 00:20:00] INFO     Animation 59 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/01fc3994                         
+                             21afc6fded12dc4f6947774525                         
+                             e690007f8630efed47b7f222bc                         
+                             111b.mp4'                                          
+[12/31/26 00:20:01] INFO     Animation 60 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/83cdf2d7                         
+                             ca6e77f5a468230253f01a3c1e                         
+                             64260a50e1eea6ccd71e4fbea3                         
+                             20d8.mp4'                                          
+                    INFO     Animation 61 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/d73041b3                         
+                             e22086d54380e7163e7809e876                         
+                             704f7474e73b33abb226d528bf                         
+                             7384.mp4'                                          
+[12/31/26 00:20:02] INFO     Animation 62 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/partial_m                         
+                             ovie_files/Lesson/580655e9                         
+                             56523e2127e1015b97464f8ed0                         
+                             117da2f3a8777e67eb12cdf145                         
+                             5043.mp4'                                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/changes-of-state-                         
+                             video/media/videos/changes                         
+                             _of_state/720p16/Lesson.mp                         
+                             4'                                                 
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 63 animations                               
+An ice cube rests on a warm kitchen counter. ɐn ˈaɪs kjˈuːb ɹˈɛsts ˌɔn ɐ wˈɔːɹm kˈɪtʃən kˈaʊntɚ.
+What happens to the solid ice? wˌʌt hˈæpənz tə ðə sˈɑːlɪd ˈaɪs?
+Where does the ice go when it melts? wˌɛɹ dˈʌz ðɪ ˈaɪs ɡˌoʊ wɛn ɪt mˈɛlts?
+Let's use a particle model to follow the change. lˈɛts jˈuːs ɐ pˈɑːɹɾɪkəl mˈɑːdəl tə fˈɑːloʊ ðə tʃˈeɪndʒ.
+Thermal energy moves from warmer surroundings into colder ice. θˈɜːməl ˈɛnɚdʒi mˈuːvz fɹʌm wˈɔːɹmɚ sɚɹˈaʊndɪŋz ˌɪntʊ kˈoʊldɚɹ ˈaɪs.
+Before melting, added energy makes ice molecules move faster. bᵻfˌɔːɹ mˈɛltɪŋ, ˈædᵻd ˈɛnɚdʒi mˌeɪks ˈaɪs mˈɑːlɪkjˌuːlz mˈuːv fˈæstɚ.
+During melting, the temperature stays steady at constant pressure. dˈʊɹɹɪŋ mˈɛltɪŋ, ðə tˈɛmpɹɪtʃɚ stˈeɪz stˈɛdi æt kˈɑːnstənt pɹˈɛʃɚ.
+Added energy changes the arrangement as ice becomes liquid. ˈædᵻd ˈɛnɚdʒi tʃˈeɪndʒᵻz ðɪ ɚɹˈeɪndʒmənt æz ˈaɪs bɪkˌʌmz lˈɪkwɪd.
+Melting changes a solid into a liquid. mˈɛltɪŋ tʃˈeɪndʒᵻz ɐ sˈɑːlɪd ˌɪntʊ ɐ lˈɪkwɪd.
+In liquid water, molecules move past one another and stay close. ɪn lˈɪkwɪd wˈɔːɾɚ, mˈɑːlɪkjˌuːlz mˈuːv pˈæst wˈʌn ɐnˈʌðɚ ænd stˈeɪ klˈoʊs.
+With enough energy, liquid water can become water vapor. wɪð ɪnˈʌf ˈɛnɚdʒi, lˈɪkwɪd wˈɔːɾɚ kæn bɪkˌʌm wˈɔːɾɚ vˈeɪpɚ.
+Vaporization changes a liquid into a gas. vˌeɪpɚɹᵻzˈeɪʃən tʃˈeɪndʒᵻz ɐ lˈɪkwɪd ˌɪntʊ ɐ ɡˈæs.
+Evaporation is vaporization at the liquid surface. ɪvˌæpɚɹˈeɪʃən ɪz vˌeɪpɚɹᵻzˈeɪʃən æt ðə lˈɪkwɪd sˈɜːfɪs.
+Water vapor is an invisible gas. wˈɔːɾɚ vˈeɪpɚɹ ɪz ɐn ɪnvˈɪzᵻbəl ɡˈæs.
+Visible mist is made of tiny liquid droplets. vˈɪzᵻbəl mˈɪst ɪz mˌeɪd ʌv tˈaɪni lˈɪkwɪd dɹˈɑːplɪts.
+When water vapor cools, it loses thermal energy. wˌɛn wˈɔːɾɚ vˈeɪpɚ kˈuːlz, ɪt lˈuːzᵻz θˈɜːməl ˈɛnɚdʒi.
+Its molecules slow down and come together as liquid. ɪts mˈɑːlɪkjˌuːlz slˈoʊ dˌaʊn ænd kˈʌm təɡˌɛðɚɹ æz lˈɪkwɪd.
+Gas changing to liquid is condensation. ɡˈæs tʃˈeɪndʒɪŋ tə lˈɪkwɪd ɪz kɑːndɛnsˈeɪʃən.
+Liquid water can lose more thermal energy and freeze. lˈɪkwɪd wˈɔːɾɚ kæn lˈuːz mˈɔːɹ θˈɜːməl ˈɛnɚdʒi ænd fɹˈiːz.
+Freezing changes liquid water into solid ice. fɹˈiːzɪŋ tʃˈeɪndʒᵻz lˈɪkwɪd wˈɔːɾɚɹ ˌɪntʊ sˈɑːlɪd ˈaɪs.
+In ice, water molecules occupy fixed positions but still vibrate. ɪn ˈaɪs, wˈɔːɾɚ mˈɑːlɪkjˌuːlz ˈɑːkjʊpˌaɪ fˈɪkst pəzˈɪʃənz bˌʌt stˈɪl vˈaɪbɹeɪt.
+Water molecules in ice have a more open arrangement than in liquid water. wˈɔːɾɚ mˈɑːlɪkjˌuːlz ɪn ˈaɪs hæv ɐ mˈɔːɹ ˈoʊpən ɚɹˈeɪndʒmənt ðɐn ɪn lˈɪkwɪd wˈɔːɾɚ.
+Adding thermal energy can move water from solid to liquid to gas. ˈædɪŋ θˈɜːməl ˈɛnɚdʒi kæn mˈuːv wˈɔːɾɚ fɹʌm sˈɑːlɪd tə lˈɪkwɪd tə ɡˈæs.
+Removing thermal energy can move it from gas to liquid to solid. ɹᵻmˈuːvɪŋ θˈɜːməl ˈɛnɚdʒi kæn mˈuːv ɪt fɹʌm ɡˈæs tə lˈɪkwɪd tə sˈɑːlɪd.
+Melting, vaporization, condensation, and freezing are changes of state. mˈɛltɪŋ, vˌeɪpɚɹᵻzˈeɪʃən, kɑːndɛnsˈeɪʃən, ænd fɹˈiːzɪŋ ɑːɹ tʃˈeɪndʒᵻz ʌv stˈeɪt.
+They are physical changes, so no new substance forms. ðeɪ ɑːɹ fˈɪzɪkəl tʃˈeɪndʒᵻz, sˌoʊ nˈoʊ nˈuː sˈʌbstəns fˈɔːɹmz.
+The same water molecules are represented in each model. ðə sˈeɪm wˈɔːɾɚ mˈɑːlɪkjˌuːlz ɑːɹ ɹˌɛpɹᵻzˈɛntᵻd ɪn ˈiːtʃ mˈɑːdəl.
+Pacing: 85.45s speech + 11.93s pauses = 97.38s
+Narration pacing review: 165.7 WPM, 21.4% silence
+6 scenes, 27 captions, measured 97.38s, peak -2.5 dBFS
+Pacing audit: 97.38s video, 76.54s speech, 20.84s silence (21.4%), longest 1.07s, 0 unexplained pauses >2s, 5 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/changes-of-state-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 43 review item(s), 3 info item(s).
+Animation 1: FadeIn(VGroup of 4 submobjects):   0%|          | 0/20 [00:00<?, ?it/s]                                                                                    Animation 5: FadeOut(VGroup of 4 submobjects):   0%|          | 0/10 [00:00<?, ?it/s]                                                                                     Animation 7: FadeOut(Text('An ice cube on the counter')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                               Animation 8: FadeIn(Text('Melting: solid to liquid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                            Animation 10: FadeIn(VGroup of 3 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]                                                                                     Animation 12: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 12: _MethodAnimation(VGroup of 4 submobjects), etc.:  44%|████▍     | 7/16 [00:00<00:00, 69.32it/s]                                                                                                             Animation 13: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 13: _MethodAnimation(VGroup of 4 submobjects), etc.:  75%|███████▌  | 12/16 [00:00<00:00, 117.97it/s]                                                                                                               Animation 15: Create(Line), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                        Animation 17: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/36 [00:00<?, ?it/s]Animation 17: _MethodAnimation(VGroup of 4 submobjects), etc.:  28%|██▊       | 10/36 [00:00<00:00, 93.47it/s]Animation 17: _MethodAnimation(VGroup of 4 submobjects), etc.:  56%|█████▌    | 20/36 [00:00<00:00, 92.13it/s]Animation 17: _MethodAnimation(VGroup of 4 submobjects), etc.:  83%|████████▎ | 30/36 [00:00<00:00, 94.16it/s]                                                                                                              Animation 19: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 19: _MethodAnimation(VGroup of 4 submobjects), etc.:  62%|██████▎   | 10/16 [00:00<00:00, 92.41it/s]                                                                                                              Animation 20: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 20: _MethodAnimation(VGroup of 4 submobjects), etc.:  56%|█████▋    | 9/16 [00:00<00:00, 87.50it/s]                                                                                                             Animation 22: FadeOut(Text('Melting: solid to liquid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                              Animation 23: FadeIn(Text('Vaporization: liquid to gas')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                Animation 24: Create(Line):   0%|          | 0/12 [00:00<?, ?it/s]                                                                  Animation 26: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/32 [00:00<?, ?it/s]Animation 26: _MethodAnimation(VGroup of 4 submobjects), etc.:  28%|██▊       | 9/32 [00:00<00:00, 83.85it/s]Animation 26: _MethodAnimation(VGroup of 4 submobjects), etc.:  56%|█████▋    | 18/32 [00:00<00:00, 86.80it/s]Animation 26: _MethodAnimation(VGroup of 4 submobjects), etc.:  84%|████████▍ | 27/32 [00:00<00:00, 87.16it/s]                                                                                                              Animation 27: FadeOut(Line):   0%|          | 0/8 [00:00<?, ?it/s]                                                                  Animation 31: FadeOut(Text('Vaporization: liquid to gas')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                 Animation 32: FadeIn(Text('Condensation: gas to liquid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                Animation 34: FadeIn(VGroup of 3 submobjects):   0%|          | 0/10 [00:00<?, ?it/s]                                                                                     Animation 36: FadeIn(VGroup of 3 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]                                                                                     Animation 38: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/32 [00:00<?, ?it/s]Animation 38: _MethodAnimation(VGroup of 4 submobjects), etc.:  31%|███▏      | 10/32 [00:00<00:00, 91.76it/s]Animation 38: _MethodAnimation(VGroup of 4 submobjects), etc.:  62%|██████▎   | 20/32 [00:00<00:00, 91.73it/s]Animation 38: _MethodAnimation(VGroup of 4 submobjects), etc.:  94%|█████████▍| 30/32 [00:00<00:00, 90.63it/s]                                                                                                              Animation 41: FadeOut(Text('Condensation: gas to liquid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                 Animation 42: FadeIn(Text('Freezing: liquid to solid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                              Animation 43: FadeOut(VGroup of 3 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]                                                                                     Animation 44: FadeIn(VGroup of 3 submobjects):   0%|          | 0/12 [00:00<?, ?it/s]                                                                                     Animation 46: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/32 [00:00<?, ?it/s]Animation 46: _MethodAnimation(VGroup of 4 submobjects), etc.:  31%|███▏      | 10/32 [00:00<00:00, 99.99it/s]Animation 46: _MethodAnimation(VGroup of 4 submobjects), etc.:  62%|██████▎   | 20/32 [00:00<00:00, 92.91it/s]Animation 46: _MethodAnimation(VGroup of 4 submobjects), etc.:  94%|█████████▍| 30/32 [00:00<00:00, 90.88it/s]                                                                                                              Animation 48: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 48: _MethodAnimation(VGroup of 4 submobjects), etc.:  56%|█████▋    | 9/16 [00:00<00:00, 88.69it/s]                                                                                                             Animation 49: _MethodAnimation(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 49: _MethodAnimation(VGroup of 4 submobjects), etc.:  62%|██████▎   | 10/16 [00:00<00:00, 91.52it/s]                                                                                                              Animation 52: FadeOut(Text('Freezing: liquid to solid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                               Animation 53: FadeIn(Text('Review the changes')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 55: FadeOut(VGroup of 16 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]                                                                                      Animation 56: FadeIn(VGroup of 3 submobjects):   0%|          | 0/13 [00:00<?, ?it/s]                                                                                     Animation 58: FadeIn(VGroup of 3 submobjects):   0%|          | 0/13 [00:00<?, ?it/s]                                                                                     

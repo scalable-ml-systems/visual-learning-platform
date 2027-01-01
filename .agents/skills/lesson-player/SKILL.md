@@ -199,3 +199,81 @@ Explore on narrow screens. Keep existing navigation and controls.
   must address the flags and record the exact revision in
   curriculum/approvals.json as described in animations/README.md. Rebuild
   to apply approval. Changed revisions require fresh review.
+
+## Instructional content QA (M4.6.1)
+
+- Before rendering a new or changed lesson, run
+  `npm run qa:lesson -- <lesson-id>` and `npm run qa:unit -- <unit-id>`.
+  Use `npm run qa:all` for a catalog baseline.
+- Configure thresholds in `config/instructional-quality.yaml`. QA validates
+  lesson and curriculum inputs with existing Zod schemas and inspects the
+  actual rendered Learn DOM as well as stored text.
+- `ERROR` blocks new rendering; `REVIEW` remains visible and allows draft
+  rendering; `INFO` reports readability or intentional reinforcement. Do not
+  remove necessary math or science terms to satisfy a readability threshold.
+- Inspect both `reports/instructional-quality.json` and the Markdown report.
+  Preserve existing media, manifests, and approval history. A clean automated
+  report is not educational approval.
+
+## Mathematical and scientific QA (M4.6.2)
+
+- `npm run qa:lesson -- <lesson-id>`, `npm run qa:unit -- <unit-id>`, and
+  `npm run qa:all` include deterministic mathematical checks and the existing
+  source-backed scientific audit. `ERROR` blocks future rendering; `REVIEW`
+  requires human verification and may render only as a draft.
+- Check supported arithmetic with exact values. Cross-check known quantities,
+  equations, intermediate values, final answers, narration, storyboards, and
+  verbal review data when those representations are structured or parseable.
+  Report unparseable claims as unchecked or for review; do not infer correctness.
+- Exact reference matches improve traceability but do not confer scientific
+  approval. A knowledge-base approval is reusable only for an exact claim,
+  claim path, lesson context, and unchanged evidence, with status `APPROVED`.
+  QA never edits approval status or review history.
+- Scientific rules must state their physical conditions. Unsupported factual
+  claims remain for parent review.
+- Visual geometry without structured scene data stays unchecked and is
+  reserved for M4.6.3 visual inspection. Automated QA never approves lessons.
+
+## Visual and layout QA (M4.6.3)
+
+- Use `npm run qa:visual -- <lesson-id>`, `npm run qa:visual:unit -- <unit-id>`,
+  and `npm run qa:visual:all` after rendering. Playwright checks the actual
+  learner route at the configured desktop and mobile sizes when local tooling
+  exists. Missing browser tooling and protected-only routes remain UNCHECKED.
+- Keep the player single-page 35/65 layout. Browser checks exclude hidden and
+  collapsed content and inspect visible text overlap, clipping, overflow,
+  readability, approximate contrast, duplicates, and overlap with the video.
+  Do not change navigation or authentication to make QA easier.
+- FFmpeg samples the start, middle, and end of every scene and writes a contact
+  sheet. Automated near-black detection does not establish that all other
+  layout or animation details are correct. Treat rendered-frame review as
+  separate from source-level geometry checks.
+- Structured geometry must match explicit Manim source evidence. Missing or
+  unparseable data is UNCHECKED, never passed. ERROR blocks approval. Preserve
+  review history and every existing media asset during QA.
+
+## Narration, silence, and video pacing QA (M4.6.4)
+
+- Use the central `animations/pacing.json` policy. The 180–300 second lesson
+  duration is a preference, not a render target. Never pad a lesson, allocate
+  equal scene durations, accelerate Kokoro, or add long waits to meet duration.
+  Derive timing from measured narration, meaningful visual work, short
+  processing pauses, and necessary scene transitions.
+- Default pauses are 0.4 seconds between sentences, 0.75 between concepts,
+  1.5 after questions, 1 second at transitions, and 1.5 at the final summary.
+  Longer pedagogical pauses need a recorded reason. Avoid static visuals during
+  unexplained silence.
+- Run `npm run qa:pacing -- <lesson-id>`, `npm run qa:pacing:unit -- <unit-id>`,
+  or `npm run qa:pacing:all`. `npm run qa:all` executes instructional and
+  pacing QA separately. Reports measure MP4 and WAV duration, estimated speech
+  rate, silence timestamps, caption sync, static frames, loudness, and clipping.
+- Unexplained silence beyond 2 seconds is REVIEW and beyond 4 seconds is
+  ERROR. The default estimated speech target is 120–145 WPM. Do not claim WPM
+  or pronunciation is acoustically verified: WPM uses word counts and
+  non-silent audio, while real pronunciation needs listening evidence.
+- Normalization before Kokoro spells common fractions, ratios, percentages,
+  equations, units, temperatures, and formulas. Captions retain authored text.
+  Inspect transformed text and actual audio separately.
+- QA cache keys include content and media hashes, timeline, captions, policy,
+  and validator versions. QA never overwrites media or review records and
+  never approves a claim or lesson.

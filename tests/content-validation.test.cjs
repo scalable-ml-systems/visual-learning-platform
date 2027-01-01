@@ -97,6 +97,89 @@ test("reversed thermal-energy transfer is an error, including a false negation",
   }
 });
 
+test("detects phase-change energy and particle-motion contradictions without flagging correct statements", () => {
+  assert.equal(
+    audit.deterministicChecks("Melting releases thermal energy.")[0]?.category,
+    "phase-change-energy-direction",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks("During melting, water absorbs thermal energy."),
+    [],
+  );
+  assert.equal(
+    audit.deterministicChecks("Water molecules stop moving when cold.")[0]
+      ?.category,
+    "particle-motion-stops",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks("Water molecules do not stop moving when cold."),
+    [],
+  );
+});
+
+test("checks atomic numbers and constant-pressure phase plateaus", () => {
+  assert.equal(
+    audit.deterministicChecks("Oxygen has atomic number 6.")[0]?.category,
+    "atomic-number-mismatch",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks("Oxygen has atomic number 8."),
+    [],
+  );
+  assert.equal(
+    audit.deterministicChecks("The symbol for oxygen is C.")[0]?.category,
+    "element-symbol-mismatch",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks("The symbol for oxygen is O."),
+    [],
+  );
+  assert.equal(
+    audit.deterministicChecks(
+      "During melting at constant pressure, the temperature keeps rising.",
+    )[0]?.category,
+    "phase-plateau-temperature",
+  );
+  assert.equal(
+    audit.deterministicChecks(
+      "With the same net force, decreasing mass decreases acceleration.",
+    )[0]?.category,
+    "force-mass-acceleration",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks(
+      "During melting at constant pressure, temperature remains constant.",
+    ),
+    [],
+  );
+});
+
+test("checks heat-transfer mechanisms and condition-bound physical relationships", () => {
+  assert.equal(
+    audit.deterministicChecks("Convection transfers heat through a solid.")[0]
+      ?.category,
+    "heat-transfer-mechanism",
+  );
+  assert.equal(
+    audit.deterministicChecks(
+      "In a closed system, matter is not conserved during melting.",
+    )[0]?.category,
+    "matter-conservation",
+  );
+  assert.equal(
+    audit.deterministicChecks(
+      "With the same net force, increasing mass increases acceleration.",
+    )[0]?.category,
+    "force-mass-acceleration",
+  );
+  assert.deepEqual(
+    audit.deterministicChecks(
+      "With the same net force, increasing mass decreases acceleration.",
+    ),
+    [],
+  );
+});
+
 test("incorrect units and changed measurement values are errors", () => {
   const evidence = reference({
     text: "The warm water is 50°C and the cold water is 10°C.",
@@ -193,4 +276,112 @@ test("claim evidence metadata rejects unknown references", () => {
   bad.claimEvidence[0].reference = "missing-reference";
   assert.equal(curriculumSchema.safeParse(bad).success, false);
   assert.equal(curriculumSchema.safeParse(input).success, true);
+});
+
+test("ratio calculations validate grouping, equivalent scaling, and unit rates", () => {
+  const check = audit.validateRatioCalculation;
+  assert.equal(
+    check({
+      kind: "part-to-part",
+      first: 3,
+      second: 5,
+      resultFirst: 3,
+      resultSecond: 5,
+    }),
+    null,
+  );
+  assert.match(
+    check({
+      kind: "part-to-part",
+      first: 3,
+      second: 5,
+      resultFirst: 5,
+      resultSecond: 3,
+    }),
+    /preserve/,
+  );
+  assert.equal(
+    check({
+      kind: "scaled-ratio",
+      first: 2,
+      second: 5,
+      targetFirst: 6,
+      resultSecond: 15,
+    }),
+    null,
+  );
+  assert.match(
+    check({
+      kind: "scaled-ratio",
+      first: 2,
+      second: 5,
+      targetFirst: 6,
+      resultSecond: 14,
+    }),
+    /incorrect/,
+  );
+  assert.equal(
+    check({
+      kind: "unit-rate",
+      amount: 36,
+      count: 3,
+      resultNumerator: 12,
+      resultDenominator: 1,
+      amountUnit: "miles",
+      countUnit: "hours",
+    }),
+    null,
+  );
+  assert.match(
+    check({
+      kind: "unit-rate",
+      amount: 36,
+      count: 3,
+      resultNumerator: 11,
+      resultDenominator: 1,
+      amountUnit: "miles",
+      countUnit: "hours",
+    }),
+    /does not equal/,
+  );
+});
+
+test("unit price calculations use exact cents and reject a wrong comparison", () => {
+  const calculation = {
+    kind: "compare-unit-rates",
+    firstTotalCents: 600,
+    firstCount: 4,
+    firstUnitCents: 150,
+    secondTotalCents: 840,
+    secondCount: 6,
+    secondUnitCents: 140,
+    lower: "second",
+    differenceCents: 10,
+    itemUnit: "notebook",
+  };
+  assert.equal(audit.validateRatioCalculation(calculation), null);
+  assert.match(
+    audit.validateRatioCalculation({ ...calculation, secondUnitCents: 145 }),
+    /does not match/,
+  );
+  assert.match(
+    audit.validateRatioCalculation({ ...calculation, lower: "first" }),
+    /Incorrect lower/,
+  );
+});
+
+test("ratio review answers must agree with exact unit-rate checks", () => {
+  const lesson = require("../lessons/unit-rates-video.json");
+  const input = require("../curriculum/unit-rates.json");
+  const source = require("node:fs").readFileSync(
+    "animations/unit_rates.py",
+    "utf8",
+  );
+  assert.doesNotThrow(() => audit(lesson, input, source));
+  const wrongLesson = structuredClone(lesson);
+  wrongLesson.expectedAnswers[3] = "The average rate is 4 miles per hour.";
+  assert.throws(
+    () => audit(wrongLesson, input, source),
+    /does not match its checked unit rate/,
+  );
 });

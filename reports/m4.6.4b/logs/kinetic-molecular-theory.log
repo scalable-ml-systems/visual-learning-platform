@@ -1,0 +1,585 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:30:42] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b7a24f3ae603f3922f                         
+                             f41bfdef0e0084650f63004f73                         
+                             7f89fc759054f6d1d322.mp4'                          
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/c698f90a4964648564                         
+                             8a81317dbda5f7958587a18393                         
+                             25503a270041b01cd3fd.mp4'                          
+                    INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/36d2f0e0431158f4f1                         
+                             d93c10bb564dbe542aca8010a9                         
+                             e6ec465d26603ca1ee46.mp4'                          
+[12/31/26 00:30:43] INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/f49a280cee35b11379                         
+                             bd83216ef4a41f5f7ffdc176b4                         
+                             38e4c1d8a6a5ff814516.mp4'                          
+                    INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/e41c2563c56349c720                         
+                             760aa7bb0ad22c7603b0eeacbf                         
+                             78e7021e6908bbb43288.mp4'                          
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/c0346150a3010a6ece                         
+                             8736bf2306d0d7e09c4c5eeec0                         
+                             6e5a943e9050b1891a74.mp4'                          
+                    INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/44f0f8ea2d5a517302                         
+                             427461bb395eb4cd3657bea460                         
+                             2eba712af3e76c2bc4bc.mp4'                          
+[12/31/26 00:30:44] INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/a3cd37b877b91ae508                         
+                             83eb2b2c458f0edaa3d467d434                         
+                             64a3cf69c88f1b3d3857.mp4'                          
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/6796905d9813fe44b1                         
+                             5d1dc0e8e55ba86fad3016f036                         
+                             7ced3f0b8e6cfd34fb51.mp4'                          
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/89615d1c26e4923257                         
+                             8cd55c3647ada961ff2463fb84                         
+                             b287dc88c445c7766f4c.mp4'                          
+[12/31/26 00:30:45] INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b64bbf4d14099a7cd2                         
+                             6c761ad7d170bee39d41737d95                         
+                             8c073b0997b73a458c51.mp4'                          
+                    INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/a4b7f88406e46f4657                         
+                             9ae63d2d4e80c07f5c7449b7bf                         
+                             dc8c6212a2ca80b76c0d.mp4'                          
+[12/31/26 00:30:46] INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/4f173d26c04050f17f                         
+                             22771817145d87a6597e2fae98                         
+                             d53c5da20fc3f0f2c22d.mp4'                          
+[12/31/26 00:30:47] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/7f1d7dff4279f08370                         
+                             063e29c22b8742745f73205a6b                         
+                             11ce979ee34dea6b9099.mp4'                          
+[12/31/26 00:30:48] INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/27c47de1d6cf7c177f                         
+                             6e138c9c6c8a7f6d7c93952462                         
+                             ca0621b7eaba13aa4b63.mp4'                          
+[12/31/26 00:30:49] INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b4aea16537ede4b1dd                         
+                             13e225aa7ae5a082d2421a38f4                         
+                             b98042a12ba1e9170699.mp4'                          
+                    INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/4148e6e9b93bbed295                         
+                             8ed23b5678663f23cc4e6cfc90                         
+                             1e838fc12ee9e8018573.mp4'                          
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/11f7739483b5616fd4                         
+                             193cb2e0f458761a8a73d22bae                         
+                             0584e4d76357d26192fa.mp4'                          
+[12/31/26 00:30:50] INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/9a0e4da2f4ef4ab668                         
+                             d5a78d4d077b285b90131d5f63                         
+                             b882e89756ca20b00045.mp4'                          
+[12/31/26 00:30:51] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/03d27eee732a79f412                         
+                             be4785c9d9aaec0a38df6279ea                         
+                             45a08e6e0b0eecbbd4a2.mp4'                          
+[12/31/26 00:30:53] INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/609748049e1cd3faf9                         
+                             9a49f328c2b2099d4592762256                         
+                             d0856ca7c44222de34d9.mp4'                          
+                    INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/060be07f1a24826fdc                         
+                             478827b400e4ed3e654c370a41                         
+                             bd098b0499ef494220c6.mp4'                          
+                    INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/7b247b9d83b3441c5d                         
+                             60f13be421741c2262f5cdbe7f                         
+                             8a5aeaa65f1d289379b7.mp4'                          
+                    INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b0c3cd4d166f28702a                         
+                             397c1b951fd7d061b157a17f3a                         
+                             92046361db7293db5a1d.mp4'                          
+[12/31/26 00:30:56] INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/bb3549ef8c33aa76ff                         
+                             c3798c7576a0a06e30563c50fc                         
+                             85ace188b669ae9a7d38.mp4'                          
+[12/31/26 00:30:58] INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/0d844ae7379c67c65c                         
+                             cbff30c2e1987ecb428ec6f5b3                         
+                             2aa050ea9021c730ccc8.mp4'                          
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/661533c692878e7e9f                         
+                             54568d7303d7bf3fc621cffdb0                         
+                             fb95206d2a676869cc0a.mp4'                          
+[12/31/26 00:30:59] INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/2b8258991a0ebfc522                         
+                             7ae36055d3b43106ed30f91d03                         
+                             8db3c9758456add16508.mp4'                          
+[12/31/26 00:31:00] INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/5c593b8d25556572ca                         
+                             920da0578e015fde4462914064                         
+                             adbf202e6adf6d7372e0.mp4'                          
+[12/31/26 00:31:02] INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b2ba36a554871e4da8                         
+                             f5f3c01347cb3c8b335d358fdd                         
+                             936b8f1cb4f32877af5e.mp4'                          
+[12/31/26 00:31:03] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/b8282d8926f6c63052                         
+                             8705ffd661c20edc28c5956f05                         
+                             52afeabdaef444787795.mp4'                          
+[12/31/26 00:31:04] INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/aec2c5717bcf4253e1                         
+                             cadf871456ddac8435f106d23c                         
+                             2169b2601f2abf606265.mp4'                          
+                    INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/e302451d223bca34e5                         
+                             f0a93bafc548cc3a06cf0ad440                         
+                             ac3ad341c090bd84922c.mp4'                          
+[12/31/26 00:31:05] INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/a74f553790e1605118                         
+                             228f53821af51370e43ab35690                         
+                             1513f9b1011afc4711ee.mp4'                          
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/97aea533bc3baf5e27                         
+                             6deaf0b12ef3af4796e46ab371                         
+                             eef4824573ffd58a384a.mp4'                          
+[12/31/26 00:31:06] INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/10af6c86127020d4a4                         
+                             4758f2e5d64082b563b4961ab6                         
+                             500507964489dc5aa293.mp4'                          
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/470393a834ea8a4365                         
+                             5fd04145a6e0537d46f85741a2                         
+                             b769e4370d41d76ca6fb.mp4'                          
+[12/31/26 00:31:07] INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/eb38118e3851b6555d                         
+                             773be7c6acdf632e7ffa687b2b                         
+                             2a88f9662e76d4ad6269.mp4'                          
+[12/31/26 00:31:08] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/45aadacc9b874a56ab                         
+                             06b572c2502d720b822cf9ab30                         
+                             b3e50fca6f4f907a05b3.mp4'                          
+[12/31/26 00:31:09] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/ecaa1d887feadc61ba                         
+                             e260dca0e1f6828cb3ecc8c984                         
+                             b938c6d8f0f94c8bd1e7.mp4'                          
+[12/31/26 00:31:10] INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/a995092b42ded66fe9                         
+                             18e8df4f404d0a0d43803b2b1c                         
+                             b1683c5fd8570a355f73.mp4'                          
+                    INFO     Animation 41 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/64cb4b38f74d5f5f0d                         
+                             5c4aca24e7ec5c59891eabdb8d                         
+                             318add3127976f9e9992.mp4'                          
+[12/31/26 00:31:11] INFO     Animation 42 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/31ed4083a3f7ac17fb                         
+                             a2bc670b1aed5aa92ab6367180                         
+                             67fcbba85be35306196d.mp4'                          
+[12/31/26 00:31:13] INFO     Animation 43 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/partial_movie_files                         
+                             /Lesson/bf9e0e45afab154345                         
+                             9d27a1033460ded14c994b0b54                         
+                             9ec1b56197dc4e97a468.mp4'                          
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/kinetic-molecular                         
+                             -theory-video/media/videos                         
+                             /kinetic_molecular_theory/                         
+                             720p16/Lesson.mp4'                                 
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 44 animations                               
+Both glasses contain water. bˈoʊθ ɡlˈæsᵻz kəntˈeɪn wˈɔːɾɚ.
+One is cold, and the other is warm. wˈʌn ɪz kˈoʊld, ænd ðɪ ˈʌðɚɹ ɪz wˈɔːɹm.
+What is different about the molecules inside? wˌʌt ɪz dˈɪfɹənt ɐbˌaʊt ðə mˈɑːlɪkjˌuːlz ɪnsˈaɪd?
+Water is made of tiny molecules. wˈɔːɾɚɹ ɪz mˌeɪd ʌv tˈaɪni mˈɑːlɪkjˌuːlz.
+These molecules are constantly moving. ðiːz mˈɑːlɪkjˌuːlz ɑːɹ kˈɑːnstəntli mˈuːvɪŋ.
+On average, the molecules in warm water move faster than those in cold water. ˌɔn ˈævɹɪdʒ, ðə mˈɑːlɪkjˌuːlz ɪn wˈɔːɹm wˈɔːɾɚ mˈuːv fˈæstɚ ðɐn ðoʊz ɪn kˈoʊld wˈɔːɾɚ.
+The energy of motion is called kinetic energy. ðɪ ˈɛnɚdʒi ʌv mˈoʊʃən ɪz kˈɔːld kᵻnˈɛɾɪk ˈɛnɚdʒi.
+For identical molecules, faster movement means greater kinetic energy. fɔːɹ aɪdˈɛntɪkəl mˈɑːlɪkjˌuːlz, fˈæstɚ mˈuːvmənt mˈiːnz ɡɹˈeɪɾɚ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+As water absorbs thermal energy, its temperature rises while it remains a liquid. æz wˈɔːɾɚɹ ɐbsˈɔːɹbz θˈɜːməl ˈɛnɚdʒi, ɪts tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz wˌaɪl ɪt ɹᵻmˈeɪnz ɐ lˈɪkwɪd.
+Its molecules move faster on average, and their average kinetic energy increases. ɪts mˈɑːlɪkjˌuːlz mˈuːv fˈæstɚɹ ˌɔn ˈævɹɪdʒ, ænd ðɛɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi ˈɪŋkɹiːsᵻz.
+When water cools, it loses thermal energy. wˌɛn wˈɔːɾɚ kˈuːlz, ɪt lˈuːzᵻz θˈɜːməl ˈɛnɚdʒi.
+Its molecules move more slowly on average. ɪts mˈɑːlɪkjˌuːlz mˈuːv mˈɔːɹ slˈoʊli ˌɔn ˈævɹɪdʒ.
+Their average kinetic energy decreases. ðɛɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi dˈiːkɹiːsᵻz.
+Higher temperature means faster average particle motion and greater average kinetic energy. hˈaɪɚ tˈɛmpɹɪtʃɚ mˈiːnz fˈæstɚɹ ˈævɹɪdʒ pˈɑːɹɾɪkəl mˈoʊʃən ænd ɡɹˈeɪɾɚɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+Lower temperature means slower average particle motion and lower average kinetic energy. lˈoʊɚ tˈɛmpɹɪtʃɚ mˈiːnz slˈoʊɚɹ ˈævɹɪdʒ pˈɑːɹɾɪkəl mˈoʊʃən ænd lˈoʊɚɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+Pacing: 46.09s speech + 7.10s pauses = 53.19s
+Measured 167.9 effective WPM; slowing Kokoro speed 1.150 → 0.907, then remeasuring.
+Both glasses contain water. bˈoʊθ ɡlˈæsᵻz kəntˈeɪn wˈɔːɾɚ.
+One is cold, and the other is warm. wˈʌn ɪz kˈoʊld, ænd ðɪ ˈʌðɚɹ ɪz wˈɔːɹm.
+What is different about the molecules inside? wˌʌt ɪz dˈɪfɹənt ɐbˌaʊt ðə mˈɑːlɪkjˌuːlz ɪnsˈaɪd?
+Water is made of tiny molecules. wˈɔːɾɚɹ ɪz mˌeɪd ʌv tˈaɪni mˈɑːlɪkjˌuːlz.
+These molecules are constantly moving. ðiːz mˈɑːlɪkjˌuːlz ɑːɹ kˈɑːnstəntli mˈuːvɪŋ.
+On average, the molecules in warm water move faster than those in cold water. ˌɔn ˈævɹɪdʒ, ðə mˈɑːlɪkjˌuːlz ɪn wˈɔːɹm wˈɔːɾɚ mˈuːv fˈæstɚ ðɐn ðoʊz ɪn kˈoʊld wˈɔːɾɚ.
+The energy of motion is called kinetic energy. ðɪ ˈɛnɚdʒi ʌv mˈoʊʃən ɪz kˈɔːld kᵻnˈɛɾɪk ˈɛnɚdʒi.
+For identical molecules, faster movement means greater kinetic energy. fɔːɹ aɪdˈɛntɪkəl mˈɑːlɪkjˌuːlz, fˈæstɚ mˈuːvmənt mˈiːnz ɡɹˈeɪɾɚ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+As water absorbs thermal energy, its temperature rises while it remains a liquid. æz wˈɔːɾɚɹ ɐbsˈɔːɹbz θˈɜːməl ˈɛnɚdʒi, ɪts tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz wˌaɪl ɪt ɹᵻmˈeɪnz ɐ lˈɪkwɪd.
+Its molecules move faster on average, and their average kinetic energy increases. ɪts mˈɑːlɪkjˌuːlz mˈuːv fˈæstɚɹ ˌɔn ˈævɹɪdʒ, ænd ðɛɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi ˈɪŋkɹiːsᵻz.
+When water cools, it loses thermal energy. wˌɛn wˈɔːɾɚ kˈuːlz, ɪt lˈuːzᵻz θˈɜːməl ˈɛnɚdʒi.
+Its molecules move more slowly on average. ɪts mˈɑːlɪkjˌuːlz mˈuːv mˈɔːɹ slˈoʊli ˌɔn ˈævɹɪdʒ.
+Their average kinetic energy decreases. ðɛɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi dˈiːkɹiːsᵻz.
+Higher temperature means faster average particle motion and greater average kinetic energy. hˈaɪɚ tˈɛmpɹɪtʃɚ mˈiːnz fˈæstɚɹ ˈævɹɪdʒ pˈɑːɹɾɪkəl mˈoʊʃən ænd ɡɹˈeɪɾɚɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+Lower temperature means slower average particle motion and lower average kinetic energy. lˈoʊɚ tˈɛmpɹɪtʃɚ mˈiːnz slˈoʊɚɹ ˈævɹɪdʒ pˈɑːɹɾɪkəl mˈoʊʃən ænd lˈoʊɚɹ ˈævɹɪdʒ kᵻnˈɛɾɪk ˈɛnɚdʒi.
+Pacing: 53.59s speech + 7.10s pauses = 60.69s
+6 scenes, 15 captions, measured 60.69s, peak -2.5 dBFS
+Pacing audit: 60.69s video, 47.69s speech, 12.99s silence (21.4%), longest 1.05s, 0 unexplained pauses >2s, 1 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/kinetic-molecular-theory-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 25 review item(s), 1 info item(s).
+Animation 1: Indicate(Line), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                         Animation 3: Indicate(Text('10°C')):   0%|          | 0/20 [00:00<?, ?it/s]                                                                           Animation 4: Indicate(Text('50°C')):   0%|          | 0/20 [00:00<?, ?it/s]                                                                           Animation 6: Create(VGroup of 2 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                    Animation 8: FadeOut(Text('Two glasses of water')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 9: FadeIn(Text('The molecular world')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 10: Transform(VGroup of 2 submobjects), etc.:   0%|          | 0/32 [00:00<?, ?it/s]Animation 10: Transform(VGroup of 2 submobjects), etc.:  38%|███▊      | 12/32 [00:00<00:00, 112.84it/s]Animation 10: Transform(VGroup of 2 submobjects), etc.:  78%|███████▊  | 25/32 [00:00<00:00, 121.74it/s]                                                                                                        Waiting 11:   0%|          | 0/6 [00:00<?, ?it/s]                                                 Waiting 12:   0%|          | 0/51 [00:00<?, ?it/s]Waiting 12:  20%|█▉        | 10/51 [00:00<00:00, 99.89it/s]Waiting 12:  41%|████      | 21/51 [00:00<00:00, 101.64it/s]Waiting 12:  65%|██████▍   | 33/51 [00:00<00:00, 107.19it/s]Waiting 12:  86%|████████▋ | 44/51 [00:00<00:00, 99.59it/s]                                                            Animation 13: FadeIn(VGroup of 2 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]Animation 13: FadeIn(VGroup of 2 submobjects):  50%|█████     | 8/16 [00:00<00:00, 72.59it/s]                                                                                             Waiting 14:   0%|          | 0/59 [00:00<?, ?it/s]Waiting 14:  19%|█▊        | 11/59 [00:00<00:00, 101.69it/s]Waiting 14:  37%|███▋      | 22/59 [00:00<00:00, 101.37it/s]Waiting 14:  56%|█████▌    | 33/59 [00:00<00:00, 105.11it/s]Waiting 14:  75%|███████▍  | 44/59 [00:00<00:00, 104.48it/s]Waiting 14:  93%|█████████▎| 55/59 [00:00<00:00, 57.78it/s]                                                            Animation 15: FadeOut(Text('The molecular world')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 16: FadeIn(Text('Kinetic energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                   Animation 17: FadeIn(VGroup of 4 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]Animation 17: FadeIn(VGroup of 4 submobjects):  56%|█████▋    | 9/16 [00:00<00:00, 81.90it/s]                                                                                             Waiting 18:   0%|          | 0/40 [00:00<?, ?it/s]Waiting 18:  20%|██        | 8/40 [00:00<00:00, 73.97it/s]Waiting 18:  45%|████▌     | 18/40 [00:00<00:00, 82.36it/s]Waiting 18:  68%|██████▊   | 27/40 [00:00<00:00, 83.65it/s]Waiting 18:  90%|█████████ | 36/40 [00:00<00:00, 84.96it/s]                                                           Animation 19: FadeIn(VGroup of 4 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]Animation 19: FadeIn(VGroup of 4 submobjects):  50%|█████     | 8/16 [00:00<00:00, 75.07it/s]                                                                                             Waiting 20:   0%|          | 0/56 [00:00<?, ?it/s]Waiting 20:  14%|█▍        | 8/56 [00:00<00:00, 79.41it/s]Waiting 20:  29%|██▊       | 16/56 [00:00<00:00, 79.00it/s]Waiting 20:  43%|████▎     | 24/56 [00:00<00:00, 76.95it/s]Waiting 20:  59%|█████▉    | 33/56 [00:00<00:00, 78.50it/s]Waiting 20:  73%|███████▎  | 41/56 [00:00<00:00, 77.25it/s]Waiting 20:  88%|████████▊ | 49/56 [00:00<00:00, 62.93it/s]Waiting 20: 100%|██████████| 56/56 [00:00<00:00, 47.54it/s]                                                           Animation 21: FadeOut(Text('Kinetic energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                    Animation 22: FadeIn(Text('Adding thermal energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                          Waiting 23:   0%|          | 0/4 [00:00<?, ?it/s]                                                 Waiting 24:   0%|          | 0/104 [00:00<?, ?it/s]Waiting 24:   8%|▊         | 8/104 [00:00<00:01, 75.03it/s]Waiting 24:  15%|█▌        | 16/104 [00:00<00:01, 75.03it/s]Waiting 24:  23%|██▎       | 24/104 [00:00<00:01, 74.37it/s]Waiting 24:  31%|███       | 32/104 [00:00<00:00, 76.20it/s]Waiting 24:  38%|███▊      | 40/104 [00:00<00:00, 71.46it/s]Waiting 24:  46%|████▌     | 48/104 [00:00<00:00, 61.13it/s]Waiting 24:  53%|█████▎    | 55/104 [00:00<00:01, 43.48it/s]Waiting 24:  59%|█████▊    | 61/104 [00:01<00:00, 44.53it/s]Waiting 24:  64%|██████▍   | 67/104 [00:01<00:00, 46.49it/s]Waiting 24:  70%|███████   | 73/104 [00:01<00:00, 46.88it/s]Waiting 24:  75%|███████▌  | 78/104 [00:01<00:00, 47.21it/s]Waiting 24:  80%|███████▉  | 83/104 [00:01<00:00, 47.40it/s]Waiting 24:  85%|████████▍ | 88/104 [00:01<00:00, 47.64it/s]Waiting 24:  90%|█████████ | 94/104 [00:01<00:00, 48.96it/s]Waiting 24:  96%|█████████▌| 100/104 [00:01<00:00, 51.54it/s]                                                             Waiting 25:   0%|          | 0/64 [00:00<?, ?it/s]Waiting 25:  12%|█▎        | 8/64 [00:00<00:00, 73.13it/s]Waiting 25:  27%|██▋       | 17/64 [00:00<00:00, 79.07it/s]Waiting 25:  39%|███▉      | 25/64 [00:00<00:00, 78.83it/s]Waiting 25:  52%|█████▏    | 33/64 [00:00<00:00, 76.90it/s]Waiting 25:  64%|██████▍   | 41/64 [00:00<00:00, 74.39it/s]Waiting 25:  77%|███████▋  | 49/64 [00:00<00:00, 64.77it/s]Waiting 25:  88%|████████▊ | 56/64 [00:00<00:00, 44.47it/s]Waiting 25:  97%|█████████▋| 62/64 [00:01<00:00, 44.08it/s]                                                           Animation 26: FadeOut(Text('Adding thermal energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                           Animation 27: FadeIn(Text('Removing thermal energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                            Waiting 28:   0%|          | 0/49 [00:00<?, ?it/s]Waiting 28:  12%|█▏        | 6/49 [00:00<00:00, 50.69it/s]Waiting 28:  24%|██▍       | 12/49 [00:00<00:00, 54.80it/s]Waiting 28:  37%|███▋      | 18/49 [00:00<00:00, 56.72it/s]Waiting 28:  51%|█████     | 25/49 [00:00<00:00, 61.64it/s]Waiting 28:  67%|██████▋   | 33/49 [00:00<00:00, 62.86it/s]Waiting 28:  82%|████████▏ | 40/49 [00:00<00:00, 61.23it/s]Waiting 28:  96%|█████████▌| 47/49 [00:00<00:00, 49.30it/s]                                                           Waiting 29:   0%|          | 0/66 [00:00<?, ?it/s]Waiting 29:   9%|▉         | 6/66 [00:00<00:01, 46.53it/s]Waiting 29:  20%|█▉        | 13/66 [00:00<00:00, 56.61it/s]Waiting 29:  30%|███       | 20/66 [00:00<00:00, 61.58it/s]Waiting 29:  41%|████      | 27/66 [00:00<00:00, 62.44it/s]Waiting 29:  52%|█████▏    | 34/66 [00:00<00:00, 61.93it/s]Waiting 29:  62%|██████▏   | 41/66 [00:00<00:00, 64.38it/s]Waiting 29:  73%|███████▎  | 48/66 [00:01<00:00, 37.50it/s]Waiting 29:  82%|████████▏ | 54/66 [00:01<00:00, 34.69it/s]Waiting 29:  89%|████████▉ | 59/66 [00:01<00:00, 33.88it/s]Waiting 29:  97%|█████████▋| 64/66 [00:01<00:00, 35.68it/s]                                                           Waiting 30:   0%|          | 0/19 [00:00<?, ?it/s]Waiting 30:  37%|███▋      | 7/19 [00:00<00:00, 65.57it/s]Waiting 30:  79%|███████▉  | 15/19 [00:00<00:00, 68.66it/s]                                                           Animation 31: FadeOut(Text('Removing thermal energy')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 32: FadeIn(Text('Compare the two samples')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                            Waiting 33:   0%|          | 0/7 [00:00<?, ?it/s]Waiting 33: 100%|██████████| 7/7 [00:00<00:00, 66.18it/s]                                                         Animation 34: Indicate(Text('Warm water')):   0%|          | 0/16 [00:00<?, ?it/s]Animation 34: Indicate(Text('Warm water')):  62%|██████▎   | 10/16 [00:00<00:00, 93.38it/s]                                                                                           Animation 35: FadeIn(Text('Higher temperature')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 35: FadeIn(Text('Higher temperature')):  58%|█████▊    | 7/12 [00:00<00:00, 61.39it/s]                                                                                                Animation 36: FadeIn(Text('→  Faster average motion')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 36: FadeIn(Text('→  Faster average motion')):  58%|█████▊    | 7/12 [00:00<00:00, 63.79it/s]                                                                                                      Animation 37: FadeIn(Text('→  Greater average kinetic energy')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 37: FadeIn(Text('→  Greater average kinetic energy')):  50%|█████     | 6/12 [00:00<00:00, 57.89it/s]Animation 37: FadeIn(Text('→  Greater average kinetic energy')): 100%|██████████| 12/12 [00:00<00:00, 58.51it/s]                                                                                                                Waiting 38:   0%|          | 0/51 [00:00<?, ?it/s]Waiting 38:  14%|█▎        | 7/51 [00:00<00:00, 62.29it/s]Waiting 38:  27%|██▋       | 14/51 [00:00<00:00, 61.35it/s]Waiting 38:  41%|████      | 21/51 [00:00<00:00, 63.44it/s]Waiting 38:  55%|█████▍    | 28/51 [00:00<00:00, 62.66it/s]Waiting 38:  69%|██████▊   | 35/51 [00:00<00:00, 64.26it/s]Waiting 38:  82%|████████▏ | 42/51 [00:00<00:00, 66.01it/s]Waiting 38:  96%|█████████▌| 49/51 [00:00<00:00, 59.01it/s]                                                           Animation 39: Indicate(Text('Cold water')):   0%|          | 0/16 [00:00<?, ?it/s]Animation 39: Indicate(Text('Cold water')):  38%|███▊      | 6/16 [00:00<00:00, 52.05it/s]Animation 39: Indicate(Text('Cold water')):  75%|███████▌  | 12/16 [00:00<00:00, 51.94it/s]                                                                                           Animation 40: FadeIn(Text('Lower temperature')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 40: FadeIn(Text('Lower temperature')):  58%|█████▊    | 7/12 [00:00<00:00, 61.10it/s]                                                                                               Animation 41: FadeIn(Text('→  Slower average motion')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 41: FadeIn(Text('→  Slower average motion')):  58%|█████▊    | 7/12 [00:00<00:00, 66.34it/s]                                                                                                      Animation 42: FadeIn(Text('→  Lower average kinetic energy')):   0%|          | 0/12 [00:00<?, ?it/s]Animation 42: FadeIn(Text('→  Lower average kinetic energy')):  50%|█████     | 6/12 [00:00<00:00, 56.78it/s]                                                                                                             Waiting 43:   0%|          | 0/77 [00:00<?, ?it/s]Waiting 43:   9%|▉         | 7/77 [00:00<00:01, 61.86it/s]Waiting 43:  18%|█▊        | 14/77 [00:00<00:01, 61.53it/s]Waiting 43:  27%|██▋       | 21/77 [00:00<00:00, 60.20it/s]Waiting 43:  36%|███▋      | 28/77 [00:00<00:00, 61.81it/s]Waiting 43:  45%|████▌     | 35/77 [00:00<00:00, 62.17it/s]Waiting 43:  55%|█████▍    | 42/77 [00:00<00:00, 59.76it/s]Waiting 43:  62%|██████▏   | 48/77 [00:00<00:00, 51.81it/s]Waiting 43:  70%|███████   | 54/77 [00:01<00:00, 42.09it/s]Waiting 43:  77%|███████▋  | 59/77 [00:01<00:00, 41.84it/s]Waiting 43:  83%|████████▎ | 64/77 [00:01<00:00, 42.46it/s]Waiting 43:  90%|████████▉ | 69/77 [00:01<00:00, 44.09it/s]Waiting 43:  96%|█████████▌| 74/77 [00:01<00:00, 45.51it/s]                                                           

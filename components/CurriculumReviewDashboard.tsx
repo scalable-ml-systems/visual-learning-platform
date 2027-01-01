@@ -10,6 +10,51 @@ import type {
 
 type Props = { dashboard?: DashboardData };
 type ClaimAction = "APPROVED" | "PENDING" | "REJECTED";
+type LessonGroup = {
+  subject: string;
+  unit: string;
+  lessons: DashboardData["report"]["lessonReadiness"];
+};
+
+type CandidateGroup = {
+  subject: string;
+  unit: string;
+  lessons: DashboardData["report"]["productionCandidates"];
+};
+
+function groupLessons(
+  lessons: DashboardData["report"]["lessonReadiness"],
+): LessonGroup[] {
+  const groups = new Map<string, LessonGroup>();
+  for (const lesson of lessons) {
+    const key = `${lesson.subject}\u0000${lesson.curriculumUnit}`;
+    const group = groups.get(key) ?? {
+      subject: lesson.subject,
+      unit: lesson.curriculumUnit,
+      lessons: [],
+    };
+    group.lessons.push(lesson);
+    groups.set(key, group);
+  }
+  return [...groups.values()];
+}
+
+function groupCandidates(
+  lessons: DashboardData["report"]["productionCandidates"],
+): CandidateGroup[] {
+  const groups = new Map<string, CandidateGroup>();
+  for (const lesson of lessons) {
+    const key = `${lesson.subject}\u0000${lesson.curriculumUnit}`;
+    const group = groups.get(key) ?? {
+      subject: lesson.subject,
+      unit: lesson.curriculumUnit,
+      lessons: [],
+    };
+    group.lessons.push(lesson);
+    groups.set(key, group);
+  }
+  return [...groups.values()];
+}
 
 const statusStyles: Record<ClaimReviewStatus, string> = {
   APPROVED: "bg-emerald-100 text-emerald-900",
@@ -347,6 +392,8 @@ export default function CurriculumReviewDashboard({
     );
   }
   const { report } = dashboard;
+  const lessonGroups = groupLessons(report.lessonReadiness);
+  const candidateGroups = groupCandidates(report.productionCandidates ?? []);
 
   return (
     <main className="mx-auto max-w-6xl space-y-8 px-5 py-8 text-slate-950">
@@ -354,7 +401,7 @@ export default function CurriculumReviewDashboard({
         <p className="text-sm font-semibold uppercase tracking-wide text-teal-900">
           Parent review · local workspace
         </p>
-        <h1 className="text-3xl font-bold">Matter and Energy review</h1>
+        <h1 className="text-3xl font-bold">Curriculum review</h1>
         <p>
           Review scientific claims and draft lessons here. Gregory's lesson
           player stays separate from this page.
@@ -428,6 +475,60 @@ export default function CurriculumReviewDashboard({
 
       <section className="space-y-4">
         <div>
+          <h2 className="text-2xl font-bold">Regenerated lesson candidates</h2>
+          <p>
+            Candidate production and approval are separate. Every candidate
+            still requires human review.
+          </p>
+        </div>
+        <div className="space-y-6">
+          {candidateGroups.map((group) => (
+            <section
+              key={`candidate:${group.subject}:${group.unit}`}
+              aria-label={`Candidate · ${group.subject} · ${group.unit}`}
+              className="space-y-3"
+            >
+              <h3 className="border-b border-slate-300 pb-2 text-xl font-bold">
+                {group.subject} · {group.unit}
+              </h3>
+              {group.lessons.map((lesson) => (
+                <article
+                  key={`candidate:${lesson.lessonId}`}
+                  className="space-y-2 rounded-xl border border-amber-300 bg-amber-50 p-4"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h4 className="text-xl font-bold">{lesson.title}</h4>
+                    <span className="rounded-full bg-white px-3 py-1 text-sm font-semibold">
+                      {lesson.productionStatus}
+                    </span>
+                  </div>
+                  <p className="text-sm">
+                    Grade {lesson.gradeLevel} · {lesson.curriculumStandard}
+                  </p>
+                  <p className="text-sm">
+                    Duration{" "}
+                    {lesson.durationSeconds === null
+                      ? "unavailable"
+                      : `${Math.floor(lesson.durationSeconds / 60)}:${String(Math.floor(lesson.durationSeconds % 60)).padStart(2, "0")}`}{" "}
+                    · QA {lesson.technicalErrors} errors ·{" "}
+                    {lesson.reviewFindings} human-review findings ·{" "}
+                    {lesson.uncheckedFindings} unchecked.
+                  </p>
+                  <a
+                    className="font-semibold text-teal-800 underline"
+                    href={lesson.previewUrl}
+                  >
+                    Open regenerated candidate
+                  </a>
+                </article>
+              ))}
+            </section>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <div>
           <h2 className="text-2xl font-bold">Lesson readiness</h2>
           <p>
             Lesson approval requires approved factual claims, valid rendered
@@ -435,132 +536,148 @@ export default function CurriculumReviewDashboard({
             revision.
           </p>
         </div>
-        <div className="space-y-3">
-          {report.lessonReadiness.map((lesson) => (
-            <article
-              key={lesson.lessonId}
-              className="space-y-3 rounded-xl border border-slate-300 p-4"
+        <div className="space-y-6">
+          {lessonGroups.map((group) => (
+            <section
+              key={`${group.subject}:${group.unit}`}
+              aria-label={`${group.subject} · ${group.unit}`}
+              className="space-y-3"
             >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-xl font-bold">{lesson.title}</h3>
-                <span className="rounded-full bg-slate-100 px-3 py-1 text-sm font-semibold">
-                  {lesson.productionStatus}
-                </span>
-              </div>
-              <p>
-                {lesson.subject} · Grade {lesson.gradeLevel} ·{" "}
-                {lesson.curriculumStandard}
-              </p>
-              <p>
-                {lesson.approvedClaims}/{lesson.claimCount} claims approved ·{" "}
-                {lesson.pendingClaims} pending · {lesson.rejectedClaims}{" "}
-                rejected · {lesson.staleClaims} stale
-              </p>
-              {lesson.previewUrl && (
-                <p>
-                  <a
-                    className="font-semibold text-teal-800 underline"
-                    href={lesson.previewUrl}
-                  >
-                    Open draft video preview
-                  </a>
-                </p>
-              )}
-              {!lesson.eligibleForApproval && (
-                <p className="text-sm text-slate-700">
-                  Blocked: {lesson.blockedReasons.join(" · ")}
-                </p>
-              )}
-              {lesson.productionStatus === "approved" && (
-                <p className="font-semibold text-emerald-900">
-                  Approved lesson · learner catalog entry is active.
-                </p>
-              )}
-              {lesson.mediaValid && lesson.productionStatus !== "approved" && (
-                <div className="space-y-3 border-t border-slate-200 pt-3">
-                  {!lesson.visualReviewed ? (
-                    <>
-                      <label className="flex items-start gap-2">
-                        <input
-                          type="checkbox"
-                          checked={visualConfirmed[lesson.lessonId] ?? false}
-                          onChange={(event) =>
-                            setVisualConfirmed({
-                              ...visualConfirmed,
-                              [lesson.lessonId]: event.target.checked,
-                            })
-                          }
-                        />
-                        <span>
-                          I watched the current draft and checked the visuals,
-                          narration, captions, and synchronization.
-                        </span>
-                      </label>
-                      <label
-                        className="block space-y-1 font-medium"
-                        htmlFor={`visual-${lesson.lessonId}`}
+              <h3 className="border-b border-slate-300 pb-2 text-xl font-bold">
+                {group.subject} · {group.unit}
+              </h3>
+              {group.lessons.map((lesson) => (
+                <article
+                  key={lesson.lessonId}
+                  className="space-y-3 rounded-xl border border-slate-300 p-4"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="text-xl font-bold">{lesson.title}</h3>
+                    <span className="rounded-full bg-slate-100 px-3 py-1 text-sm font-semibold">
+                      {lesson.productionStatus}
+                    </span>
+                  </div>
+                  <p>
+                    {lesson.subject} · Grade {lesson.gradeLevel} ·{" "}
+                    {lesson.curriculumStandard}
+                  </p>
+                  <p>
+                    {lesson.approvedClaims}/{lesson.claimCount} claims approved
+                    · {lesson.pendingClaims} pending · {lesson.rejectedClaims}{" "}
+                    rejected · {lesson.staleClaims} stale
+                  </p>
+                  {lesson.previewUrl && (
+                    <p>
+                      <a
+                        className="font-semibold text-teal-800 underline"
+                        href={lesson.previewUrl}
                       >
-                        Visual review notes
-                        <textarea
-                          id={`visual-${lesson.lessonId}`}
-                          className="min-h-20 w-full rounded-lg border border-slate-400 p-3 font-normal"
-                          maxLength={2000}
-                          value={lessonNotes[lesson.lessonId] ?? ""}
-                          onChange={(event) =>
-                            setLessonNotes({
-                              ...lessonNotes,
-                              [lesson.lessonId]: event.target.value,
-                            })
-                          }
-                        />
-                      </label>
-                      <button
-                        type="button"
-                        disabled={
-                          !visualConfirmed[lesson.lessonId] ||
-                          busy === lesson.lessonId
-                        }
-                        onClick={() =>
-                          void submit({
-                            action: "lesson-visual-review",
-                            lessonId: lesson.lessonId,
-                            notes: lessonNotes[lesson.lessonId] ?? "",
-                          })
-                        }
-                        className="rounded-lg border border-slate-500 px-4 py-2 font-semibold disabled:opacity-50"
-                      >
-                        Record human visual review
-                      </button>
-                    </>
-                  ) : (
-                    <p className="font-semibold text-emerald-900">
-                      Visual review recorded for the current video revision
-                      {lesson.visualReview
-                        ? ` by ${lesson.visualReview.reviewer}: ${lesson.visualReview.notes}`
-                        : "."}
+                        Open draft video preview
+                      </a>
                     </p>
                   )}
-                  {lesson.eligibleForApproval && (
-                    <button
-                      type="button"
-                      disabled={busy === lesson.lessonId}
-                      onClick={() =>
-                        void submit({
-                          action: "lesson-approve",
-                          lessonId: lesson.lessonId,
-                          notes:
-                            lessonNotes[lesson.lessonId] ??
-                            "All factual claims and the current rendered lesson were reviewed.",
-                        })
-                      }
-                      className="rounded-lg bg-emerald-800 px-4 py-2 font-semibold text-white disabled:opacity-50"
-                    >
-                      Approve lesson for learner catalog
-                    </button>
+                  {!lesson.eligibleForApproval && (
+                    <p className="text-sm text-slate-700">
+                      Blocked: {lesson.blockedReasons.join(" · ")}
+                    </p>
                   )}
-                </div>
-              )}
-            </article>
+                  {lesson.productionStatus === "approved" && (
+                    <p className="font-semibold text-emerald-900">
+                      Approved lesson · learner catalog entry is active.
+                    </p>
+                  )}
+                  {lesson.mediaValid &&
+                    lesson.productionStatus !== "approved" && (
+                      <div className="space-y-3 border-t border-slate-200 pt-3">
+                        {!lesson.visualReviewed ? (
+                          <>
+                            <label className="flex items-start gap-2">
+                              <input
+                                type="checkbox"
+                                checked={
+                                  visualConfirmed[lesson.lessonId] ?? false
+                                }
+                                onChange={(event) =>
+                                  setVisualConfirmed({
+                                    ...visualConfirmed,
+                                    [lesson.lessonId]: event.target.checked,
+                                  })
+                                }
+                              />
+                              <span>
+                                I watched the current draft and checked the
+                                visuals, narration, captions, and
+                                synchronization.
+                              </span>
+                            </label>
+                            <label
+                              className="block space-y-1 font-medium"
+                              htmlFor={`visual-${lesson.lessonId}`}
+                            >
+                              Visual review notes
+                              <textarea
+                                id={`visual-${lesson.lessonId}`}
+                                className="min-h-20 w-full rounded-lg border border-slate-400 p-3 font-normal"
+                                maxLength={2000}
+                                value={lessonNotes[lesson.lessonId] ?? ""}
+                                onChange={(event) =>
+                                  setLessonNotes({
+                                    ...lessonNotes,
+                                    [lesson.lessonId]: event.target.value,
+                                  })
+                                }
+                              />
+                            </label>
+                            <button
+                              type="button"
+                              disabled={
+                                !visualConfirmed[lesson.lessonId] ||
+                                busy === lesson.lessonId
+                              }
+                              onClick={() =>
+                                void submit({
+                                  action: "lesson-visual-review",
+                                  lessonId: lesson.lessonId,
+                                  notes: lessonNotes[lesson.lessonId] ?? "",
+                                })
+                              }
+                              className="rounded-lg border border-slate-500 px-4 py-2 font-semibold disabled:opacity-50"
+                            >
+                              Record human visual review
+                            </button>
+                          </>
+                        ) : (
+                          <p className="font-semibold text-emerald-900">
+                            Visual review recorded for the current video
+                            revision
+                            {lesson.visualReview
+                              ? ` by ${lesson.visualReview.reviewer}: ${lesson.visualReview.notes}`
+                              : "."}
+                          </p>
+                        )}
+                        {lesson.eligibleForApproval && (
+                          <button
+                            type="button"
+                            disabled={busy === lesson.lessonId}
+                            onClick={() =>
+                              void submit({
+                                action: "lesson-approve",
+                                lessonId: lesson.lessonId,
+                                notes:
+                                  lessonNotes[lesson.lessonId] ??
+                                  "All factual claims and the current rendered lesson were reviewed.",
+                              })
+                            }
+                            className="rounded-lg bg-emerald-800 px-4 py-2 font-semibold text-white disabled:opacity-50"
+                          >
+                            Approve lesson for learner catalog
+                          </button>
+                        )}
+                      </div>
+                    )}
+                </article>
+              ))}
+            </section>
           ))}
         </div>
       </section>

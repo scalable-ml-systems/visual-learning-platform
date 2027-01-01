@@ -346,6 +346,17 @@ test("corrupt or incomplete outputs fail ffprobe verification", () => {
   );
 });
 
+test("ffprobe accepts frame-quantized MP4 end time within two renderer frames", () => {
+  const probe = {
+    streams: [
+      { codec_type: "video", codec_name: "h264", duration: "120.750" },
+      { codec_type: "audio", codec_name: "aac", duration: "120.625" },
+    ],
+    format: { duration: "120.750", size: "1000" },
+  };
+  assert.equal(assertPlayableProbe(probe, 120.625).durationSeconds, 120.75);
+});
+
 test("batch rendering cannot automatically approve a matching lesson revision", () => {
   assert.deepEqual(
     register.registrationFor(

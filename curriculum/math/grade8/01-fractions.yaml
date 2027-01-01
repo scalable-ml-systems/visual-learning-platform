@@ -1,0 +1,114 @@
+curriculumId: 01-fractions
+subject: Mathematics
+grade: 8
+unit: Fractions
+learningObjectives:
+- Interpret fractions as quantities and equivalent names for the same value.
+- Use visual models and exact arithmetic to add, subtract, multiply, and divide fractions.
+standards:
+- id: 4.NF.A.1
+  lessons:
+  - equivalent-fractions
+- id: 5.NF.A.1
+  lessons:
+  - adding-fractions
+  - subtracting-fractions
+- id: 5.NF.B.4
+  lessons:
+  - multiplying-fractions
+- id: 6.NS.A.1
+  lessons:
+  - dividing-fractions
+- id: 4.NF.A.2
+  lessons:
+  - comparing-fractions
+references:
+- id: ma-mathematics-framework-2017
+  source: https://www.doe.mass.edu/frameworks/math/2017-06.pdf
+  title: Massachusetts Curriculum Framework for Mathematics (2017)
+  approved: true
+lessons:
+- sequence: 1
+  id: equivalent-fractions
+  title: Equivalent Fractions
+  standard: 4.NF.A.1
+  gradeNote: Foundational prerequisite (Grade 4)
+  prerequisites: []
+  durationSeconds: 240
+  vocabulary:
+  - fraction
+  - equivalent-fractions
+  - numerator
+  - denominator
+  assessmentQuestions: 4
+- sequence: 2
+  id: adding-fractions
+  title: Adding Fractions with Unlike Denominators
+  standard: 5.NF.A.1
+  gradeNote: Foundational prerequisite (Grade 5)
+  prerequisites:
+  - equivalent-fractions
+  durationSeconds: 240
+  vocabulary:
+  - fraction
+  - common-denominator
+  - numerator
+  - denominator
+  assessmentQuestions: 4
+- sequence: 3
+  id: subtracting-fractions
+  title: Subtracting Fractions with Unlike Denominators
+  standard: 5.NF.A.1
+  gradeNote: Foundational prerequisite (Grade 5)
+  prerequisites:
+  - adding-fractions
+  durationSeconds: 240
+  vocabulary:
+  - fraction
+  - common-denominator
+  - difference
+  assessmentQuestions: 4
+- sequence: 4
+  id: multiplying-fractions
+  title: Multiplying Fractions
+  standard: 5.NF.B.4
+  gradeNote: Foundational prerequisite (Grade 5)
+  prerequisites:
+  - equivalent-fractions
+  durationSeconds: 240
+  vocabulary:
+  - fraction
+  - product
+  - area-model
+  assessmentQuestions: 4
+- sequence: 5
+  id: dividing-fractions
+  title: Dividing Fractions
+  standard: 6.NS.A.1
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites:
+  - multiplying-fractions
+  durationSeconds: 240
+  vocabulary:
+  - fraction
+  - quotient
+  - reciprocal
+  assessmentQuestions: 4
+- sequence: 6
+  id: comparing-fractions
+  title: Comparing Fractions
+  standard: 4.NF.A.2
+  gradeNote: Foundational prerequisite (Grade 4)
+  prerequisites:
+  - subtracting-fractions
+  durationSeconds: 240
+  vocabulary:
+  - compare
+  - common-denominator
+  - greater-than
+  - difference
+  assessmentQuestions: 4
+instructionalStyle: One real-world word problem per lesson; model quantities with continuous visuals before
+  notation; show exact fraction arithmetic with vertically stacked fractions; preserve units; explain
+  and check the result; 3–5 minutes is a guideline, never a padding target; four optional verbal review
+  prompts; no mandatory response or screen.

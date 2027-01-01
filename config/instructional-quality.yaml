@@ -1,0 +1,87 @@
+version: 1
+checks:
+  duplicateSentences: true
+  duplicateParagraphs: true
+  repeatedWordProblems: true
+  redundantInstructionalSections: true
+  excessiveSentenceLength: true
+  excessiveParagraphLength: true
+  excessiveLearnerFacingText: true
+  missingLearningObjectives: true
+  missingRealWorldContext: true
+  missingVocabularyDefinitions: true
+  missingComprehensionQuestions: true
+  inconsistentTerminology: true
+  unexplainedAcademicTerminology: true
+readability:
+  preferredSentenceWords:
+    minimum: 8
+    maximum: 16
+  maximumSentenceWords: 22
+  complexSentenceReviewMinimumWords: 17
+  complexSentenceConnectorMinimum: 2
+  complexSentenceConnectors:
+    - and
+    - because
+    - while
+    - when
+    - although
+    - which
+    - that
+  maximumParagraphWords: 50
+  preferredEssentialLeftPanelWords: 120
+  maximumEssentialLeftPanelWords: 180
+  maximumDistinctVocabularyTerms: 6
+structure:
+  minimumPrimaryObjectives: 1
+  maximumPrimaryObjectives: 1
+  maximumPrimaryProblems: 1
+  minimumComprehensionQuestions: 1
+  preferredComprehensionQuestions: 4
+  maximumComprehensionQuestions: 4
+duplicates:
+  adjacentParagraphJaccardReviewThreshold: 0.78
+  knownInformationJaccardReviewThreshold: 0.52
+  recognizeNumberWords: true
+  intentionalReinforcementRule: final-scene-repeat-is-intentional
+academicTerms:
+  - ratio
+  - equivalent ratio
+  - unit rate
+  - numerator
+  - denominator
+  - common denominator
+  - quotient
+  - product
+  - proportion
+  - percent
+  - variable
+  - coefficient
+  - slope
+  - intercept
+  - temperature
+  - thermal energy
+  - kinetic energy
+  - molecule
+  - particle
+  - atom
+  - element
+  - compound
+  - phase change
+  - melting
+  - freezing
+  - vaporization
+  - condensation
+  - conduction
+  - convection
+  - radiation
+  - periodic table
+  - atomic number
+terminologyAliases:
+  - canonical: unit rate
+    accepted:
+      - unit-rate
+  - canonical: equivalent ratio
+    accepted:
+      - equivalent-ratios
+      - equivalent ratios

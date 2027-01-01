@@ -1,6 +1,10 @@
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import VisualLessonPlayer from "../../../../components/VisualLessonPlayer";
+import {
+  CandidateReviewSummary,
+  candidateLesson,
+} from "../../../../lib/reviewCandidate";
 import { catalog } from "../../../../lib/visualCatalog";
 
 export const metadata = {
@@ -15,15 +19,26 @@ async function Review({ params }: Props) {
   const { id } = await params;
   const entry = catalog.find((e) => e.lesson.id === id);
   if (!entry) notFound();
-  const { lesson, report, timing, revision, status, reviewer } = entry;
+  const {
+    lesson: sourceLesson,
+    report,
+    timing,
+    revision,
+    status,
+    reviewer,
+  } = entry;
+  const { lesson, candidate } = candidateLesson(sourceLesson);
   return (
     <>
       <header className="bg-amber-100 px-6 py-3 font-semibold text-slate-950">
-        {status === "draft"
-          ? "Draft · Human review required"
-          : `Approved by ${reviewer}`}{" "}
+        {candidate
+          ? `Candidate · ${candidate.status} · Human review required`
+          : status === "draft"
+            ? "Draft · Human review required"
+            : `Approved by ${reviewer}`}{" "}
         · {stamp(lesson.durationSeconds)} · Review notes below the player
       </header>
+      <CandidateReviewSummary candidate={candidate} />
       <VisualLessonPlayer lesson={lesson} />
       <article className="mx-auto max-w-5xl space-y-6 p-6 text-lg text-slate-900">
         <h2 className="text-3xl font-bold">Review guide</h2>

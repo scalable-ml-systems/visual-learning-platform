@@ -1,0 +1,65 @@
+{
+  "id": "unit-rates",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Calculate and interpret a cyclist’s average distance per hour from a distance and time ratio.",
+  "wordProblem": {
+    "context": [
+      "A cyclist travels ",
+      {
+        "strong": "36 miles in 3 hours"
+      },
+      "."
+    ],
+    "question": "What is the average distance traveled per hour?"
+  },
+  "vocabulary": [
+    {
+      "term": "Rate",
+      "meaning": "A comparison of quantities measured in different units."
+    },
+    {
+      "term": "Unit rate",
+      "meaning": "A rate that tells how much corresponds to one unit."
+    },
+    {
+      "term": "Per",
+      "meaning": "For each one unit of the second quantity."
+    }
+  ],
+  "topic": "Unit Rates",
+  "units": ["miles", "hours", "miles per hour"],
+  "references": [
+    {
+      "id": "unit-rates-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "approved": true,
+      "text": "Understand the concept of a unit rate a/b associated with a ratio a:b with b ≠ 0, and use rate language in the context of a ratio relationship, including the use of units.",
+      "section": "Grade 6, Ratios and Proportional Relationships, 6.RP.A.2"
+    }
+  ],
+  "ratioCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 36,
+      "count": 3,
+      "resultNumerator": 12,
+      "resultDenominator": 1,
+      "amountUnit": "miles",
+      "countUnit": "hours"
+    }
+  ],
+  "claimEvidence": [],
+  "ratioReviewCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 10,
+      "count": 2,
+      "resultNumerator": 5,
+      "resultDenominator": 1,
+      "amountUnit": "miles",
+      "countUnit": "hours"
+    }
+  ]
+}

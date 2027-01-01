@@ -34,11 +34,12 @@ test("lesson duration follows measured narration instead of a fixed range", () =
 test("shared pacing values support short pauses and line-level classifications", () => {
   const pacing = require("../animations/pacing.json");
   assert.deepEqual(pacing.pausesSeconds, {
-    sentence: 0.65,
-    concept: 1.25,
-    definition: 2,
-    question: 3,
-    sceneTransition: 1.5,
+    sentence: 0.4,
+    concept: 0.6,
+    definition: 1,
+    question: 1,
+    sceneTransition: 0.5,
+    finalSummary: 1,
   });
   const periodic = require("../lessons/periodic-table-video.json");
   assert.ok(
@@ -47,7 +48,7 @@ test("shared pacing values support short pauses and line-level classifications",
     ),
   );
   assert.equal(periodic.durationSeconds, 75.25);
-  assert.equal(periodic.narration.speed, 1);
+  assert.equal(periodic.narration.speed, 0.8);
 });
 
 test("rejects empty content, unsafe paths, wrong assets and invalid narration", () => {

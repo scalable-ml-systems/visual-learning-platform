@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "comparing-unit-prices",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Compare two notebook packages by finding and interpreting the cost per notebook.",
+  "wordProblem": {
+    "context": [
+      "A pack of ",
+      {
+        "strong": "4 notebooks costs $6.00"
+      },
+      ". A pack of ",
+      {
+        "strong": "6 notebooks costs $8.40"
+      },
+      "."
+    ],
+    "question": "Which pack offers the lower price per notebook?"
+  },
+  "vocabulary": [
+    {
+      "term": "Unit price",
+      "meaning": "The cost for one item."
+    },
+    {
+      "term": "Per",
+      "meaning": "For each one item."
+    },
+    {
+      "term": "For every",
+      "meaning": "Words that show how a quantity pairs with each group of another quantity."
+    }
+  ],
+  "units": ["cents", "notebooks", "cents per notebook"],
+  "ratioCalculations": [
+    {
+      "kind": "compare-unit-rates",
+      "firstTotalCents": 600,
+      "firstCount": 4,
+      "firstUnitCents": 150,
+      "secondTotalCents": 840,
+      "secondCount": 6,
+      "secondUnitCents": 140,
+      "lower": "second",
+      "differenceCents": 10,
+      "itemUnit": "notebook"
+    }
+  ],
+  "title": "Comparing Unit Prices",
+  "concept": {
+    "term": "Comparing Unit Prices",
+    "meaning": "Compare two notebook packages by finding and interpreting the cost per notebook.",
+    "explanation": "Divide each package cost by its notebook count, then compare the unit prices."
+  },
+  "importantInformation": [
+    [
+      "A pack of ",
+      {
+        "strong": "4 notebooks costs $6.00"
+      },
+      ". A pack of ",
+      {
+        "strong": "6 notebooks costs $8.40"
+      },
+      "."
+    ],
+    [
+      "Known information: ",
+      {
+        "strong": "4 notebooks for $6.00; 6 notebooks for $8.40"
+      }
+    ],
+    ["Find and compare cents per notebook."]
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "durationSeconds": 159.5,
+  "animation": {
+    "source": "comparing_unit_prices.py",
+    "scene": "ComparingUnitPrices",
+    "labels": ["Pack A", "Pack B"]
+  },
+  "scenes": [
+    {
+      "title": "The real-world question",
+      "lines": [
+        "Two stores sell notebooks in different sized packs.",
+        "One pack has four notebooks and costs six dollars.",
+        "The package sizes are not the same.",
+        "So the total prices alone are not a fair comparison.",
+        "We need a matching one-notebook amount."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Two stores sell notebooks in different sized packs.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: One pack has four notebooks and costs six dollars.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The package sizes are not the same.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: So the total prices alone are not a fair comparison.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: We need a matching one-notebook amount.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "What we know",
+      "lines": [
+        "The other pack has six notebooks and costs eight dollars and forty cents.",
+        "We need to find the cost for one notebook in each pack.",
+        "One price is six dollars for four notebooks.",
+        "The other is eight dollars and forty cents for six notebooks.",
+        "We will compare both costs in cents."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The other pack has six notebooks and costs eight dollars and forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: We need to find the cost for one notebook in each pack.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: One price is six dollars for four notebooks.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The other is eight dollars and forty cents for six notebooks.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: We will compare both costs in cents.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Build a visual model",
+      "lines": [
+        "The first group has four notebooks for six hundred cents.",
+        "Divide the total cost by the number of notebooks.",
+        "Six dollars is six hundred cents.",
+        "Each of the four notebooks is one equal share of the package cost.",
+        "Dividing finds the price for one notebook."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The first group has four notebooks for six hundred cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Divide the total cost by the number of notebooks.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Six dollars is six hundred cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each of the four notebooks is one equal share of the package cost.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Dividing finds the price for one notebook.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Use the relationship",
+      "lines": [
+        "Six hundred cents divided by four is one hundred fifty cents per notebook.",
+        "That is one dollar and fifty cents for each notebook.",
+        "Four groups of one hundred fifty cents return six hundred cents.",
+        "That checks the first unit price.",
+        "The first pack costs one dollar and fifty cents per notebook."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "first_rate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Six hundred cents divided by four is one hundred fifty cents per notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "first_rate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: That is one dollar and fifty cents for each notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Four groups of one hundred fifty cents return six hundred cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That checks the first unit price.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The first pack costs one dollar and fifty cents per notebook.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Check the result",
+      "lines": [
+        "The second group has six notebooks for eight hundred forty cents.",
+        "Eight hundred forty cents divided by six is one hundred forty cents per notebook.",
+        "Eight dollars and forty cents is eight hundred forty cents.",
+        "Split that cost into six equal notebook shares.",
+        "Keep cents and notebooks attached to the quantities."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "second_pack",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The second group has six notebooks for eight hundred forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "second_pack",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Eight hundred forty cents divided by six is one hundred forty cents per notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Eight dollars and forty cents is eight hundred forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Split that cost into six equal notebook shares.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Keep cents and notebooks attached to the quantities.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Connect the representation",
+      "lines": [
+        "A ratio table pairs notebook counts with total cents.",
+        "A double number line can show each package and its one-notebook rate.",
+        "Six groups of one hundred forty cents return eight hundred forty cents.",
+        "That checks the second unit price.",
+        "Its cost is one dollar and forty cents per notebook."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "second_rate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A ratio table pairs notebook counts with total cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "second_rate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A double number line can show each package and its one-notebook rate.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Six groups of one hundred forty cents return eight hundred forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That checks the second unit price.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Its cost is one dollar and forty cents per notebook.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Explain the language",
+      "lines": [
+        "Compare one hundred fifty cents with one hundred forty cents.",
+        "One hundred forty cents per notebook is lower by ten cents.",
+        "Both unit prices now describe one notebook.",
+        "One hundred forty cents is ten cents less than one hundred fifty.",
+        "The smaller unit price is the better value."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "compare",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Compare one hundred fifty cents with one hundred forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "compare",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: One hundred forty cents per notebook is lower by ten cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Both unit prices now describe one notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: One hundred forty cents is ten cents less than one hundred fifty.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The smaller unit price is the better value.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Does it make sense?",
+      "lines": [
+        "Per means the cost for one notebook.",
+        "For every one notebook, the second pack costs one dollar and forty cents.",
+        "Per means for one item.",
+        "For every notebook in the second pack, the price is one dollar and forty cents.",
+        "This makes the package comparison fair."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Per means the cost for one notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: For every one notebook, the second pack costs one dollar and forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Per means for one item.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: For every notebook in the second pack, the price is one dollar and forty cents.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: This makes the package comparison fair.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    },
+    {
+      "title": "Answer the question",
+      "lines": [
+        "The six-pack offers the lower unit price.",
+        "It costs ten cents less per notebook than the four-pack.",
+        "The six-pack has the lower cost for each notebook.",
+        "It saves ten cents per notebook at these package prices.",
+        "That conclusion comes from comparing the two unit rates."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The six-pack offers the lower unit price.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: It costs ten cents less per notebook than the four-pack.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The six-pack has the lower cost for each notebook.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: It saves ten cents per notebook at these package prices.",
+          "reference": "unit-price-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That conclusion comes from comparing the two unit rates.",
+          "reference": "unit-price-standard"
+        }
+      ]
+    }
+  ],
+  "video": "/videos/comparing-unit-prices.mp4",
+  "captions": "/videos/comparing-unit-prices.vtt",
+  "poster": "/videos/comparing-unit-prices.jpg",
+  "reviewQuestions": [
+    "What package sizes and costs are known?",
+    "What calculation finds each unit price?",
+    "Why do we compare cost per notebook instead of package totals?",
+    "A box has 5 pens for $4.00. What is the price per pen?"
+  ],
+  "expectedAnswers": [
+    "One pack is 4 notebooks for $6.00; the other is 6 notebooks for $8.40.",
+    "Divide each total cost by its notebook count.",
+    "The packages contain different numbers of notebooks, so unit prices compare the cost for one notebook.",
+    "The price is 80 cents per pen."
+  ],
+  "ratioReviewCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 400,
+      "count": 5,
+      "resultNumerator": 80,
+      "resultDenominator": 1,
+      "amountUnit": "cents",
+      "countUnit": "pen"
+    }
+  ]
+}

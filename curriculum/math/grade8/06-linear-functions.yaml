@@ -1,0 +1,99 @@
+curriculumId: 06-linear-functions
+subject: Mathematics
+grade: 8
+unit: Linear Functions
+learningObjectives:
+- Represent a real-world linear relationship with a table, graph, and equation.
+- Interpret slope as a constant rate of change and the y-intercept as an initial value.
+standards:
+- id: 8.F.B.4
+  lessons:
+  - linear-functions
+  - y-intercept
+- id: 8.EE.B.5
+  lessons:
+  - slope-rate-of-change
+- id: 8.EE.B.6
+  lessons:
+  - slope-from-similar-triangles
+- id: 8.F.A.2
+  lessons:
+  - compare-linear-functions
+references:
+- id: ma-mathematics-framework-2017
+  source: https://www.doe.mass.edu/frameworks/math/2017-06.pdf
+  title: Massachusetts Curriculum Framework for Mathematics (2017)
+  approved: true
+lessons:
+- sequence: 1
+  id: linear-functions
+  title: Linear Functions
+  standard: 8.F.B.4
+  gradeNote: Grade 8 core material
+  prerequisites: []
+  durationSeconds: 240
+  vocabulary:
+  - function
+  - input
+  - output
+  - slope
+  - y-intercept
+  assessmentQuestions: 4
+- sequence: 2
+  id: slope-rate-of-change
+  title: Slope as a Rate of Change
+  standard: 8.EE.B.5
+  gradeNote: Grade 8 core material
+  prerequisites:
+  - linear-functions
+  durationSeconds: 240
+  vocabulary:
+  - slope
+  - rate-of-change
+  - proportional-relationship
+  assessmentQuestions: 4
+- sequence: 3
+  id: slope-from-similar-triangles
+  title: Why Slope Stays Constant
+  standard: 8.EE.B.6
+  gradeNote: Grade 8 core material
+  prerequisites:
+  - slope-rate-of-change
+  durationSeconds: 240
+  vocabulary:
+  - slope
+  - similar-triangles
+  - rise
+  - run
+  assessmentQuestions: 4
+- sequence: 4
+  id: y-intercept
+  title: Understanding the Y-Intercept
+  standard: 8.F.B.4
+  gradeNote: Grade 8 core material
+  prerequisites:
+  - slope-rate-of-change
+  durationSeconds: 240
+  vocabulary:
+  - y-intercept
+  - initial-value
+  - linear-function
+  assessmentQuestions: 4
+- sequence: 5
+  id: compare-linear-functions
+  title: Comparing Linear Functions
+  standard: 8.F.A.2
+  gradeNote: Grade 8 core material
+  prerequisites:
+  - slope-from-similar-triangles
+  - y-intercept
+  durationSeconds: 240
+  vocabulary:
+  - function
+  - slope
+  - y-intercept
+  assessmentQuestions: 4
+instructionalStyle: One real-world word problem per lesson; show objects or a data table first, then a
+  coordinate graph, then a linear equation; label both axes and units; use exact coordinates and a consistent
+  scale; explain rate and starting value and verify a model against the context; four optional verbal
+  review prompts; no mandatory response or screen.

@@ -6,6 +6,7 @@ import wave
 import numpy as np
 
 from narrate import RATE, stamp
+from spoken_forms import normalize_for_speech
 
 
 def check(script, folder, video, captions):
@@ -18,7 +19,9 @@ def check(script, folder, video, captions):
         "ffprobe", "-v", "error", "-show_streams", "-of", "json", video
     ]))["streams"]
     assert [stream["codec_name"] for stream in streams] == ["h264", "aac"]
-    assert all(abs(float(stream["duration"]) - video_end) <= 1 / 16 for stream in streams)
+    # H.264 mux duration is quantized to a complete 16 fps frame and can end
+    # two frames after the last caption due to the container presentation end.
+    assert all(abs(float(stream["duration"]) - video_end) <= 2 / 16 for stream in streams)
     pcm = np.frombuffer(subprocess.check_output([
         "ffmpeg", "-v", "error", "-i", video, "-vn", "-ar", str(RATE),
         "-ac", "1", "-f", "f32le", "-"
@@ -30,6 +33,7 @@ def check(script, folder, video, captions):
     for index, (scene, original) in enumerate(zip(timeline, script["scenes"], strict=True), 1):
         assert len(scene["timing"]) == len(original["lines"])
         assert len(scene["pausesAfter"]) == len(original["lines"])
+        assert scene["spokenLines"] == [normalize_for_speech(line) for line in original["lines"]]
         with wave.open(str(folder / f"scene-{index:02}.wav")) as part:
             scene_samples = part.readframes(part.getnframes())
         with wave.open(str(folder / "voice.wav")) as combined:

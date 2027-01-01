@@ -157,6 +157,51 @@ visual review, and final lesson approval records the reviewer, timestamp,
 content version or video revision, prior and new status, and notes. Keep
 `CURRICULUM_REVIEW_TOKEN` private and use the page only on the local machine.
 
+## Automated visual and layout QA (M4.6.3)
+
+Run visual checks against one lesson, a unit, or the complete catalog:
+
+```sh
+npm run qa:visual -- equivalent-ratios
+npm run qa:visual:unit -- matter-and-energy
+npm run qa:visual:all
+```
+
+The checks validate local MP4, poster, and caption assets with ffprobe; sample
+the beginning, middle, and end of each scene with FFmpeg; detect mostly-black
+sampled frames; produce contact sheets under `reports/visual-qa/frames/`; and
+run structured geometry checks when lesson JSON provides geometry metadata.
+Findings and evidence go to `reports/visual-qa/visual-quality.json` and
+`reports/visual-qa/visual-quality.md`. The report records ERROR, REVIEW, INFO,
+UNCHECKED, and NOT_APPLICABLE separately. NOT_APPLICABLE is excluded from
+coverage. UNCHECKED geometry and frames are never counted as passed.
+
+If Playwright and its local Chromium browser are installed, browser checks
+inspect direct learner routes at 1280×720, 1366×768, 1920×1080, and 390×844.
+Set `VISUAL_QA_BASE_URL` if the running local app is not at
+`http://127.0.0.1:3000`. The check does not enter or bypass parent-review
+authentication. Lessons without a public learner route remain unchecked for
+browser layout. When Playwright or Chromium is unavailable, the report records
+the viewport checks as UNCHECKED; it does not infer layout results from source.
+
+Frame inspection currently detects sampled near-black frames automatically.
+Contact sheets are evidence for review, not automated proof of text collision,
+out-of-bounds placement, equation legibility, or scene geometry. A recorded
+frame observation is associated with the source video and contact-sheet tiles.
+Do not regenerate an existing video as a QA side effect.
+
+Visual QA results are cached using the lesson JSON, Manim source, MP4, timeline,
+QA configuration, schemas, route component, and validator versions. A lesson
+build runs visual QA after rendering and ffprobe checks, then stores its result
+in the production manifest. Visual ERROR findings block approval; REVIEW and
+UNCHECKED findings remain visible and require human judgment. Automated
+checks never approve content.
+
+Production manifest updates acquire a local exclusive lock, reread the latest
+manifest, merge lesson records, and atomically rename a unique temporary file.
+Concurrent curriculum commands therefore do not overwrite each other's lesson
+updates. The behavior is covered by a multi-process regression test.
+
 ## Review and approve
 
 Open the draft URL in the batch report and review scientific accuracy,
@@ -173,3 +218,42 @@ loader only when the new metadata shape requires it. Keep curriculum IDs
 source-backed, prerequisites earlier in sequence, and references specific
 enough to review. Author lessons with `$curriculum-builder <unit-id>`, validate
 and plan them, then use `curriculum:build` for deterministic local rendering.
+
+## Narration, silence, and video pacing QA (M4.6.4)
+
+Pacing policy is centralized in `animations/pacing.json`. The preferred
+180–300 second duration is a guideline only. Do not force a lesson duration,
+allocate the same duration to every scene, accelerate Kokoro, or pad silence.
+Lesson timing derives from measured narration, meaningful visual work,
+intentional processing pauses, and scene transitions. The defaults are 0.4
+seconds between sentences, 0.75 between concepts, 1.5 after questions, 1
+second at scene transitions, and 1.5 at the final summary. Longer pauses need
+an intentional reason recorded in timeline metadata.
+
+Run the local pacing checks with:
+
+```bash
+npm run qa:pacing -- periodic-table
+npm run qa:pacing -- equivalent-ratios
+npm run qa:pacing:unit -- matter-and-energy
+npm run qa:pacing:all
+npm run qa:all
+```
+
+Before Manim, the build measures Kokoro WAV duration and timeline structure.
+After rendering, FFmpeg and ffprobe measure MP4 streams, silence, audio level,
+static-frame overlap, and timing. The report checks narration rate, opening and
+closing silence, scene gaps, caption timing, repetition and text complexity.
+The speech rate uses word count divided by active audio duration and is marked
+estimated. Text normalization for fractions, ratios, percentages, equations,
+units, temperatures, and chemical formulas is input preparation, not proof of
+pronunciation. Pronunciation remains unchecked until a person listens or
+trusted speech evidence is available.
+
+Unexplained silence above 2 seconds is REVIEW; above 4 seconds is ERROR.
+Intentional visual demonstrations and thinking time stay identified separately.
+JSON and Markdown reports are written to `reports/pacing-qa/`. Cache keys cover
+lesson content, WAV, MP4, timeline, captions, policy, normalizer, and validator
+versions. Running QA does not overwrite lesson media, narration caches,
+production manifests, knowledge entries, or review history. Technical QA is
+separate from parent approval.

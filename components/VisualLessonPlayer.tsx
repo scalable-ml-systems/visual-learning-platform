@@ -25,6 +25,24 @@ function Paragraph({
   );
 }
 
+function normalizeParagraph(
+  value: string | VisualLesson["importantInformation"][number],
+) {
+  const text =
+    typeof value === "string"
+      ? value
+      : value
+          .map((part) => (typeof part === "string" ? part : part.strong))
+          .join("");
+  return text
+    .normalize("NFKC")
+    .toLocaleLowerCase("en-US")
+    .replace(/[’‘]/g, "'")
+    .replace(/[.!?;:,]+$/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export default function VisualLessonPlayer({
   lesson,
 }: {
@@ -34,6 +52,15 @@ export default function VisualLessonPlayer({
   const [error, setError] = useState("");
   const { wordProblem, concept } = lesson;
   const compact = lesson.vocabulary.length > 4;
+  const problemContext = wordProblem
+    ? normalizeParagraph(wordProblem.context)
+    : null;
+  const repeatedProblemQuestion = Boolean(
+    wordProblem && normalizeParagraph(wordProblem.question) === problemContext,
+  );
+  const importantInformation = lesson.importantInformation
+    .map((parts, index) => ({ parts, index }))
+    .filter(({ parts }) => normalizeParagraph(parts) !== problemContext);
   return (
     <main className="grid min-h-dvh md:grid-cols-[35%_65%]">
       <section
@@ -48,14 +75,14 @@ export default function VisualLessonPlayer({
           {lesson.title}
         </h1>
         {wordProblem && <Paragraph parts={wordProblem.context} />}
-        {lesson.importantInformation.map((parts, index) => (
+        {importantInformation.map(({ parts, index }) => (
           <Paragraph
             key={JSON.stringify(parts)}
             parts={parts}
             color={index % 2 ? "text-violet-800" : "text-teal-800"}
           />
         ))}
-        {wordProblem && (
+        {wordProblem && !repeatedProblemQuestion && (
           <h2 className="text-2xl font-bold">{wordProblem.question}</h2>
         )}
         <div className="space-y-2 border-t border-slate-300 pt-4">

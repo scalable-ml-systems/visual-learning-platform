@@ -411,14 +411,43 @@ function syncKnowledgeBase(options = {}) {
 }
 
 function loadUnitAndMappings() {
-  const unit = require("./build.cjs").loadUnit(CURRICULUM_ID);
-  return unit.lessons.map((unitLesson) => {
-    const found = outputs(unitLesson.id);
-    if (!found.specification)
-      throw Error(`Missing lesson specification for ${unitLesson.id}`);
-    const lesson = JSON.parse(fs.readFileSync(found.specification, "utf8"));
-    return { unitLesson, lesson, manifestId: unitLesson.id };
-  });
+  const units = [];
+  const root = path.join(ROOT, "curriculum");
+  for (const subject of fs.readdirSync(root, { withFileTypes: true })) {
+    if (!subject.isDirectory()) continue;
+    const subjectPath = path.join(root, subject.name);
+    for (const grade of fs.readdirSync(subjectPath, { withFileTypes: true })) {
+      if (!grade.isDirectory() || !/^grade\d+$/.test(grade.name)) continue;
+      const gradePath = path.join(subjectPath, grade.name);
+      for (const file of fs
+        .readdirSync(gradePath)
+        .filter((name) => name.endsWith(".yaml"))) {
+        const id = path.basename(file, ".yaml");
+        units.push(require("./build.cjs").loadUnit(id));
+      }
+    }
+  }
+  return units.flatMap((unit) =>
+    unit.lessons.map((unitLesson) => {
+      const found = outputs(unitLesson.id);
+      const lesson = found.specification
+        ? JSON.parse(fs.readFileSync(found.specification, "utf8"))
+        : {
+            id: unitLesson.id,
+            title: unitLesson.title,
+            subject: unit.subject,
+            gradeLevel: unit.grade,
+            curriculumStandard: unitLesson.standard,
+          };
+      return {
+        unit,
+        unitLesson,
+        lesson,
+        manifestId: unitLesson.id,
+        assets: found,
+      };
+    }),
+  );
 }
 
 function getCatalog() {
@@ -433,7 +462,7 @@ function getLessonReadiness(
   const manifest = readManifest();
   const catalog = getCatalog();
   const mappings = loadUnitAndMappings();
-  return mappings.map(({ lesson, manifestId }) => {
+  return mappings.map(({ unit, lesson, manifestId, assets }) => {
     const record = manifest.lessons[manifestId];
     const associated = knowledge.entries.filter((entry) =>
       entry.lessonAssociations.some(
@@ -452,8 +481,9 @@ function getLessonReadiness(
         (finding.lessonIds ?? [finding.lessonId]).includes(lesson.id),
     );
     const catalogEntry = catalog.find((item) => item.lesson?.id === lesson.id);
-    const mediaPath = record?.outputPaths?.video
-      ? path.join(ROOT, "public", record.outputPaths.video.replace(/^\//, ""))
+    const videoPath = record?.outputPaths?.video ?? assets.video;
+    const mediaPath = videoPath
+      ? path.join(ROOT, "public", videoPath.replace(/^\//, ""))
       : null;
     let mediaValid = false;
     if (mediaPath && fs.existsSync(mediaPath)) {
@@ -469,6 +499,40 @@ function getLessonReadiness(
         item.lessonId === lesson.id &&
         item.revision === catalogEntry?.revision,
     );
+    const visualQaPath = path.join(
+      ROOT,
+      "reports/visual-qa/visual-quality.json",
+    );
+    let visualQa = null;
+    if (fs.existsSync(visualQaPath)) {
+      try {
+        const visualReport = JSON.parse(fs.readFileSync(visualQaPath, "utf8"));
+        visualQa =
+          visualReport.lessons?.find((entry) => entry.lessonId === lesson.id) ??
+          null;
+      } catch {
+        visualQa = null;
+      }
+    }
+    const visualQaErrors =
+      visualQa?.checks?.filter((check) => check.status === "ERROR") ?? [];
+    const pacingQaPath = path.join(
+      ROOT,
+      "reports/pacing-qa/pacing-quality.json",
+    );
+    let pacingQa = null;
+    if (fs.existsSync(pacingQaPath)) {
+      try {
+        const pacingReport = JSON.parse(fs.readFileSync(pacingQaPath, "utf8"));
+        pacingQa =
+          pacingReport.lessons?.find((entry) => entry.lessonId === lesson.id) ??
+          null;
+      } catch {
+        pacingQa = null;
+      }
+    }
+    const pacingQaErrors =
+      pacingQa?.checks?.filter((check) => check.status === "ERROR") ?? [];
     const pendingClaims = currentFindings.filter(
       (item) => item.status === "PENDING",
     );
@@ -490,6 +554,10 @@ function getLessonReadiness(
       reasons.push(`${rejectedClaims.length} rejected claim(s)`);
     if (staleClaims.length)
       reasons.push(`${staleClaims.length} stale approval(s)`);
+    if (!currentFindings.length)
+      reasons.push(
+        "Factual claims have not been recorded in the human review queue",
+      );
     if (!mediaValid)
       reasons.push(
         "rendered video, audio, or caption validation is missing or failing",
@@ -498,11 +566,24 @@ function getLessonReadiness(
       reasons.push(
         "human visual review has not been recorded for the current revision",
       );
+    if (!visualQa)
+      reasons.push("automated visual QA has not been recorded for this lesson");
+    else if (visualQaErrors.length)
+      reasons.push(
+        `${visualQaErrors.length} automated visual QA error(s) remain`,
+      );
+    if (!pacingQa || pacingQa.error)
+      reasons.push("automated narration and pacing QA is unavailable");
+    else if (pacingQaErrors.length)
+      reasons.push(
+        `${pacingQaErrors.length} automated narration and pacing QA error(s) remain`,
+      );
     return {
       lessonId: lesson.id,
       curriculumLessonId: manifestId,
       title: lesson.title,
-      subject: lesson.subject,
+      subject: unit.subject,
+      curriculumUnit: unit.unit,
       gradeLevel: lesson.gradeLevel,
       curriculumStandard: lesson.curriculumStandard,
       productionStatus: record?.status ?? "planned",
@@ -520,6 +601,32 @@ function getLessonReadiness(
       staleClaims: staleClaims.length,
       claimApproved,
       visualReviewed: Boolean(visualReview),
+      pacingQa:
+        pacingQa && !pacingQa.error
+          ? {
+              errorCount: pacingQaErrors.length,
+              reviewCount: pacingQa.checks.filter(
+                (check) => check.status === "REVIEW",
+              ).length,
+              uncheckedCount: pacingQa.checks.filter(
+                (check) => check.status === "UNCHECKED",
+              ).length,
+              cache: pacingQa.cache,
+            }
+          : null,
+      visualQa: visualQa
+        ? {
+            errorCount: visualQaErrors.length,
+            reviewCount: visualQa.checks.filter(
+              (check) => check.status === "REVIEW",
+            ).length,
+            uncheckedCount: visualQa.checks.filter(
+              (check) => check.status === "UNCHECKED",
+            ).length,
+            contactSheet: visualQa.contactSheet,
+            cache: visualQa.cache,
+          }
+        : null,
       visualReview: visualReview
         ? {
             reviewer: visualReview.reviewer,
@@ -540,6 +647,7 @@ function makeReviewReport(
   baseline = findingsFromContentReport(),
 ) {
   const lessonReadiness = getLessonReadiness(knowledge, reviewFile);
+  const productionCandidates = getProductionCandidates();
   const entries = knowledge.entries;
   const occurrences =
     entries.reduce((total, item) => total + item.lessonAssociations.length, 0) +
@@ -622,6 +730,7 @@ function makeReviewReport(
       ),
     },
     lessonReadiness,
+    productionCandidates,
     lessonsEligibleForApproval: lessonReadiness
       .filter((item) => item.eligibleForApproval)
       .map((item) => item.lessonId),
@@ -636,6 +745,71 @@ function makeReviewReport(
     ),
     historyCount: reviewFile.history.length,
   };
+}
+
+function getProductionCandidates() {
+  const registryPath = path.join(
+    ROOT,
+    "curriculum/.production/regeneration-4b.json",
+  );
+  if (!fs.existsSync(registryPath)) return [];
+  let registry;
+  try {
+    registry = JSON.parse(fs.readFileSync(registryPath, "utf8"));
+  } catch {
+    return [];
+  }
+  const fractions = new Set([
+    "adding-fractions",
+    "equivalent-fractions",
+    "subtracting-fractions",
+    "multiplying-fractions",
+    "dividing-fractions",
+    "comparing-fractions",
+  ]);
+  const ratios = new Set([
+    "ratio-language",
+    "equivalent-ratios",
+    "unit-rates",
+    "comparing-unit-prices",
+  ]);
+  return Object.entries(registry.lessons ?? {})
+    .flatMap(([id, record]) => {
+      if (!record.publicPaths?.video) return [];
+      const lessonPath = path.join(ROOT, "lessons", `${id}-video.json`);
+      if (!fs.existsSync(lessonPath)) return [];
+      const lesson = JSON.parse(fs.readFileSync(lessonPath, "utf8"));
+      const unit =
+        lesson.subject === "Physical Science"
+          ? "Matter and Energy"
+          : fractions.has(id)
+            ? "Fractions"
+            : ratios.has(id)
+              ? "Ratios and Unit Rates"
+              : "Mathematics";
+      return [
+        {
+          lessonId: id,
+          title: lesson.title,
+          subject: lesson.subject,
+          curriculumUnit: unit,
+          gradeLevel: lesson.gradeLevel,
+          curriculumStandard: lesson.curriculumStandard,
+          productionStatus: record.status,
+          previewUrl: `/review/visual/${id}`,
+          durationSeconds: record.qa?.media?.durationSeconds ?? null,
+          technicalErrors: record.qa?.summary?.ERROR ?? 0,
+          reviewFindings: record.qa?.summary?.REVIEW ?? 0,
+          uncheckedFindings: record.qa?.summary?.UNCHECKED ?? 0,
+        },
+      ];
+    })
+    .sort(
+      (a, b) =>
+        a.subject.localeCompare(b.subject) ||
+        a.curriculumUnit.localeCompare(b.curriculumUnit) ||
+        a.title.localeCompare(b.title),
+    );
 }
 
 function writeReviewReport(report = makeReviewReport()) {

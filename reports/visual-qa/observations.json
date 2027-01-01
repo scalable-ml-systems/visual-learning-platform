@@ -1,0 +1,18 @@
+{
+  "observations": [
+    {
+      "lessonId": "equivalent-ratios",
+      "status": "ERROR",
+      "ruleId": "confirmed-frame-text-overlap",
+      "reason": "The displayed scaled equation and ratio-line labels occupy the same lower frame region, making the result difficult to read.",
+      "verification": "Contact sheet inspected at full resolution; frame sampling was performed by FFmpeg.",
+      "evidence": {
+        "contactSheet": "reports/visual-qa/frames/equivalent-ratios.jpg",
+        "scene": "Check the result",
+        "sampleSeconds": [76.073, 84.608],
+        "tiles": [14, 15]
+      },
+      "recommendedCorrection": "Adjust the shared Manim result and number-line vertical layout, then rerender only after an explicitly authorized production task."
+    }
+  ]
+}

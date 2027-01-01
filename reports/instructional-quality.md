@@ -1,0 +1,3750 @@
+# Instructional Content QA
+
+Scope: **all** · Generated: 2026-12-31T06:05:31.386Z
+
+Lessons inspected: 19 · Passed: 19 · Errors: 0 · Review findings: 682 · Info: 43
+
+Mean left-panel length: 110.9 words · Sentences over maximum: 0 · Longest sentence: 21 words
+
+## Mathematical and scientific checks
+
+Deterministic checks performed: 749 · Passed: 23 · Failed: 0 · Unchecked: 78
+Source evidence: 18 exact source matches · 623 claims requiring review · 0 deterministic contradictions. Exact source wording is not human approval.
+Knowledge base: 269 exact context matches · 0 approved · 269 pending · 0 stale · 0 rejected.
+
+## Most frequent defects
+
+- source-unreviewed-paraphrase-or-unsupported: 500
+- source-missing-evidence: 98
+- unexplained-academic-term: 26
+- sentence-length-distribution: 19
+- terminology-definition-varies: 18
+- source-exact-source-match: 16
+- repeated-problem-statement: 9
+- left-panel-text-length: 6
+
+## Lesson findings
+
+### Adding Fractions with Unlike Denominators (adding-fractions)
+
+**Math** · Massachusetts 5.NF.A.1 (foundational review for Grade 8) · 92 Learn words · 42 sentences · 0 errors · 34 reviews
+
+- **REVIEW · limited-comprehension-questions** — The lesson has fewer than the preferred 4 optional comprehension questions.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: 3 questions
+  - Suggestion: Consider adding prompts for known information, operation or mechanism, reasoning, and transfer when the lesson is revised.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Find a common denominator. Add the numerators. Keep the common denominator.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Use equal-sized parts of the same whole.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Each container holds one liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Find the total by combining both amounts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The number of equal parts being counted.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The number of equal parts in one whole.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: A denominator shared by two or more fractions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Fractions with different denominators.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Splitting each half into two equal parts gives two filled quarters. The water level stays the same.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The parts are still quarters. Four quarters make a whole liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Gregory drank 3/4 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Gregory drinks water in the morning and again in the afternoon.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Gregory drinks half a liter in the morning.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The denominator is two because the whole liter has two equal parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The numerator is one because the water fills one of those parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: In the afternoon, Gregory drinks one quarter of a liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Four equal parts make one whole liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The water fills just one of those parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: We need addition because we are combining two amounts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: One half is larger than one quarter, so the parts have different sizes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Split each half into two equal parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The water level stays the same.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: One half equals two quarters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Four is our common denominator because both amounts now use quarters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Start with the two morning quarters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Add the one afternoon quarter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Two plus one makes three quarters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: The denominator stays four because four quarters still make one liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Three quarters is more than half a liter and less than a full liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Gregory drank three quarters of a liter altogether.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · intentional-cross-modal-reinforcement** — The same sentence appears in a visual lesson section and narration, aligning spoken explanation with on-screen text.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: wordProblem.question: How much water did he drink altogether? / scenes.0.lines.1: How much water did he drink altogether?
+  - Suggestion: Keep the wording aligned when it supports synchronized instruction.
+  - Deterministic correction: not safe
+- **INFO · intentional-cross-modal-reinforcement** — The same sentence appears in a visual lesson section and narration, aligning spoken explanation with on-screen text.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: importantInformation.0: Each container holds one liter. / scenes.0.lines.2: Each container holds one liter.
+  - Suggestion: Keep the wording aligned when it supports synchronized instruction.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: 25 of 42 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Numerator / adding-fractions: The number of equal parts being counted. / equivalent-fractions: The top number tells us how many equal parts we are counting. / subtracting-fractions: The top number counts the parts being used.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Denominator / adding-fractions: The number of equal parts in one whole. / equivalent-fractions: The bottom number tells us how many equal parts make up the whole. / subtracting-fractions: The bottom number tells how many equal parts make one whole.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/adding-fractions-video.json`
+  - Affected: Common denominator / adding-fractions: A denominator shared by two or more fractions. / comparing-fractions: A shared denominator that names equal-sized parts. / subtracting-fractions: A shared denominator that names equal-sized parts.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Atoms and Elements (atoms-and-elements)
+
+**Physical Science** · Massachusetts 8.MS-PS1-1 · 128 Learn words · 34 sentences · 0 errors · 31 reviews
+
+- **REVIEW · missing-cause-and-effect** — Cause-and-effect reasoning was not detected in the scientific explanation.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Matter is made from atoms, which can join in different arrangements. An element contains one type of atom. Atoms can connect to form molecules, including compounds made from different elements. A glass of water and a piece of metal look different. Both materials are made from tiny particles. A particle model helps us look beyond what eyes can see. An atom is a tiny building block of matter. Use one circle to represent one atom in this model. The circle is a symbol, not the atom’s actual size. A molecule has two or more connected atoms. Join two different atom symbols to model a molecule. A compound has atoms from different elements. An element contains only one type of atom. A model of oxyge
+  - Suggestion: State what changes and why, including the relevant condition.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Matter is made from atoms, which can join in different arrangements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: An element contains one type of atom. Atoms can connect to form molecules, including compounds made from different elements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Atoms are tiny building blocks of matter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A molecule is made from two or more connected atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: An element is a substance made of only one type of atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A compound contains atoms of different elements joined in a substance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: The circles and bonds are simplified models, not pictures to scale.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A tiny building block of matter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Two or more atoms connected together.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A substance made of only one type of atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A substance whose molecules contain atoms of different elements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A molecule has two or more connected atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: It contains only one type of atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Its molecules contain atoms from different elements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A glass of water and a piece of metal look different.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Both materials are made from tiny particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A particle model helps us look beyond what eyes can see.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: An atom is a tiny building block of matter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Use one circle to represent one atom in this model.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: The circle is a symbol, not the atom’s actual size.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Join two different atom symbols to model a molecule.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A compound has atoms from different elements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: An element contains only one type of atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A model of oxygen gas uses pairs of the same atom type.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A water molecule model contains hydrogen and oxygen atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: Atoms are the building blocks; molecules are connected atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: An element has one atom type; a compound has different types.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: These models help describe how substances are made.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: wordProblem.context: What tiny particles make up the materials around us? / wordProblem.question: What tiny particles make up the materials around us?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-answer-definition-match** — A verbal review answer repeats a lesson definition or narration so the reviewer can confirm the expected response.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A tiny building block of matter. ↔ A tiny building block of matter.
+  - Suggestion: Keep the matching definition and answer when they check the same concept.
+  - Deterministic correction: not safe
+- **INFO · intentional-answer-definition-match** — A verbal review answer repeats a lesson definition or narration so the reviewer can confirm the expected response.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: A molecule has two or more connected atoms. ↔ A molecule has two or more connected atoms.
+  - Suggestion: Keep the matching definition and answer when they check the same concept.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: 11 of 34 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **INFO · left-panel-text-length** — Essential left-panel text has 128 words; the preferred limit is 120.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 128 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/atoms-and-elements-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Changes of State (changes-of-state)
+
+**Physical Science** · Massachusetts 8.MS-PS1-4 · 195 Learn words · 59 sentences · 0 errors · 49 reviews
+
+- **REVIEW · excessive-vocabulary-terms** — The lesson has 8 distinct vocabulary terms; the configured maximum is 6.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: 8 distinct terms
+  - Suggestion: Keep only essential vocabulary; preserve necessary academic terminology.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A physical change from one state of matter to another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Adding or removing thermal energy changes particle motion and arrangement. The substance stays the same.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Thermal energy moves from warmer surroundings into colder ice.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Melting changes a solid into a liquid. Vaporization changes a liquid into a gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Condensation changes a gas into a liquid. Freezing changes a liquid into a solid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Water vapor is invisible. Visible mist contains tiny liquid droplets.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Molecular drawings are simplified models. Particle motion and spacing are not to scale.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Energy associated with the motion and interactions of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Energy an object has because of its motion.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A change from a solid to a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A change from a liquid to a gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Vaporization that occurs at the surface of a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A change from a gas to a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A change from a liquid to a solid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: It changes from a solid to a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Vaporization. Evaporation is vaporization at a liquid's surface.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A gas changes into a liquid as it loses thermal energy and its molecules slow down.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: No. A state change is a physical change, so the substance remains water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: An ice cube rests on a warm kitchen counter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Before melting, added energy makes ice molecules move faster.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: During melting, the temperature stays steady at constant pressure.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Added energy changes the arrangement as ice becomes liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Melting changes a solid into a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: In liquid water, molecules move past one another and stay close.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: With enough energy, liquid water can become water vapor.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Vaporization changes a liquid into a gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Evaporation is vaporization at the liquid surface.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Water vapor is an invisible gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Visible mist is made of tiny liquid droplets.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: When water vapor cools, it loses thermal energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Its molecules slow down and come together as liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Gas changing to liquid is condensation.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Liquid water can lose more thermal energy and freeze.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Freezing changes liquid water into solid ice.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: In ice, water molecules occupy fixed positions but still vibrate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Water molecules in ice have a more open arrangement than in liquid water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Adding thermal energy can move water from solid to liquid to gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Removing thermal energy can move it from gas to liquid to solid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Melting, vaporization, condensation, and freezing are changes of state.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: They are physical changes, so no new substance forms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: The same water molecules are represented in each model.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · intentional-cross-modal-reinforcement** — The same sentence appears in a visual lesson section and narration, aligning spoken explanation with on-screen text.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: importantInformation.0: Thermal energy moves from warmer surroundings into colder ice. / scenes.1.lines.0: Thermal energy moves from warmer surroundings into colder ice.
+  - Suggestion: Keep the wording aligned when it supports synchronized instruction.
+  - Deterministic correction: not safe
+- **INFO · intentional-definition-reinforcement** — A vocabulary definition repeats the concept's concise meaning while naming a related or central academic term.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: A physical change from one state of matter to another. ↔ A physical change from one state of matter to another.
+  - Suggestion: Keep the definition when it helps connect related terminology to the concept.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: 24 of 59 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · left-panel-text-length** — Essential left-panel text has 195 words; the preferred limit is 120 and the maximum is 180.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 195 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · excessive-left-panel-text** — Rendered Learn text exceeds the configured maximum of 180 words.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 195 words
+  - Suggestion: Review repeated and non-essential text without removing academic terminology.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: ratio
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: temperature
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: molecule
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/changes-of-state-video.json`
+  - Affected: Kinetic energy / changes-of-state: Energy an object has because of its motion. / conduction: Energy an object has because of its motion. / kinetic-molecular-theory: The energy an object has because of its motion.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Comparing Fractions (comparing-fractions)
+
+**Math** · Massachusetts 4.NF.A.2 (foundational prerequisite reinforcement) · 89 Learn words · 32 sentences · 0 errors · 29 reviews
+
+- **REVIEW · missing-result-interpretation** — The narration does not clearly explain or interpret why the result fits the context.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks three fourths of a mile. Alex walks two thirds of a mile. Who walks farther, and what is the difference? The denominators are four and three. Twelve is a common denominator. Three fourths becomes nine twelfths. Two thirds becomes eight twelfths. Now each part has the same size. Nine twelfths is one twelfth more than eight twelfths. Gregory walks farther. The difference is one twelfth mile. We compare first, then subtract to find how much farther. Five eighths is five eighth-sized parts. Three fourths is six eighths. Alex would walk one eighth mile farther.
+  - Suggestion: Add a short reasonableness check in the story context and retain the units.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Use a common denominator to compare fractions made of equal-sized parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Three fourths is nine twelfths. Two thirds is eight twelfths. Gregory walks one twelfth mile farther.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks 3/4 mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Alex walks 2/3 mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: We need to find who walks farther and the difference.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Decide how two quantities are related in size.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: A shared denominator that names equal-sized parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: The amount between two values.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks 3/4 mile. Alex walks 2/3 mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: A common denominator lets us compare equal-sized parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Three fourths is 9/12 and two thirds is 8/12. Nine twelfths is greater by 1/12 mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: For 5/8 mile and 3/4 mile, 3/4 is 6/8, so it is farther by 1/8 mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks three fourths of a mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Alex walks two thirds of a mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: The denominators are four and three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Twelve is a common denominator.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Three fourths becomes nine twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Two thirds becomes eight twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Now each part has the same size.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Nine twelfths is one twelfth more than eight twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks farther.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: The difference is one twelfth mile.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: We compare first, then subtract to find how much farther.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Five eighths is five eighth-sized parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Three fourths is six eighths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Alex would walk one eighth mile farther.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · intentional-answer-definition-match** — A verbal review answer repeats a lesson definition or narration so the reviewer can confirm the expected response.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks 3/4 mile. Alex walks 2/3 mile. ↔ Gregory walks 3/4 mile. Alex walks 2/3 mile.
+  - Suggestion: Keep the matching definition and answer when they check the same concept.
+  - Deterministic correction: not safe
+- **REVIEW · redundant-problem-summary** — The first important-information paragraph restates most of the word problem.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Gregory walks 3/4 mile.
+  - Suggestion: Keep the quantities as a concise known-information summary, without repeating the full scenario.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: 26 of 32 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/comparing-fractions-video.json`
+  - Affected: Common denominator / adding-fractions: A denominator shared by two or more fractions. / comparing-fractions: A shared denominator that names equal-sized parts. / subtracting-fractions: A shared denominator that names equal-sized parts.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Comparing Unit Prices (comparing-unit-prices)
+
+**Math** · Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement) · 97 Learn words · 61 sentences · 0 errors · 62 reviews
+
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Compare two notebook packages by finding and interpreting the cost per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Divide each package cost by its notebook count, then compare the unit prices.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: A pack of 4 notebooks costs $6.00. A pack of 6 notebooks costs $8.40.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Known information: 4 notebooks for $6.00; 6 notebooks for $8.40
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Find and compare cents per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The cost for one item.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: For each one item.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Words that show how a quantity pairs with each group of another quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: One pack is 4 notebooks for $6.00; the other is 6 notebooks for $8.40.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Divide each total cost by its notebook count.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The packages contain different numbers of notebooks, so unit prices compare the cost for one notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The price is 80 cents per pen.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Two stores sell notebooks in different sized packs.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: One pack has four notebooks and costs six dollars.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The package sizes are not the same.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: So the total prices alone are not a fair comparison.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: We need a matching one-notebook amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The other pack has six notebooks and costs eight dollars and forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: We need to find the cost for one notebook in each pack.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: One price is six dollars for four notebooks.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The other is eight dollars and forty cents for six notebooks.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: We will compare both costs in cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The first group has four notebooks for six hundred cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Divide the total cost by the number of notebooks.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Six dollars is six hundred cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Each of the four notebooks is one equal share of the package cost.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Dividing finds the price for one notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Six hundred cents divided by four is one hundred fifty cents per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: That is one dollar and fifty cents for each notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Four groups of one hundred fifty cents return six hundred cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: That checks the first unit price.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The first pack costs one dollar and fifty cents per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The second group has six notebooks for eight hundred forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Eight hundred forty cents divided by six is one hundred forty cents per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Eight dollars and forty cents is eight hundred forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Split that cost into six equal notebook shares.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Keep cents and notebooks attached to the quantities.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: A ratio table pairs notebook counts with total cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: A double number line can show each package and its one-notebook rate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Six groups of one hundred forty cents return eight hundred forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: That checks the second unit price.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Its cost is one dollar and forty cents per notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Compare one hundred fifty cents with one hundred forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: One hundred forty cents per notebook is lower by ten cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Both unit prices now describe one notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: One hundred forty cents is ten cents less than one hundred fifty.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The smaller unit price is the better value.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Per means the cost for one notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: For every one notebook, the second pack costs one dollar and forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Per means for one item.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: For every notebook in the second pack, the price is one dollar and forty cents.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: This makes the package comparison fair.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The six-pack offers the lower unit price.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: It costs ten cents less per notebook than the four-pack.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: The six-pack has the lower cost for each notebook.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: It saves ten cents per notebook at these package prices.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: That conclusion comes from comparing the two unit rates.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: wordProblem.context: A pack of 4 notebooks costs $6.00. A pack of 6 notebooks costs $8.40. / importantInformation.0: A pack of 4 notebooks costs $6.00. A pack of 6 notebooks costs $8.40.
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-known-information-summary** — The Learn panel restates the problem quantities in a clearly labeled known-information summary.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Known information: 4 notebooks for $6.00; 6 notebooks for $8.40
+  - Suggestion: Keep this concise summary when it helps learners identify the supplied quantities.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: 19 of 61 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: ratio
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “unit rate” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: unit rate
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Per” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: Per / comparing-unit-prices: For each one item. / unit-rates: For each one unit of the second quantity.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “For every” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/comparing-unit-prices-video.json`
+  - Affected: For every / comparing-unit-prices: Words that show how a quantity pairs with each group of another quantity. / ratio-language: Words that describe how two quantities are paired.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Conduction (conduction)
+
+**Physical Science** · Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement · 143 Learn words · 33 sentences · 0 errors · 32 reviews
+
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Thermal energy transfer through contact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Particles in a warmer region interact with nearby cooler particles and transfer energy. The material does not travel as a whole from hot to cold.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: A metal spoon touching hot soup is a familiar example of conduction.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Thermal energy transfers from the warmer soup into the cooler spoon through particle interactions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The spoon’s particles remain part of the spoon; energy transfer does not mean the spoon material flows into the soup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The particle drawing is a simplified model, not measured molecular motion.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Transfer of thermal energy through particle interactions in touching matter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Energy associated with the motion and interactions of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: A measure related to the average kinetic energy of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Energy an object has because of its motion.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: From the warmer soup toward the cooler spoon.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The spoon and soup touch, so nearby particles interact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: No. Energy transfers; the material does not flow from one object to the other.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Thermal energy transfer through interactions between touching matter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: A metal spoon rests in warm soup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The spoon touches the soup, creating a path for energy transfer.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The soup is warmer than the spoon at first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: A particle model shows faster average motion in the warmer region.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The model keeps each particle the same size.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Nearby particles interact where the objects touch.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Thermal energy transfers from the warmer soup into the cooler spoon.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Energy moves across the contact; the metal itself does not flow.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: As energy spreads through the spoon, its temperature rises.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The warmer and cooler regions move toward thermal balance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: The transfer slows as the temperature difference becomes smaller.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Conduction transfers thermal energy through contact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Energy moves from warmer regions toward cooler regions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: A spoon in soup is one everyday example of conduction.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: wordProblem.context: Why can the handle of a metal spoon warm up in hot soup? / wordProblem.question: Why can the handle of a metal spoon warm up in hot soup?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-term-reinforcement** — The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Conduction ↔ Conduction
+  - Suggestion: Keep the heading and definition so learners can connect the term to its meaning.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: 11 of 33 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **INFO · left-panel-text-length** — Essential left-panel text has 143 words; the preferred limit is 120.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 143 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Kinetic energy / changes-of-state: Energy an object has because of its motion. / conduction: Energy an object has because of its motion. / kinetic-molecular-theory: The energy an object has because of its motion.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Temperature” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/conduction-video.json`
+  - Affected: Temperature / conduction: A measure related to the average kinetic energy of particles. / kinetic-molecular-theory: A measure related to the average kinetic energy of the particles in a substance.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Convection (convection)
+
+**Physical Science** · Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement · 131 Learn words · 33 sentences · 0 errors · 30 reviews
+
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Energy transfer by movement of a fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: A fluid warmed from below can rise while cooler, denser fluid sinks. This circulation moves thermal energy through the fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Liquids and gases are fluids because they can flow.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: In this model, fluid warmed near the bottom becomes less dense and rises relative to cooler fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Cooler, denser fluid sinks, helping form a circulating convection current.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: The arrows show a simplified pattern; they are not measured flow paths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Thermal energy transfer through the movement of a fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: A substance that can flow, such as a liquid or gas.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: How much mass is in a given volume.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: A circulating pattern of fluid movement caused by temperature and density differences.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: It rises relative to the cooler surrounding fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: It sinks, helping the circulation continue.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Through the movement and circulation of a fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: A pot of water is warmed from below.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Water is a fluid, so it can move through the pot.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Fluid near the bottom warms and becomes less dense.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: The warmer fluid rises through the surrounding water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Show the upward part of a convection current.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Higher in the pot, the rising fluid can cool.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Cooler, denser fluid sinks toward the bottom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: The rising and sinking movements form a circulation.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: The moving fluid carries energy through the pot.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: This transfer by fluid motion is convection.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: The fluid circulates; it does not stay in one place.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Heating from below starts the temperature difference.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Warm fluid rises and cooler fluid sinks.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/convection-video.json`
+  - Affected: That circulation transfers thermal energy by convection.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/convection-video.json`
+  - Affected: wordProblem.context: Why does water circulate when a pot is heated from below? / wordProblem.question: Why does water circulate when a pot is heated from below?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-term-reinforcement** — The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.
+  - File/component: `lessons/convection-video.json`
+  - Affected: Convection ↔ Convection
+  - Suggestion: Keep the heading and definition so learners can connect the term to its meaning.
+  - Deterministic correction: not safe
+- **INFO · intentional-answer-definition-match** — A verbal review answer repeats a lesson definition or narration so the reviewer can confirm the expected response.
+  - File/component: `lessons/convection-video.json`
+  - Affected: A substance that can flow, such as a liquid or gas. ↔ A substance that can flow, such as a liquid or gas.
+  - Suggestion: Keep the matching definition and answer when they check the same concept.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/convection-video.json`
+  - Affected: 12 of 33 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **INFO · left-panel-text-length** — Essential left-panel text has 131 words; the preferred limit is 120.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 131 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/convection-video.json`
+  - Affected: temperature
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “thermal energy” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/convection-video.json`
+  - Affected: thermal energy
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Dividing Fractions (dividing-fractions)
+
+**Math** · Massachusetts 6.NS.A.1 (Grade 6 prerequisite reinforcement) · 96 Learn words · 30 sentences · 0 errors · 25 reviews
+
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Division asks how many groups of a given size fit in the amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The total juice is 1 1/2 liters, or 3/2 liters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Each bottle holds 1/4 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: We are finding the number of equal one-quarter-liter groups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The result of division.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The number that tells the size of each group.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: A whole number and a fraction written together.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Gregory has 1 1/2 liters. Each bottle holds 1/4 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Division, because we need to count how many equal bottle-sized groups fit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: There are six one-quarter-liter groups in 3/2 liters. The quotient is 6 bottles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: One half liter divided into 1/8-liter bottles makes 4 bottles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Gregory has one and one half liters of juice.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Each bottle holds one fourth liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: We know the total amount and the size of each group.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Division counts how many equal groups fit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Each group here is one quarter liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: One and one half liters equals six fourth-liters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Each fourth-liter is one bottle-sized group.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The same group size continues across the full amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: We divide three halves by one fourth.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The quotient is six.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: The unit is bottles because liters divide by liters per bottle.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Gregory can fill six bottles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Six fourth-liters use six fourths, or one and one half liters.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: Half a liter fills four bottles that each hold one eighth liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · intentional-cross-modal-reinforcement** — The same sentence appears in a visual lesson section and narration, aligning spoken explanation with on-screen text.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: wordProblem.question: How many bottles can he fill? / scenes.0.lines.2: How many bottles can he fill?
+  - Suggestion: Keep the wording aligned when it supports synchronized instruction.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/dividing-fractions-video.json`
+  - Affected: 17 of 30 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+
+### Equivalent Fractions (equivalent-fractions)
+
+**Math** · Massachusetts 4.NF.A.1 (foundational review for Grade 8) · 86 Learn words · 31 sentences · 0 errors · 5 reviews
+
+- **REVIEW · multiple-primary-objectives** — The objective contains multiple sentences and may describe more than one primary outcome.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: Compare fractions of equal-sized wholes. Explain how different numbers of equal parts can represent the same amount.
+  - Suggestion: Keep one measurable objective; move supporting outcomes into the storyboard.
+  - Deterministic correction: not safe
+- **REVIEW · missing-result-interpretation** — The narration does not clearly explain or interpret why the result fits the context.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: Gregory and Alex each have a pizza of the same size. Who eats more pizza? Gregory's pizza has four equal slices. He eats two slices. That's two fourths. Alex's pizza has eight equal slices. He eats four slices. That's four eighths. Watch what happens when we cut each of Gregory's four slices in half. We now have eight equal slices. The amount of pizza eaten stays the same. Two fourths and four eighths are equivalent fractions. Both represent one half. The numerator counts the equal parts. The denominator tells us how many equal parts make up the whole. Gregory and Alex ate the same amount of pizza. Each ate half a pizza.
+  - Suggestion: Add a short reasonableness check in the story context and retain the units.
+  - Deterministic correction: not safe
+- **REVIEW · limited-comprehension-questions** — The lesson has fewer than the preferred 4 optional comprehension questions.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: 2 questions
+  - Suggestion: Consider adding prompts for known information, operation or mechanism, reasoning, and transfer when the lesson is revised.
+  - Deterministic correction: not safe
+- **INFO · intentional-review-prompt** — A review question repeats the problem's central question for verbal recall.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: Who ate more pizza? ↔ Who ate more pizza?
+  - Suggestion: Keep the prompt when it supports optional review.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: 21 of 31 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: Numerator / adding-fractions: The number of equal parts being counted. / equivalent-fractions: The top number tells us how many equal parts we are counting. / subtracting-fractions: The top number counts the parts being used.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/equivalent-fractions-video.json`
+  - Affected: Denominator / adding-fractions: The number of equal parts in one whole. / equivalent-fractions: The bottom number tells us how many equal parts make up the whole. / subtracting-fractions: The bottom number tells how many equal parts make one whole.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Equivalent Ratios (equivalent-ratios)
+
+**Math** · Massachusetts 6.RP.A.3 (Grade 6 prerequisite reinforcement) · 112 Learn words · 58 sentences · 0 errors · 57 reviews
+
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Multiply both quantities by the same factor to keep their relationship equivalent.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Known information: 2 cups of concentrate and 5 cups of water
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Find the water that matches 6 cups of concentrate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Ratios that describe the same relationship at different scales.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: A table that lists matching quantities in equivalent ratios.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The number used to multiply both quantities in a ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The recipe uses 2 cups of concentrate and 5 cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Multiply by 3.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Multiplying both quantities by the same factor keeps the ratio equivalent.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: It needs 12 cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: A juice recipe pairs two cups of concentrate with five cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: We want to make a larger batch with six cups of concentrate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Each pair describes one recipe mixture.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Concentrate is one quantity, and water is the other.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The units are cups on both sides.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The known ratio is two cups of concentrate for every five cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The question asks how much water matches six cups of concentrate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: We are finding a matching amount of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The concentrate increases from two cups to six cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: That is three equal copies of the original amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Show two cups and five cups as matching lengths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: A ratio table keeps each pair lined up.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The table keeps the paired quantities in the same row.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Two cups matches five cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The row helps us track both quantities together.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Two cups becomes six cups by multiplying by three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: To keep the ratio equivalent, multiply the water by three too.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The scale factor is three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: If only one quantity changed, the mixture would change.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: So both sides of the ratio must grow by three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Five cups times three equals fifteen cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The double number line shows the same scale on both sides.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The number line shows two, four, and six concentrate cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The matching water amounts are five, ten, and fifteen cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Each step follows the same scale.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The scaled ratio is six cups of concentrate to fifteen cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The total mixture would have twenty-one cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Fifteen cups is the corresponding water amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The original and new ratios are two to five and six to fifteen.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Both quantities were multiplied by three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: For every two cups of concentrate, the recipe uses five cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The word for connects the matching amounts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: For every two concentrate cups, there are five water cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: This phrase keeps each paired amount together.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The larger batch keeps the same recipe relationship.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Both quantities grew by the same factor, three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: That keeps the mixture relationship the same.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Compare the two ratios by dividing each second quantity by the first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Five divided by two and fifteen divided by six both equal two and one half.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: That is the same amount of water per concentrate cup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The recipe needs fifteen cups of water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: Six cups of concentrate and fifteen cups of water make an equivalent ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The six-to-fifteen ratio matches the original recipe.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: The batch uses three times as much of each ingredient.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: So the required water amount is fifteen cups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · complex-sentence** — This 21-word sentence uses 2 clause connectors and may be difficult to process in one pass.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: concept.meaning: Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.
+  - Suggestion: Break it into short direct sentences where each carries one idea. Keep necessary terminology.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/equivalent-ratios-video.json`
+  - Affected: 19 of 58 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+
+### Heating and Cooling Curves (heating-and-cooling-curves)
+
+**Physical Science** · Massachusetts 8.MS-PS1-4 · 164 Learn words · 34 sentences · 0 errors · 35 reviews
+
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: Graphs that connect temperature to energy transfer.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A sloped section shows temperature changing within one state. A plateau shows a phase change at fixed pressure.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A curve is a model of how temperature changes as thermal energy enters or leaves a substance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: During a phase change at fixed pressure, temperature can remain constant while thermal energy is transferred.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A sloped segment represents one state warming or cooling. A plateau represents a state change.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: The graph is qualitative; its drawn slope and length are not measured data.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A graph that shows how a substance’s temperature changes as thermal energy is added.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A graph that shows how a substance’s temperature changes as thermal energy is removed.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A physical change from one state of matter to another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A nearly flat part of a graph where the measured temperature stays constant.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: The temperature is changing while the substance remains in one state.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A phase change is happening while temperature stays constant at fixed pressure.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: It decreases.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: No. This is a qualitative model of a heating or cooling curve.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A pot of ice water warms on a stove.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A heating curve connects temperature with added thermal energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: First, the ice warms while it remains solid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: On a sloped segment, the temperature changes within one state.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: As thermal energy enters, the temperature rises between phase changes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: At the melting point, ice and liquid water can coexist.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: During melting at fixed pressure, temperature stays constant.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: The plateau marks a phase change, not a temperature rise.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A cooling curve shows temperature as thermal energy leaves.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: Sloped sections show cooling within one state.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: A plateau can mark freezing while temperature stays constant.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: Heating and cooling curves organize a sequence of changes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: Slopes show temperature change; plateaus show phase changes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: The curve helps us connect observations to a particle model.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: wordProblem.context: What does a flat section on a heating curve tell us about a substance? / wordProblem.question: What does a flat section on a heating curve tell us about a substance?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: 9 of 34 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **INFO · left-panel-text-length** — Essential left-panel text has 164 words; the preferred limit is 120.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 164 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “slope” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: slope
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “temperature” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: temperature
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “thermal energy” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: thermal energy
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “melting” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: melting
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “freezing” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/heating-and-cooling-curves-video.json`
+  - Affected: freezing
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Kinetic Molecular Theory (kinetic-molecular-theory)
+
+**Physical Science** · Massachusetts 8.MS-PS1-4 · 75 Learn words · 27 sentences · 0 errors · 29 reviews
+
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Higher temperature means greater average kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Lower temperature means lower average kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Matter is made of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Particles are constantly moving.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: The energy an object has because of its motion.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: A measure related to the average kinetic energy of the particles in a substance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Energy associated with the motion and interactions of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: The warm water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Molecules move more slowly on average.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Energy associated with motion.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: No. They continue moving.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Both glasses contain water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: One is cold, and the other is warm.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Water is made of tiny molecules.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: These molecules are constantly moving.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: On average, the molecules in warm water move faster than those in cold water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: The energy of motion is called kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: For identical molecules, faster movement means greater kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: As water absorbs thermal energy, its temperature rises while it remains a liquid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Its molecules move faster on average, and their average kinetic energy increases.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: When water cools, it loses thermal energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Its molecules move more slowly on average.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Their average kinetic energy decreases.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Higher temperature means faster average particle motion and greater average kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Lower temperature means slower average particle motion and lower average kinetic energy.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: 15 of 27 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: molecule
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Kinetic energy” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Kinetic energy / changes-of-state: Energy an object has because of its motion. / conduction: Energy an object has because of its motion. / kinetic-molecular-theory: The energy an object has because of its motion.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Temperature” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/kinetic-molecular-theory-video.json`
+  - Affected: Temperature / conduction: A measure related to the average kinetic energy of particles. / kinetic-molecular-theory: A measure related to the average kinetic energy of the particles in a substance.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Multiplying Fractions (multiplying-fractions)
+
+**Math** · Massachusetts 5.NF.B.4 (foundational prerequisite reinforcement) · 100 Learn words · 31 sentences · 0 errors · 27 reviews
+
+- **REVIEW · missing-result-interpretation** — The narration does not clearly explain or interpret why the result fits the context.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The full recipe uses three fourths cup of milk. Gregory makes half of the recipe. How much milk should he measure? We are finding one fraction of a quantity. That calls for multiplication. The first factor is one half. The full amount is three fourths cup. We show it as three of four equal columns. A second split divides those three columns into two equal rows. The whole grid has eight equal parts. Three parts are in one half of the shaded amount. One half times three fourths equals three eighths. Gregory needs three eighths cup of milk. Three eighths is half of three fourths. Two thirds of three fourths cup is one half cup.
+  - Suggestion: Add a short reasonableness check in the story context and retain the units.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Multiplying by a fraction finds that fraction of a quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Half of three fourths is found by splitting the three fourths into two equal groups. One group is three eighths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: A full recipe needs 3/4 cup of milk.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Gregory makes 1/2 of the recipe.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: We need half of the 3/4-cup quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The result of multiplication.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: A number multiplied by another number.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: A part found by multiplying a quantity by a fraction.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The full recipe uses 3/4 cup. Gregory makes 1/2 of that recipe.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Multiplication, because we are finding one fraction of another quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The 3/4 cup is split into two equal groups. One group is 3/8 cup, so 1/2 × 3/4 = 3/8.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Two thirds of 3/4 cup is 1/2 cup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The full recipe uses three fourths cup of milk.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Gregory makes half of the recipe.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: We are finding one fraction of a quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: That calls for multiplication.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The first factor is one half.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The full amount is three fourths cup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: We show it as three of four equal columns.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: A second split divides those three columns into two equal rows.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: The whole grid has eight equal parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Three parts are in one half of the shaded amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: One half times three fourths equals three eighths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Gregory needs three eighths cup of milk.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Three eighths is half of three fourths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: Two thirds of three fourths cup is one half cup.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/multiplying-fractions-video.json`
+  - Affected: 20 of 31 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+
+### Periodic Table (periodic-table)
+
+**Physical Science** · supporting enrichment for 8.MS-PS1-1 · 129 Learn words · 33 sentences · 0 errors · 29 reviews
+
+- **REVIEW · missing-cause-and-effect** — Cause-and-effect reasoning was not detected in the scientific explanation.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A chart organizes information about elements and their atoms. Each element has an identifying atomic number and symbol. The periodic table arranges elements by increasing atomic number and reveals relationships. A chemistry chart contains boxes for elements. How can one box identify an element? Let’s read the information in a single cell. A cell shows a chemical symbol and element name. The symbol is a short label for that element. For example, the symbol O identifies oxygen. The atomic number tells the number of protons. For oxygen, the atomic number is eight. That number identifies the proton count in an oxygen atom. The table places elements in increasing atomic number. Hydrogen is 1, hel
+  - Suggestion: State what changes and why, including the relevant condition.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A chart organizes information about elements and their atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: Each element has an identifying atomic number and symbol. The periodic table arranges elements by increasing atomic number and reveals relationships.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: Each periodic table cell gives information about an element.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The atomic number equals the number of protons in an atom’s nucleus.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: Elements are ordered by increasing atomic number.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: This lesson supports the unit’s atomic-model standard as enrichment; it is not direct standards coverage.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A substance made of only one type of atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The number of protons in an atom’s nucleus.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A one- or two-letter abbreviation for an element.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A chart that organizes elements and information about their atoms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: It is a one- or two-letter abbreviation for an element.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: By increasing atomic number.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: No. It is supporting enrichment for 8.MS-PS1-1.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A chemistry chart contains boxes for elements.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A cell shows a chemical symbol and element name.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The symbol is a short label for that element.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: For example, the symbol O identifies oxygen.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The atomic number tells the number of protons.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: For oxygen, the atomic number is eight.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: That number identifies the proton count in an oxygen atom.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The table places elements in increasing atomic number.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: Hydrogen is 1, helium is 2, and lithium is 3.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The number sequence helps organize the chart.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: A cell links an element name, symbol, and atomic number.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: Atomic number connects the chart to proton count.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The periodic table is a useful map of element information.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: wordProblem.context: How can a chart help us identify an element quickly? / wordProblem.question: How can a chart help us identify an element quickly?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-answer-definition-match** — A verbal review answer repeats a lesson definition or narration so the reviewer can confirm the expected response.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: The number of protons in an atom’s nucleus. ↔ The number of protons in an atom’s nucleus.
+  - Suggestion: Keep the matching definition and answer when they check the same concept.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: 11 of 33 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **INFO · left-panel-text-length** — Essential left-panel text has 129 words; the preferred limit is 120.
+  - File/component: `components/VisualLessonPlayer.tsx (rendered Learn DOM)`
+  - Affected: 129 rendered Learn words
+  - Suggestion: Retain essential quantities, definitions, and the problem; consider moving repeated explanations into narration.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “atom” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/periodic-table-video.json`
+  - Affected: atom
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Radiation (radiation)
+
+**Physical Science** · Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement · 108 Learn words · 32 sentences · 0 errors · 31 reviews
+
+- **REVIEW · missing-cause-and-effect** — Cause-and-effect reasoning was not detected in the scientific explanation.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Energy transfer by electromagnetic waves. Radiation can carry energy from a warmer source to another object without direct contact between them. Sunlight crosses space before reaching Earth. How can energy travel across that gap? This transfer does not need the Sun and Earth to touch. Radiation transfers energy by electromagnetic waves. Draw a simple wave path from the Sun toward Earth. The wave drawing is a model, not a picture of visible light alone. Energy carried by radiation reaches Earth’s surface. The surface absorbs some of that energy and warms. The Sun and Earth remain separated during transfer. Conduction transfers energy through contact. Convection transfers energy through moving
+  - Suggestion: State what changes and why, including the relevant condition.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Energy transfer by electromagnetic waves.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation can carry energy from a warmer source to another object without direct contact between them.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Sunlight can travel through space and warm Earth’s surface.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation transfers energy by electromagnetic waves.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Unlike conduction, radiation does not require touching objects.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: The drawn waves are a simplified model; they do not show the actual scale or wavelength.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: A traveling pattern that can carry energy through space.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Energy associated with the motion and interactions of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Movement of energy from one object or region to another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: No. Radiation transfers energy by electromagnetic waves without direct contact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Sunlight transferring energy to Earth’s surface.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Electromagnetic waves.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation does not need direct contact between objects.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Sunlight crosses space before reaching Earth.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: This transfer does not need the Sun and Earth to touch.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Draw a simple wave path from the Sun toward Earth.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: The wave drawing is a model, not a picture of visible light alone.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Energy carried by radiation reaches Earth’s surface.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: The surface absorbs some of that energy and warms.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: The Sun and Earth remain separated during transfer.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Conduction transfers energy through contact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Convection transfers energy through moving fluid.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation transfers energy by waves without direct contact.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation can transfer energy across open space.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Electromagnetic waves carry energy from source to receiver.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Sunlight warming Earth is a familiar example.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: wordProblem.context: How can sunlight warm your skin across open space? / wordProblem.question: How can sunlight warm your skin across open space?
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-cross-modal-reinforcement** — The same sentence appears in a visual lesson section and narration, aligning spoken explanation with on-screen text.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: importantInformation.1: Radiation transfers energy by electromagnetic waves. / scenes.1.lines.0: Radiation transfers energy by electromagnetic waves.
+  - Suggestion: Keep the wording aligned when it supports synchronized instruction.
+  - Deterministic correction: not safe
+- **INFO · intentional-term-reinforcement** — The concept heading repeats the term in its vocabulary definition list. This is a normal label-and-definition pattern.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Radiation ↔ Radiation
+  - Suggestion: Keep the heading and definition so learners can connect the term to its meaning.
+  - Deterministic correction: not safe
+- **INFO · intentional-definition-reinforcement** — A vocabulary definition repeats the concept's concise meaning while naming a related or central academic term.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: Energy transfer by electromagnetic waves. ↔ Energy transfer by electromagnetic waves.
+  - Suggestion: Keep the definition when it helps connect related terminology to the concept.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: 16 of 32 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “particle” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: particle
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “conduction” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: conduction
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “convection” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/radiation-video.json`
+  - Affected: convection
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Understanding Ratios (ratio-language)
+
+**Math** · Massachusetts 6.RP.A.1 (Grade 6 prerequisite reinforcement) · 84 Learn words · 55 sentences · 0 errors · 52 reviews
+
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Describe the relationship between apples and oranges in a fruit basket using a part-to-part ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Compare the two parts in the order named.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: A fruit basket contains 3 apples and 5 oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Known information: 3 apples and 5 oranges
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Find the ratio of apples to oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: A comparison of two quantities.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: A comparison of one part of a group with another part.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Words that describe how two quantities are paired.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: There are 3 apples and 5 oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Apples come first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: There are 3 apples for every 5 oranges, so apples to oranges is 3 to 5.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The ratio of pears to plums is 4 to 2.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: A fruit basket holds three apples and five oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: We can compare these two kinds of fruit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The objects make each quantity easy to count.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: We compare two parts of this one basket.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Each fruit belongs to only one group.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The question asks for apples compared with oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The order matters because apples come first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: We know the count of each kind of fruit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The question names apples before oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: That wording tells us which count comes first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Group the apples together, then group the oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: There are three apples for every five oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The groups stay separate so the comparison is clear.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: We write the ratio as three to five.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The first number counts apples. The second counts oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The colon is read as the word to.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Three to five keeps apples first and oranges second.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The ratio does not say that there are only five fruits.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: This is a part-to-part ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: It compares one part of the basket with another part.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Both numbers describe parts of the basket.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The first part has three apples.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The other part has five oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: For every three apples, there are five oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: If we switch the order, five to three compares oranges to apples.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Five to three is a different ordered comparison.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: It answers oranges compared with apples.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Changing the order changes what the ratio describes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The basket has eight pieces of fruit altogether.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: But apples to oranges is three to five, not three to eight.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Eight is the total number of all fruits.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: That would compare apples with the whole basket.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The question asks for one part compared with another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: The ratio keeps the quantities in the order asked.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Three apples for every five oranges.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Check the labels before reading the ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Apples are first, so three is first.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Oranges are second, so five is second.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: wordProblem.context: A fruit basket contains 3 apples and 5 oranges. / importantInformation.0: A fruit basket contains 3 apples and 5 oranges.
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-known-information-summary** — The Learn panel restates the problem quantities in a clearly labeled known-information summary.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: Known information: 3 apples and 5 oranges
+  - Suggestion: Keep this concise summary when it helps learners identify the supplied quantities.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: 22 of 55 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “For every” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/ratio-language-video.json`
+  - Affected: For every / comparing-unit-prices: Words that show how a quantity pairs with each group of another quantity. / ratio-language: Words that describe how two quantities are paired.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Three States of Matter (states-of-matter)
+
+**Physical Science** · Massachusetts 8.MS-PS1-4 · 96 Learn words · 44 sentences · 0 errors · 34 reviews
+
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Liquid water can become water vapor.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: The substance remains water. Its physical state changes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Anything that has mass and occupies space.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: A tiny unit of matter. In this example, each particle represents a water molecule.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Has a definite shape and volume.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Has a definite volume and takes the shape of its container.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Has no definite shape or volume. It spreads throughout its available space.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Energy associated with the motion and interactions of particles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Its molecules vibrate around fixed positions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: They leave their fixed positions and move past one another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: It condenses into liquid water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: No. It is still a water molecule.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Ice is water in its solid state.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: It has a definite shape and volume.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Even though the ice looks still, its molecules are moving.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: They vibrate in place.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: They cannot move freely past one another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: When ice absorbs enough thermal energy, it begins to melt.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: The molecules leave their fixed positions and move past one another.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Liquid water takes the shape of its container.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Its volume stays nearly constant.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: As liquid water gains thermal energy, more molecules can escape into the air.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Water in its gas state is called water vapor.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Gas molecules are much farther apart.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: They move freely in many directions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: A gas spreads throughout the space available to it.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Water vapor can change back into liquid water.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: This is called condensation.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: When liquid water cools enough, it freezes and becomes solid ice again.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: All three states contain water molecules.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: What changes is how the molecules move and how they are arranged.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: Ice, liquid water and water vapor are three physical states of the same substance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: 27 of 44 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “molecule” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: molecule
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “condensation” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/states-of-matter-video.json`
+  - Affected: condensation
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+
+### Subtracting Fractions with Unlike Denominators (subtracting-fractions)
+
+**Math** · Massachusetts 5.NF.A.1 (foundational prerequisite reinforcement) · 94 Learn words · 31 sentences · 0 errors · 30 reviews
+
+- **REVIEW · missing-result-interpretation** — The narration does not clearly explain or interpret why the result fits the context.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: A bottle starts with three fourths of a liter. Gregory drinks one third of a liter. How much water remains in the bottle? We know the starting amount and the amount taken away. Subtraction finds the amount that remains. We need equal-sized parts before we subtract. The denominators are four and three. Twelve is a common denominator for both fractions. Three fourths becomes nine twelfths. One third becomes four twelfths. Now all parts are the same size. Nine twelfths minus four twelfths leaves five twelfths. Five twelfths of a liter remains. That is less than the original three fourths liter. If two thirds remains and one sixth is used, one half remains.
+  - Suggestion: Add a short reasonableness check in the story context and retain the units.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Rename fractions with equal-sized parts, then subtract the numerators.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Both amounts refer to the same liter. Rewrite them with a common denominator before subtracting.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: We know the bottle starts with 3/4 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-exact-source-match** — The normalized claim occurs in this excerpt, but the reference is not marked approved for this curriculum.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Gregory drinks 1/3 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: We are finding how many liters remain.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: The top number counts the parts being used.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: The bottom number tells how many equal parts make one whole.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: A shared denominator that names equal-sized parts.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: The bottle has 3/4 liter. Gregory drinks 1/3 liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Subtraction, because water is taken away from the starting amount.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Twelfths are equal-sized parts: 3/4 is 9/12 and 1/3 is 4/12. Taking away 4/12 leaves 5/12.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: If 2/3 liter remains and 1/6 liter is used, 1/2 liter remains.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: A bottle starts with three fourths of a liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Gregory drinks one third of a liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: We know the starting amount and the amount taken away.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Subtraction finds the amount that remains.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: We need equal-sized parts before we subtract.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: The denominators are four and three.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Twelve is a common denominator for both fractions.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Three fourths becomes nine twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: One third becomes four twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Now all parts are the same size.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Nine twelfths minus four twelfths leaves five twelfths.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Five twelfths of a liter remains.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: That is less than the original three fourths liter.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: If two thirds remains and one sixth is used, one half remains.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: 20 of 31 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Numerator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Numerator / adding-fractions: The number of equal parts being counted. / equivalent-fractions: The top number tells us how many equal parts we are counting. / subtracting-fractions: The top number counts the parts being used.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Denominator / adding-fractions: The number of equal parts in one whole. / equivalent-fractions: The bottom number tells us how many equal parts make up the whole. / subtracting-fractions: The bottom number tells how many equal parts make one whole.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Common denominator” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/subtracting-fractions-video.json`
+  - Affected: Common denominator / adding-fractions: A denominator shared by two or more fractions. / comparing-fractions: A shared denominator that names equal-sized parts. / subtracting-fractions: A shared denominator that names equal-sized parts.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+### Unit Rates (unit-rates)
+
+**Math** · Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement) · 89 Learn words · 59 sentences · 0 errors · 61 reviews
+
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Calculate and interpret a cyclist’s average distance per hour from a distance and time ratio.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Divide the first quantity by the second to find the amount for one unit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A cyclist travels 36 miles in 3 hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Known information: 36 miles and 3 hours
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Find average miles for one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A comparison of quantities measured in different units.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A rate that tells how much corresponds to one unit.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: For each one unit of the second quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The cyclist travels 36 miles in 3 hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Divide distance by time.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The 36 miles are shared equally across 3 hours, so each hour averages 12 miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-missing-evidence** — No source section is associated with this factual claim.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The average rate is 5 miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A cyclist travels thirty-six miles in three hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: We want the average distance for one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Distance and time are different kinds of quantities.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Miles measure how far the cyclist travels.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Hours measure how long the trip takes.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The known distance is thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The known time is three hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The target is one hour of travel.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A unit rate always describes one unit of the second quantity.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Here, that second quantity is time in hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: A ratio table can split the trip into three equal time groups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Each group represents one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Three hours can be split into three one-hour groups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The total thirty-six miles is shared across those groups.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Each group represents the average for one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Divide thirty-six miles by three hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The quotient is twelve miles for each hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Division finds the equal distance in each hour group.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Thirty-six miles divided by three hours equals twelve.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: So the rate is twelve miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Check by multiplying twelve miles per hour by three hours.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: That gives the original thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Multiplication checks the division.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Twelve miles for each hour, times three hours, returns thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The units show that the calculation matches the trip.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: On a double number line, three hours matches thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: One hour lines up with twelve miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The paired values are zero and zero, one and twelve, three and thirty-six.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Each hour adds twelve miles at this average rate.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The straight number line keeps the scale visible.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Per means for each one.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Twelve miles per hour means twelve miles for every hour, on average.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Per means for each one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: It does not mean the cyclist covered only twelve miles total.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: It describes the average distance in one hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The answer has both units: miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: It describes an average rate, not every moment of the ride.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The units are part of the answer.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Miles divided by hours gives miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Without units, the number twelve would be unclear.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The cyclist travels an average of twelve miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Twelve miles in one hour makes sense because three groups total thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Three groups of twelve miles make thirty-six miles.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: That matches the original distance.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · source-unreviewed-paraphrase-or-unsupported** — The claim is linked to a source section, but it is not an exact excerpt match and has no explicitly reviewed paraphrase record. Do not infer support from keyword similarity.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: The average rate is twelve miles per hour.
+  - Suggestion: Verify this claim against the cited source and record an explicit reviewed paraphrase when appropriate.
+  - Deterministic correction: not safe
+- **REVIEW · repeated-problem-statement** — The source JSON repeats the problem statement, but the current Learn DOM suppresses the duplicate paragraph.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: wordProblem.context: A cyclist travels 36 miles in 3 hours. / importantInformation.0: A cyclist travels 36 miles in 3 hours.
+  - Suggestion: Remove the redundant source paragraph when the lesson can be revised without invalidating reviewed assets.
+  - Deterministic correction: not safe
+- **INFO · intentional-known-information-summary** — The Learn panel restates the problem quantities in a clearly labeled known-information summary.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Known information: 36 miles and 3 hours
+  - Suggestion: Keep this concise summary when it helps learners identify the supplied quantities.
+  - Deterministic correction: not safe
+- **INFO · sentence-length-distribution** — Sentence-length preferences are guidance for rhythm and processing, not a target that overrides terminology or accuracy.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: 20 of 59 sentences outside 8-16 words
+  - Suggestion: Review only where a change improves clarity without reducing rigor.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “ratio” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: ratio
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · unexplained-academic-term** — The configured academic term “quotient” appears in learner-facing content but has no matching vocabulary definition or concept heading.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: quotient
+  - Suggestion: Add a concise definition or use the defined term consistently; do not remove necessary academic vocabulary.
+  - Deterministic correction: not safe
+- **REVIEW · terminology-definition-varies** — The term “Per” has different definitions across selected lessons. The differences may be appropriate by context, but need review.
+  - File/component: `lessons/unit-rates-video.json`
+  - Affected: Per / comparing-unit-prices: For each one item. / unit-rates: For each one unit of the second quantity.
+  - Suggestion: Use a shared definition where meaning is the same; record the context if the term has a distinct meaning.
+  - Deterministic correction: not safe
+
+## Classification
+
+ERROR findings identify deterministic omissions, contradictions, or confirmed visible duplication. REVIEW findings require a person to judge clarity, redundancy, or terminology. INFO entries report readability and intentional reinforcement. Readability thresholds do not authorize reducing curriculum rigor.

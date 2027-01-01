@@ -1,0 +1,267 @@
+{
+  "generatedAt": "2026-12-31T06:08:35.651Z",
+  "reviewAuthentication": {
+    "status": "PASSED",
+    "reason": "Unauthenticated /review shows the existing token login and does not expose the candidate queue.",
+    "httpStatus": 200,
+    "tokenInputCount": 1,
+    "unauthenticatedQueueCount": 0
+  },
+  "lessons": [
+    {
+      "lessonId": "adding-fractions",
+      "title": "Adding Fractions with Unlike Denominators",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 62,
+        "INFO": 8,
+        "UNCHECKED": 13,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "atoms-and-elements",
+      "title": "Atoms and Elements",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 63,
+        "INFO": 5,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "changes-of-state",
+      "title": "Changes of State",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 23,
+        "ERROR": 0,
+        "REVIEW": 93,
+        "INFO": 7,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "comparing-fractions",
+      "title": "Comparing Fractions",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 55,
+        "INFO": 4,
+        "UNCHECKED": 12,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "comparing-unit-prices",
+      "title": "Comparing Unit Prices",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 118,
+        "INFO": 3,
+        "UNCHECKED": 12,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "conduction",
+      "title": "Conduction",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 60,
+        "INFO": 5,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "convection",
+      "title": "Convection",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 60,
+        "INFO": 6,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "dividing-fractions",
+      "title": "Dividing Fractions",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 50,
+        "INFO": 4,
+        "UNCHECKED": 12,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "equivalent-fractions",
+      "title": "Equivalent Fractions",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 26,
+        "ERROR": 0,
+        "REVIEW": 3,
+        "INFO": 3,
+        "UNCHECKED": 13,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "equivalent-ratios",
+      "title": "Equivalent Ratios",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 31,
+        "ERROR": 0,
+        "REVIEW": 113,
+        "INFO": 2,
+        "UNCHECKED": 9,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "heating-and-cooling-curves",
+      "title": "Heating and Cooling Curves",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 65,
+        "INFO": 4,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "kinetic-molecular-theory",
+      "title": "Kinetic Molecular Theory",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 23,
+        "ERROR": 0,
+        "REVIEW": 55,
+        "INFO": 3,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "multiplying-fractions",
+      "title": "Multiplying Fractions",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 28,
+        "ERROR": 0,
+        "REVIEW": 53,
+        "INFO": 3,
+        "UNCHECKED": 11,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "periodic-table",
+      "title": "Periodic Table",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 25,
+        "ERROR": 0,
+        "REVIEW": 57,
+        "INFO": 6,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "radiation",
+      "title": "Radiation",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 61,
+        "INFO": 6,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "ratio-language",
+      "title": "Understanding Ratios",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 102,
+        "INFO": 5,
+        "UNCHECKED": 12,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "states-of-matter",
+      "title": "Three States of Matter",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 24,
+        "ERROR": 0,
+        "REVIEW": 67,
+        "INFO": 7,
+        "UNCHECKED": 4,
+        "NOT_APPLICABLE": 11
+      }
+    },
+    {
+      "lessonId": "subtracting-fractions",
+      "title": "Subtracting Fractions with Unlike Denominators",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 27,
+        "ERROR": 0,
+        "REVIEW": 53,
+        "INFO": 3,
+        "UNCHECKED": 12,
+        "NOT_APPLICABLE": 0
+      }
+    },
+    {
+      "lessonId": "unit-rates",
+      "title": "Unit Rates",
+      "status": "NEEDS_REVIEW",
+      "checks": {
+        "PASSED": 28,
+        "ERROR": 0,
+        "REVIEW": 118,
+        "INFO": 3,
+        "UNCHECKED": 11,
+        "NOT_APPLICABLE": 0
+      }
+    }
+  ],
+  "totals": {
+    "PASSED": 490,
+    "ERROR": 0,
+    "REVIEW": 1308,
+    "INFO": 87,
+    "UNCHECKED": 153,
+    "NOT_APPLICABLE": 99
+  }
+}

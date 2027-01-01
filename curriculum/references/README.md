@@ -8,3 +8,10 @@ Unit specifications list the source URL and approval status. Standard IDs are ch
 - ACS Molecules in Motion: https://www.acs.org/middleschoolchemistry/lessonplans/chapter1/lesson2.html
 
 Each generated claim still needs a lesson-specific source excerpt and human review.
+
+Mathematics standards are mapped against the official [Massachusetts
+Curriculum Framework for Mathematics (2017)](https://www.doe.mass.edu/frameworks/math/2017-06.pdf).
+Use the exact grade and standard identifier for each lesson. Earlier-grade
+standards in Grade 8 units are prerequisite reinforcement, not Grade 8 core
+coverage. Lesson-specific claims and numerical examples still require source
+traceability and deterministic checks.

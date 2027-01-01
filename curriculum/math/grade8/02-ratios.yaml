@@ -1,0 +1,79 @@
+curriculumId: 02-ratios
+subject: Mathematics
+grade: 8
+unit: Ratios and Unit Rates
+learningObjectives:
+- Describe relationships between quantities with ratio language and equivalent ratios.
+- Use unit rates and ratio reasoning to solve real-world problems with units.
+standards:
+- id: 6.RP.A.1
+  lessons:
+  - ratio-language
+- id: 6.RP.A.3
+  lessons:
+  - equivalent-ratios
+- id: 6.RP.A.2
+  lessons:
+  - unit-rates
+  - comparing-unit-prices
+references:
+- id: ma-mathematics-framework-2017
+  source: https://www.doe.mass.edu/frameworks/math/2017-06.pdf
+  title: Massachusetts Curriculum Framework for Mathematics (2017)
+  approved: true
+lessons:
+- sequence: 1
+  id: ratio-language
+  title: Understanding Ratios
+  standard: 6.RP.A.1
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites: []
+  durationSeconds: 240
+  vocabulary:
+  - ratio
+  - part-to-part
+  - part-to-whole
+  assessmentQuestions: 4
+- sequence: 2
+  id: equivalent-ratios
+  title: Equivalent Ratios
+  standard: 6.RP.A.3
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites:
+  - ratio-language
+  durationSeconds: 240
+  vocabulary:
+  - ratio
+  - equivalent-ratios
+  - ratio-table
+  assessmentQuestions: 4
+- sequence: 3
+  id: unit-rates
+  title: Unit Rates
+  standard: 6.RP.A.2
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites:
+  - ratio-language
+  durationSeconds: 240
+  vocabulary:
+  - ratio
+  - rate
+  - unit-rate
+  assessmentQuestions: 4
+- sequence: 4
+  id: comparing-unit-prices
+  title: Comparing Unit Prices
+  standard: 6.RP.A.2
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites:
+  - unit-rates
+  durationSeconds: 240
+  vocabulary:
+  - ratio
+  - rate
+  - unit-rate
+  - per
+  assessmentQuestions: 4
+instructionalStyle: One real-world word problem per lesson; use quantities, tape or ratio tables before
+  equations; state units with every rate; explain operation choice and test whether the answer is reasonable;
+  four optional verbal review prompts; no mandatory response or screen.

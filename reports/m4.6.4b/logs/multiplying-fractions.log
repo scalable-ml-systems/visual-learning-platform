@@ -1,0 +1,549 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:32:05] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/fd63da2f075fda176a7603c7                         
+                             9c669de99adcf795fa971174d0                         
+                             6cbd933a94ef56.mp4'                                
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/e7a4e9ed0a6996ff60d52c29                         
+                             253ef4903d3891ca7edb6c7559                         
+                             c83adef07c12df.mp4'                                
+[12/31/26 00:32:06] INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/89d4afd2452acab4abb8faf1                         
+                             3b47db16ecbcdd50cb24cb8aa3                         
+                             c6b3a774b388ce.mp4'                                
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6320dcae49bf6808b1b38294                         
+                             c2d0e5aa2e56df3e64eaf58a0b                         
+                             3b6d34b2a0ed11.mp4'                                
+[12/31/26 00:32:07] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/e068596982a7ab6b8c48693d                         
+                             53665cdc249a3551ff883d9661                         
+                             02ecbe4d002695.mp4'                                
+[12/31/26 00:32:08] INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/838832b51d61f079dccba1a9                         
+                             815e44e325c190ec098f209d3a                         
+                             c5baa4264920e7.mp4'                                
+                    INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/51ba75fa2e4b264cecf79c17                         
+                             c95864b617bc9070506cbb2aa9                         
+                             0cfc1f166b7b64.mp4'                                
+                    INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/8de83d181532c6434694dbba                         
+                             4025e97f07d188a5b4012db285                         
+                             4dd1ceddee22c3.mp4'                                
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/fa54315bca580d44401341cf                         
+                             3b56b3338e9c69f1d60b623eda                         
+                             b50ff78fd57380.mp4'                                
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6e2071980d56168e1121ba71                         
+                             27b01abc41325c296751fdbab8                         
+                             d08310ed6e42c6.mp4'                                
+[12/31/26 00:32:09] INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/eb95ca5f8784ce0669e23bc2                         
+                             5e0f1ded4cfc4d7c84d6895334                         
+                             51165add9c8979.mp4'                                
+[12/31/26 00:32:10] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/7e766fe222414f9298edf82a                         
+                             5e04687fdeb2859f5c3b533a50                         
+                             39a8d58f83c0fc.mp4'                                
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/3fcf157f99ae3386fe61e27f                         
+                             f6b1ac2f41b01ec9e8b0005cb3                         
+                             5f3cbdcfce8606.mp4'                                
+                    INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/f18368f81fa7f64314d749ca                         
+                             2cdd33b07b0f0b4b913d0cd932                         
+                             fbe6fe5c2e416a.mp4'                                
+[12/31/26 00:32:11] INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/f52e51f49dd2e35640663eb8                         
+                             a4ad1ee5af0cce7138b6f738ad                         
+                             5dbae980df4abc.mp4'                                
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/96186bd40e88f3ea17d7e997                         
+                             88c67000298d8df9c4e86bf862                         
+                             4d60ec6aff9236.mp4'                                
+[12/31/26 00:32:12] INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/55d9025e7b186d7fc8a07e74                         
+                             273a6553eab342c022a884e246                         
+                             853d5453907306.mp4'                                
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/a31addbab7ad4b94a6f6ca58                         
+                             9848e99ee8f00b03e5c3fae382                         
+                             23f3ff332cdd56.mp4'                                
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/a861682cac6210f05f422bcd                         
+                             b4bf57a76c80357f3a14ff902a                         
+                             dd121b93060c84.mp4'                                
+[12/31/26 00:32:13] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/e416825b1180535d3564e4d5                         
+                             43dcbc866b2bd5732806ac0d90                         
+                             4439572dd66f8f.mp4'                                
+                    INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/c2716e6856ab78c489ad53de                         
+                             a1f99f6e0341c012e615f5e7c6                         
+                             095ec0dd545afe.mp4'                                
+[12/31/26 00:32:14] INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/fe3e87ce85c3c6953a5ff183                         
+                             1cac3b92e95ac64e666fdbc5ee                         
+                             735a48168e6fac.mp4'                                
+[12/31/26 00:32:15] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/910304d0fca5520e307daf09                         
+                             97b89cfc7a0acbf02fd71743bc                         
+                             fb7f6835eec706.mp4'                                
+[12/31/26 00:32:16] INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/620b25160007e3566d21b96e                         
+                             6b6b1f45b1b931fdc8729e7401                         
+                             818e3dfe122317.mp4'                                
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/094618ec1a7db8787a8f214b                         
+                             d74c64ca4d261559065bc8bba3                         
+                             25520b28af21cf.mp4'                                
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/62e16f60d43e8e201e7b8b6c                         
+                             96aa2fd26ebc724b67739af92e                         
+                             1f48cf7ecc9afe.mp4'                                
+[12/31/26 00:32:17] INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/0a95a12f1bea71bfe67cabdd                         
+                             9c89c77ebc5dbafc1c7c05c1e2                         
+                             5ae9c09b5da9a3.mp4'                                
+[12/31/26 00:32:18] INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/36787e8b8c427381bca21e9b                         
+                             84cb1acac16179bf1e6231e6dc                         
+                             618be77083544b.mp4'                                
+                    INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/2393b697299ea3edc03b170f                         
+                             a46d87156e80cd7957226a64ce                         
+                             71b39d74fcde94.mp4'                                
+[12/31/26 00:32:19] INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/3e99753406a26ac713c144dc                         
+                             09b9bbce5dab1d4e515ba4fb5b                         
+                             ad6f241611e2f6.mp4'                                
+                    INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/217261640553b9de2698c71e                         
+                             948bd6064c41b430b661b0da1d                         
+                             889053c0cb029d.mp4'                                
+[12/31/26 00:32:20] INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/d85004d0db96a3a709420b08                         
+                             b3946f38aac47521271b792205                         
+                             e3a774077e59b8.mp4'                                
+[12/31/26 00:32:21] INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/cdbf0b645538d03b24d695a2                         
+                             002a6946736f27fdfc92cd61ab                         
+                             0376dd0c551c31.mp4'                                
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/d88e93d0210076d22d47588f                         
+                             92f38d5e27d0c805d91afbbe71                         
+                             7e31ec51a87a1e.mp4'                                
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/78aae546c2642938b7177859                         
+                             54b43cb37693c82b186cd1f597                         
+                             13cff387a3c303.mp4'                                
+[12/31/26 00:32:22] INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/84b7a395bc9fcaa7ca4abf3b                         
+                             9de539bc4001ded1add1177edc                         
+                             1e5a5423dff4f3.mp4'                                
+[12/31/26 00:32:23] INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/972227d60e8ca0a6b8e5b68b                         
+                             dba5e67563a51e217b4a3cf4fa                         
+                             9131e2d0f1925b.mp4'                                
+                    INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6ec64fe15dd015d812e6cd67                         
+                             17ce129f32ac660c89a6b63e3b                         
+                             194b4094ac2466.mp4'                                
+[12/31/26 00:32:24] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/309854c65423f8a1757e3d6a                         
+                             ca887e25ce0486006453bd524b                         
+                             9d17a8d79e98c4.mp4'                                
+[12/31/26 00:32:25] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/1a9d0b3943400376e47656e2                         
+                             8405cc6513f38428d8f6c7c20d                         
+                             61e835526a5f77.mp4'                                
+[12/31/26 00:32:26] INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/8b65db16905b570db1766515                         
+                             f46460c768a81439e90f3156d6                         
+                             94b551d5554299.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/multiplying-fract                         
+                             ions-video/media/videos/mu                         
+                             ltiplying_fractions/720p16                         
+                             /Lesson.mp4'                                       
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 41 animations                               
+The full recipe uses three fourths cup of milk. ðə fˈʊl ɹˈɛsᵻpˌiː jˈuːsᵻz θɹˈiː fˈɔːɹθs kˈʌp ʌv mˈɪlk.
+Gregory makes half of the recipe. ɡɹˈɛɡɚɹi mˌeɪks hˈæf ʌvðə ɹˈɛsᵻpˌiː.
+How much milk should he measure? hˌaʊ mˈʌtʃ mˈɪlk ʃˌʊd hiː mˈɛʒɚ?
+We are finding one fraction of a quantity. wiː ɑːɹ fˈaɪndɪŋ wˈʌn fɹˈækʃən əvə kwˈɔntᵻɾi.
+That calls for multiplication. ðæt kˈɔːlz fɔːɹ mˌʌltɪplɪkˈeɪʃən.
+The first factor is one half. ðə fˈɜːst fˈæktɚɹ ɪz wˈʌn hˈæf.
+The full amount is three fourths cup. ðə fˈʊl ɐmˈaʊnt ɪz θɹˈiː fˈɔːɹθs kˈʌp.
+We show it as three of four equal columns. wiː ʃˈoʊ ɪɾ æz θɹˈiː ʌv fˈɔːɹ ˈiːkwəl kˈɑːlʌmz.
+A second split divides those three columns into two equal rows. ɐ sˈɛkənd splˈɪt dᵻvˈaɪdz ðoʊz θɹˈiː kˈɑːlʌmz ˌɪntʊ tˈuː ˈiːkwəl ɹˈoʊz.
+The whole grid has eight equal parts. ðə hˈoʊl ɡɹˈɪd hɐz ˈeɪt ˈiːkwəl pˈɑːɹts.
+Three parts are in one half of the shaded amount. θɹˈiː pˈɑːɹts ɑːɹ ɪn wˈʌn hˈæf ʌvðə ʃˈeɪdᵻd ɐmˈaʊnt.
+One half times three fourths equals three eighths. wˈʌn hˈæf tˈaɪmz θɹˈiː fˈɔːɹθs ˈiːkwəlz θɹˈiː ˈeɪtθs.
+Gregory needs three eighths cup of milk. ɡɹˈɛɡɚɹi nˈiːdz θɹˈiː ˈeɪtθs kˈʌp ʌv mˈɪlk.
+Three eighths is half of three fourths. θɹˈiː ˈeɪtθs ɪz hˈæf ʌv θɹˈiː fˈɔːɹθs.
+Two thirds of three fourths cup is one half cup. tˈuː θˈɜːdz ʌv θɹˈiː fˈɔːɹθs kˈʌp ɪz wˈʌn hˈæf kˈʌp.
+Pacing: 33.36s speech + 7.46s pauses = 40.81s
+Measured 206.9 effective WPM; slowing Kokoro speed 1.000 → 0.641, then remeasuring.
+The full recipe uses three fourths cup of milk. ðə fˈʊl ɹˈɛsᵻpˌiː jˈuːsᵻz θɹˈiː fˈɔːɹθs kˈʌp ʌv mˈɪlk.
+Gregory makes half of the recipe. ɡɹˈɛɡɚɹi mˌeɪks hˈæf ʌvðə ɹˈɛsᵻpˌiː.
+How much milk should he measure? hˌaʊ mˈʌtʃ mˈɪlk ʃˌʊd hiː mˈɛʒɚ?
+We are finding one fraction of a quantity. wiː ɑːɹ fˈaɪndɪŋ wˈʌn fɹˈækʃən əvə kwˈɔntᵻɾi.
+That calls for multiplication. ðæt kˈɔːlz fɔːɹ mˌʌltɪplɪkˈeɪʃən.
+The first factor is one half. ðə fˈɜːst fˈæktɚɹ ɪz wˈʌn hˈæf.
+The full amount is three fourths cup. ðə fˈʊl ɐmˈaʊnt ɪz θɹˈiː fˈɔːɹθs kˈʌp.
+We show it as three of four equal columns. wiː ʃˈoʊ ɪɾ æz θɹˈiː ʌv fˈɔːɹ ˈiːkwəl kˈɑːlʌmz.
+A second split divides those three columns into two equal rows. ɐ sˈɛkənd splˈɪt dᵻvˈaɪdz ðoʊz θɹˈiː kˈɑːlʌmz ˌɪntʊ tˈuː ˈiːkwəl ɹˈoʊz.
+The whole grid has eight equal parts. ðə hˈoʊl ɡɹˈɪd hɐz ˈeɪt ˈiːkwəl pˈɑːɹts.
+Three parts are in one half of the shaded amount. θɹˈiː pˈɑːɹts ɑːɹ ɪn wˈʌn hˈæf ʌvðə ʃˈeɪdᵻd ɐmˈaʊnt.
+One half times three fourths equals three eighths. wˈʌn hˈæf tˈaɪmz θɹˈiː fˈɔːɹθs ˈiːkwəlz θɹˈiː ˈeɪtθs.
+Gregory needs three eighths cup of milk. ɡɹˈɛɡɚɹi nˈiːdz θɹˈiː ˈeɪtθs kˈʌp ʌv mˈɪlk.
+Three eighths is half of three fourths. θɹˈiː ˈeɪtθs ɪz hˈæf ʌv θɹˈiː fˈɔːɹθs.
+Two thirds of three fourths cup is one half cup. tˈuː θˈɜːdz ʌv θɹˈiː fˈɔːɹθs kˈʌp ɪz wˈʌn hˈæf kˈʌp.
+Pacing: 54.31s speech + 7.44s pauses = 61.75s
+5 scenes, 15 captions, measured 61.75s, peak -2.5 dBFS
+Pacing audit: 61.75s video, 49.09s speech, 12.66s silence (20.5%), longest 1.08s, 0 unexplained pauses >2s, 7 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/multiplying-fractions-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 26 review item(s), 1 info item(s).
+Animation 1: FadeIn(Text('FULL RECIPE')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                Animation 3: FadeIn(Text('3/4 cup')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                            Animation 5: FadeIn(Text('HALF OF THIS AMOUNT?')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                         Animation 7: FadeOut(Text('The recipe amount')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                      Animation 8: FadeIn(Text('Choose multiplication')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 10: Indicate(Text('A FRACTION OF A QUANTITY')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                Animation 12: FadeIn(VGroup of 3 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 14: Indicate(Text('FIRST FACTOR: ONE HALF')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                              Animation 16: FadeOut(Text('Choose multiplication')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                           Animation 17: FadeIn(Text('Show three fourths')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 18: FadeIn(VGroup of 8 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 20: Indicate(VGroup of 8 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                       Animation 22: FadeIn(Text('SPLIT INTO TWO EQUAL ROWS')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                               Animation 24: FadeOut(Text('Show three fourths')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                        Animation 25: FadeIn(Text('Find half the amount')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 26: Indicate(VGroup of 8 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 26: Indicate(VGroup of 8 submobjects), etc.:  94%|█████████▍| 15/16 [00:00<00:00, 143.59it/s]                                                                                                       Animation 28: Transform(VGroup of 8 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]Animation 28: Transform(VGroup of 8 submobjects):  88%|████████▊ | 14/16 [00:00<00:00, 136.53it/s]                                                                                                  Animation 29: Circumscribe(Group):   0%|          | 0/16 [00:00<?, ?it/s]                                                                         Animation 31: FadeIn(VGroup of 5 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 33: FadeOut(Text('Find half the amount')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                          Animation 34: FadeIn(Text('Check and transfer')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 35: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 37: FadeIn(Text('3/8 is half of 3/4')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                        Animation 39: FadeIn(VGroup of 6 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     

@@ -1,0 +1,537 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:37:10] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/b522cd58d87d36f4c3cf4cbe                         
+                             c986513c624cdf540dbfe2b7e3                         
+                             bdc1c63f8982ee.mp4'                                
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/f62f3a021d9a003310c57c8a                         
+                             f81a00eebe26adea95047e1cb4                         
+                             ed5b8bacafcfc8.mp4'                                
+[12/31/26 00:37:11] INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/332436465ef5e93943aa2b6a                         
+                             7407b308da094c247059f27085                         
+                             8f19ecb54434ea.mp4'                                
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/4921750b689f7e9b6d7136cc                         
+                             836e80587845e4014d1532d1c8                         
+                             b340f1740fb036.mp4'                                
+[12/31/26 00:37:12] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/4a08cbc7fadb395bc9a0306d                         
+                             a755e73ee2a56505271f718952                         
+                             798e709f0e2d57.mp4'                                
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/5241210d74c1658ad77a2c92                         
+                             a2d025a15e85fc9c9574c819dd                         
+                             46d717edf58187.mp4'                                
+                    INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/72604fa98bf0f6423cde17b5                         
+                             2b009b653de0aafebdf8282498                         
+                             6a3f3fb25e323f.mp4'                                
+[12/31/26 00:37:13] INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/0aea1288e94fc15fae8787ae                         
+                             05a7a218b7062e6f78e3e25c4d                         
+                             0cc0606080d223.mp4'                                
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/3398302da577655d461ffe71                         
+                             74326e48509e877a3fcb2b4a6e                         
+                             3a772899e0b55e.mp4'                                
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/78deba49a7cd4d5dfc24a72b                         
+                             dd8e7cc51b52d43093276677b9                         
+                             e95ad5ac09897a.mp4'                                
+                    INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/2c82f6e7f197d4c6b34d1113                         
+                             f9b4aacf8f7ecda80f7c39e8d9                         
+                             583ba8aad4aada.mp4'                                
+[12/31/26 00:37:14] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/063d3dee8e59feae5061d69e                         
+                             940f522619ef704c92d7e08742                         
+                             107d6097e359f9.mp4'                                
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/53cd31ea3b064fa7a0b721fa                         
+                             1577ba83ad1f3d3c42541ffc51                         
+                             5957a0c5cd7113.mp4'                                
+[12/31/26 00:37:15] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/54d1787598378985ac4bcb58                         
+                             e6299b9b53b0305ee2acb4b1dd                         
+                             8c85a7efc684a8.mp4'                                
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/cfbf18eff20cf0c53bd378a5                         
+                             90d6f42585fd87f73ca64c181e                         
+                             583ae266997838.mp4'                                
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/fbda9901d2e7e6e082a2bcac                         
+                             67bb56822e5185d111577012f2                         
+                             beff484a3ec38b.mp4'                                
+[12/31/26 00:37:16] INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6cb579c8de3f947cbae0a36d                         
+                             fd7ab460805d75953f244f7fdf                         
+                             9f5e3251e5f8a5.mp4'                                
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/c34353b04f9ef4e964368522                         
+                             bf2faa969c21b476a5f78be497                         
+                             4367875bfbcbe1.mp4'                                
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6e231b6db043c80e9800036a                         
+                             58d0c50d834b73162a7d79ce26                         
+                             f3fda6d8380bd7.mp4'                                
+[12/31/26 00:37:17] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/6da4b48fa1438076b0317d65                         
+                             9264c827cbb0f00d37c3e3a57c                         
+                             61c3f1c4ec5776.mp4'                                
+                    INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/8b1e58ec8f8d97cc1895d927                         
+                             91d195e1fe8279276f8a8a95fc                         
+                             0736def01812ef.mp4'                                
+[12/31/26 00:37:18] INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/8e20cf0b33d3f647d282428f                         
+                             f487ad76ca9933095ab7762542                         
+                             baafd25cfb09a9.mp4'                                
+                    INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/19865011b8f9a0e359f18cfa                         
+                             8c7d89518b3ae1963a6390885c                         
+                             8dd3f22b08dbd2.mp4'                                
+                    INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/1ba8682e01171bf26fff4825                         
+                             742de203e176b70cfb484bca17                         
+                             b4c49673e8dbea.mp4'                                
+[12/31/26 00:37:19] INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/c50905cd126aad1623b8c307                         
+                             99b9cf9bd2ff5ecb79ce937663                         
+                             15014335a54338.mp4'                                
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/9b26ec2cb69e54a2072465f8                         
+                             b7ae6cb9053cab597eb9293058                         
+                             fe26edca2fc66b.mp4'                                
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/2fbe4b1a340b61b8cf6ea946                         
+                             af2d84df63046738d1c3483f8c                         
+                             8518576c967594.mp4'                                
+                    INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/0e8ad5bce652921b2b041972                         
+                             9cd61f8bdccff74ceb238ed50a                         
+                             566cec2f04391b.mp4'                                
+[12/31/26 00:37:20] INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/7e5e1ec0290b975a05513924                         
+                             2bae96fb94626cfc6866634c42                         
+                             c51076941a0347.mp4'                                
+                    INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/7d14798c25110ac75e87425e                         
+                             b2350cb9269f73e0ac0fbd19b0                         
+                             f60996665bd97f.mp4'                                
+[12/31/26 00:37:21] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/64a262864843efbb883abfba                         
+                             9ffc92615849fec98219de953f                         
+                             e8654f959479ab.mp4'                                
+                    INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/7d4b8aa8baf1ab3b38a1a65c                         
+                             3c24195ff98ba25a61e84c080e                         
+                             8ed558f8d5bbc7.mp4'                                
+                    INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/2d38a6f29cca93bfe10f0297                         
+                             1900956130564ed9bacb051051                         
+                             76859b500c8dae.mp4'                                
+[12/31/26 00:37:22] INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/484f7ceb3c200a9019a60646                         
+                             d97495f733939259ade3f561e0                         
+                             c02b28ee188ecd.mp4'                                
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/464e683c347fe362e4e17ffe                         
+                             ed30dd6ae522639393810b4379                         
+                             ca2d24f70d9f3a.mp4'                                
+                    INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/75297ff81c9399a0f7b2e8ed                         
+                             9d9303e42d5ded518ba0b65e7b                         
+                             bf8f0ce97d1184.mp4'                                
+[12/31/26 00:37:23] INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/a2c52f8bd938a4466005d679                         
+                             71fda74e2f4b91f7fcba396dcb                         
+                             a47c1e69c41a16.mp4'                                
+                    INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/7ed48c652d2a1299e305396b                         
+                             74d2f50508bbc9943e754c6b6f                         
+                             100f27196ce800.mp4'                                
+[12/31/26 00:37:24] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/09227ac662bdb2645aaab454                         
+                             a59e2eb53bf0607c43d7bfe628                         
+                             b3263eed252e06.mp4'                                
+[12/31/26 00:37:25] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /partial_movie_files/Lesso                         
+                             n/00207c2ca041d7878e421376                         
+                             c18d69e818b0f24025aa66e2be                         
+                             cd7067d0f13e7a.mp4'                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/subtracting-fract                         
+                             ions-video/media/videos/su                         
+                             btracting_fractions/720p16                         
+                             /Lesson.mp4'                                       
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 40 animations                               
+A bottle starts with three fourths of a liter. ɐ bˈɑːɾəl stˈɑːɹts wɪð θɹˈiː fˈɔːɹθs əvə lˈiːɾɚ.
+Gregory drinks one third of a liter. ɡɹˈɛɡɚɹi dɹˈɪŋks wˈʌn θˈɜːd əvə lˈiːɾɚ.
+How much water remains in the bottle? hˌaʊ mˈʌtʃ wˈɔːɾɚ ɹᵻmˈeɪnz ɪnðə bˈɑːɾəl?
+We know the starting amount and the amount taken away. wiː nˈoʊ ðə stˈɑːɹɾɪŋ ɐmˈaʊnt ænd ðɪ ɐmˈaʊnt tˈeɪkən ɐwˈeɪ.
+Subtraction finds the amount that remains. sʌbtɹˈækʃən fˈaɪndz ðɪ ɐmˈaʊnt ðæt ɹᵻmˈeɪnz.
+We need equal-sized parts before we subtract. wiː nˈiːd ˈiːkwəlsˈaɪzd pˈɑːɹts bᵻfˌɔːɹ wiː sʌbtɹˈækt.
+The denominators are four and three. ðə dᵻnˈɑːmᵻnˌeɪɾɚz ɑːɹ fˈɔːɹ ænd θɹˈiː.
+Twelve is a common denominator for both fractions. twˈɛlv ɪz ɐ kˈɑːmən dᵻnˈɑːmᵻnˌeɪɾɚ fɔːɹ bˈoʊθ fɹˈækʃənz.
+Three fourths becomes nine twelfths. θɹˈiː fˈɔːɹθs bɪkˌʌmz nˈaɪn twˈɛlfθs.
+One third becomes four twelfths. wˈʌn θˈɜːd bɪkˌʌmz fˈɔːɹ twˈɛlfθs.
+Now all parts are the same size. nˈaʊ ˈɔːl pˈɑːɹts ɑːɹ ðə sˈeɪm sˈaɪz.
+Nine twelfths minus four twelfths leaves five twelfths. nˈaɪn twˈɛlfθs mˈaɪnəs fˈɔːɹ twˈɛlfθs lˈiːvz fˈaɪv twˈɛlfθs.
+Five twelfths of a liter remains. fˈaɪv twˈɛlfθs əvə lˈiːɾɚ ɹᵻmˈeɪnz.
+That is less than the original three fourths liter. ðæt ɪz lˈɛs ðɐn ðɪ ɚɹˈɪdʒɪnəl θɹˈiː fˈɔːɹθs lˈiːɾɚ.
+If two thirds remains and one sixth is used, one half remains. ɪf tˈuː θˈɜːdz ɹᵻmˈeɪnz ænd wˈʌn sˈɪksθ ɪz jˈuːzd, wˈʌn hˈæf ɹᵻmˈeɪnz.
+Pacing: 35.49s speech + 7.45s pauses = 42.94s
+Measured 189.3 effective WPM; slowing Kokoro speed 1.000 → 0.700, then remeasuring.
+A bottle starts with three fourths of a liter. ɐ bˈɑːɾəl stˈɑːɹts wɪð θɹˈiː fˈɔːɹθs əvə lˈiːɾɚ.
+Gregory drinks one third of a liter. ɡɹˈɛɡɚɹi dɹˈɪŋks wˈʌn θˈɜːd əvə lˈiːɾɚ.
+How much water remains in the bottle? hˌaʊ mˈʌtʃ wˈɔːɾɚ ɹᵻmˈeɪnz ɪnðə bˈɑːɾəl?
+We know the starting amount and the amount taken away. wiː nˈoʊ ðə stˈɑːɹɾɪŋ ɐmˈaʊnt ænd ðɪ ɐmˈaʊnt tˈeɪkən ɐwˈeɪ.
+Subtraction finds the amount that remains. sʌbtɹˈækʃən fˈaɪndz ðɪ ɐmˈaʊnt ðæt ɹᵻmˈeɪnz.
+We need equal-sized parts before we subtract. wiː nˈiːd ˈiːkwəlsˈaɪzd pˈɑːɹts bᵻfˌɔːɹ wiː sʌbtɹˈækt.
+The denominators are four and three. ðə dᵻnˈɑːmᵻnˌeɪɾɚz ɑːɹ fˈɔːɹ ænd θɹˈiː.
+Twelve is a common denominator for both fractions. twˈɛlv ɪz ɐ kˈɑːmən dᵻnˈɑːmᵻnˌeɪɾɚ fɔːɹ bˈoʊθ fɹˈækʃənz.
+Three fourths becomes nine twelfths. θɹˈiː fˈɔːɹθs bɪkˌʌmz nˈaɪn twˈɛlfθs.
+One third becomes four twelfths. wˈʌn θˈɜːd bɪkˌʌmz fˈɔːɹ twˈɛlfθs.
+Now all parts are the same size. nˈaʊ ˈɔːl pˈɑːɹts ɑːɹ ðə sˈeɪm sˈaɪz.
+Nine twelfths minus four twelfths leaves five twelfths. nˈaɪn twˈɛlfθs mˈaɪnəs fˈɔːɹ twˈɛlfθs lˈiːvz fˈaɪv twˈɛlfθs.
+Five twelfths of a liter remains. fˈaɪv twˈɛlfθs əvə lˈiːɾɚ ɹᵻmˈeɪnz.
+That is less than the original three fourths liter. ðæt ɪz lˈɛs ðɐn ðɪ ɚɹˈɪdʒɪnəl θɹˈiː fˈɔːɹθs lˈiːɾɚ.
+If two thirds remains and one sixth is used, one half remains. ɪf tˈuː θˈɜːdz ɹᵻmˈeɪnz ænd wˈʌn sˈɪksθ ɪz jˈuːzd, wˈʌn hˈæf ɹᵻmˈeɪnz.
+Pacing: 52.44s speech + 7.43s pauses = 59.88s
+5 scenes, 15 captions, measured 59.88s, peak -2.5 dBFS
+Pacing audit: 59.88s video, 48.47s speech, 11.40s silence (19.0%), longest 1.07s, 0 unexplained pauses >2s, 8 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/subtracting-fractions-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 26 review item(s), 1 info item(s).
+Animation 1: FadeIn(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                          Animation 3: FadeIn(Text('3/4 liter')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                              Animation 5: FadeIn(Text('AMOUNT LEFT?')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                 Animation 7: FadeOut(Text('The bottle and the question')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                Animation 8: FadeIn(Text('Choose subtraction')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                      Animation 10: Indicate(VGroup of 4 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                       Animation 12: FadeIn(Text('SUBTRACTION')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                 Animation 14: FadeIn(Text('Make the part sizes match')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                               Animation 16: FadeOut(Text('Choose subtraction')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                        Animation 17: FadeIn(Text('Make common denominators')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 18: Indicate(Text('4')), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                               Animation 20: FadeIn(Text('COMMON DENOMINATOR: 12')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                            Animation 22: FadeOut(Text('COMMON DENOMINATOR: 12')), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 22: FadeOut(Text('COMMON DENOMINATOR: 12')), etc.:  88%|████████▊ | 14/16 [00:00<00:00, 139.38it/s]                                                                                                             Animation 24: FadeOut(Text('Make common denominators')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                              Animation 25: FadeIn(Text('Rename and subtract')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                        Animation 26: FadeIn(VGroup of 12 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                            Animation 28: Indicate(VGroup of 12 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 28: Indicate(VGroup of 12 submobjects), etc.: 100%|██████████| 16/16 [00:00<00:00, 151.94it/s]                                                                                                        Animation 30: FadeIn(VGroup of 5 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 32: FadeOut(Text('Rename and subtract')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 33: FadeIn(Text('Check the amount')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 34: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 36: FadeIn(Text('5/12 is less than 3/4')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 38: FadeIn(VGroup of 6 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     

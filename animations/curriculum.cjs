@@ -121,6 +121,19 @@ function isNegated(text) {
 function deterministicChecks(claim, { lessonId, claimPath, reference } = {}) {
   const results = [];
   const normalized = normalizeText(claim);
+  const addContradiction = (category, reason) =>
+    results.push(
+      finding({
+        lessonId,
+        claim,
+        claimPath,
+        reference,
+        classification: "ERROR",
+        category,
+        reason,
+        reviewStatus: "deterministic-contradiction",
+      }),
+    );
   for (const rule of PHASE_TRANSITIONS) {
     const verb = rule.verbs.exec(claim);
     if (!verb) continue;
@@ -147,6 +160,249 @@ function deterministicChecks(claim, { lessonId, claimPath, reference } = {}) {
         }),
       );
     }
+  }
+
+  const phaseEnergy = [
+    {
+      verbs: /\b(?:melting|melt(?:s|ed)?)\b/i,
+      absorbs:
+        /\b(?:absorbs?|takes? in|gains?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      releases:
+        /\b(?:releases?|gives? off|loses?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      process: "melting",
+      expected: "absorbs thermal energy",
+    },
+    {
+      verbs:
+        /\b(?:vaporization|vaporize|vaporizes|evaporation|evaporate|evaporates)\b/i,
+      absorbs:
+        /\b(?:absorbs?|takes? in|gains?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      releases:
+        /\b(?:releases?|gives? off|loses?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      process: "vaporization",
+      expected: "absorbs thermal energy",
+    },
+    {
+      verbs: /\b(?:freezing|freeze|freezes|condensation|condense|condenses)\b/i,
+      absorbs:
+        /\b(?:absorbs?|takes? in|gains?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      releases:
+        /\b(?:releases?|gives? off|loses?)\b.{0,30}\b(?:thermal energy|heat)\b/i,
+      process: "freezing or condensation",
+      expected: "releases thermal energy",
+    },
+  ];
+  for (const rule of phaseEnergy) {
+    if (!rule.verbs.test(claim)) continue;
+    const saysAbsorbs = rule.absorbs.test(claim);
+    const saysReleases = rule.releases.test(claim);
+    if (!saysAbsorbs && !saysReleases) continue;
+    const expectedAbsorption =
+      rule.process === "melting" || rule.process === "vaporization";
+    const correctDirection = expectedAbsorption ? saysAbsorbs : saysReleases;
+    if (correctDirection === isNegated(claim))
+      addContradiction(
+        "phase-change-energy-direction",
+        `${rule.process} ${rule.expected} under the stated ordinary phase-change conditions; the stated direction or negation contradicts that relationship.`,
+      );
+  }
+
+  if (
+    /\btemperature\b/i.test(claim) &&
+    /\b(?:during|while)\s+(?:melting|freezing|boiling|vaporization)\b/i.test(
+      claim,
+    ) &&
+    /\b(?:at\s+)?constant\s+pressure\b/i.test(claim) &&
+    /\b(?:rises?|increases?|keeps? (?:increasing|rising)|continues? to (?:rise|increase))\b/i.test(
+      claim,
+    ) &&
+    !isNegated(claim)
+  )
+    addContradiction(
+      "phase-plateau-temperature",
+      "At constant pressure, temperature stays constant during a pure phase change; the claim says it keeps rising during the change.",
+    );
+
+  const stoppedMotion =
+    /\b(?:molecules?|particles?)\b.{0,100}\b(?:stop(?:s|ped)?|cease(?:s|d)?|become motionless|are motionless|remain still)\b.{0,80}\b(?:moving|motion)\b/i.test(
+      claim,
+    );
+  if (stoppedMotion && !isNegated(claim))
+    addContradiction(
+      "particle-motion-stops",
+      "Cooling can reduce average particle motion, but particles in matter do not stop moving at ordinary temperatures.",
+    );
+
+  const higherTemperature =
+    /\b(?:higher|increased?|warmer|hotter)\s+temperature\b/i.test(claim);
+  const lowerTemperature =
+    /\b(?:lower|decreased?|cooler|colder)\s+temperature\b/i.test(claim);
+  const higherKinetic =
+    /\b(?:higher|greater|increased?|faster)\s+(?:average\s+)?kinetic energy\b/i.test(
+      claim,
+    );
+  const lowerKinetic =
+    /\b(?:lower|less|decreased?|slower)\s+(?:average\s+)?kinetic energy\b/i.test(
+      claim,
+    );
+  if (
+    (higherTemperature && lowerKinetic) ||
+    (lowerTemperature && higherKinetic)
+  )
+    addContradiction(
+      "temperature-kinetic-energy-direction",
+      "For the same substance and phase under comparable conditions, temperature tracks average particle kinetic energy; the stated direction is reversed.",
+    );
+
+  if (
+    /\bconduction\b/i.test(claim) &&
+    /\b(?:vacuum|without direct contact|without contact)\b/i.test(claim) &&
+    !isNegated(claim)
+  )
+    addContradiction(
+      "heat-transfer-mechanism",
+      "Conduction transfers energy through interacting particles in contact; transfer across a vacuum is not conduction.",
+    );
+  if (
+    /\bconvection\b/i.test(claim) &&
+    /\b(?:solid|vacuum)\b/i.test(claim) &&
+    !isNegated(claim)
+  )
+    addContradiction(
+      "heat-transfer-mechanism",
+      "Convection is heat transfer by bulk movement of a fluid, such as a liquid or gas; the claim assigns it to a solid or vacuum.",
+    );
+  if (
+    /\bradiation\b/i.test(claim) &&
+    /\b(?:requires?|needs?)\s+(?:a\s+)?(?:material\s+)?medium\b/i.test(claim) &&
+    !isNegated(claim)
+  )
+    addContradiction(
+      "heat-transfer-mechanism",
+      "Radiation can transfer energy through a vacuum and does not require a material medium.",
+    );
+
+  const elementAtomicNumbers = {
+    hydrogen: 1,
+    helium: 2,
+    lithium: 3,
+    beryllium: 4,
+    boron: 5,
+    carbon: 6,
+    nitrogen: 7,
+    oxygen: 8,
+    fluorine: 9,
+    neon: 10,
+    sodium: 11,
+    magnesium: 12,
+    aluminum: 13,
+    silicon: 14,
+    phosphorus: 15,
+    sulfur: 16,
+    chlorine: 17,
+    argon: 18,
+    potassium: 19,
+    calcium: 20,
+  };
+  const elementSymbols = {
+    hydrogen: "H",
+    helium: "He",
+    lithium: "Li",
+    beryllium: "Be",
+    boron: "B",
+    carbon: "C",
+    nitrogen: "N",
+    oxygen: "O",
+    fluorine: "F",
+    neon: "Ne",
+    sodium: "Na",
+    magnesium: "Mg",
+    aluminum: "Al",
+    silicon: "Si",
+    phosphorus: "P",
+    sulfur: "S",
+    chlorine: "Cl",
+    argon: "Ar",
+    potassium: "K",
+    calcium: "Ca",
+  };
+  for (const [element, atomicNumber] of Object.entries(elementAtomicNumbers)) {
+    const escaped = element.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const direct = claim.match(
+      new RegExp(
+        `\\b${escaped}\\b.{0,50}\\batomic number\\b.{0,24}\\b(\\d+)\\b`,
+        "i",
+      ),
+    );
+    const reverse = claim.match(
+      new RegExp(
+        `\\batomic number\\b.{0,24}\\b(\\d+)\\b.{0,50}\\b${escaped}\\b`,
+        "i",
+      ),
+    );
+    const stated = Number(direct?.[1] ?? reverse?.[1]);
+    if ((direct || reverse) && stated !== atomicNumber)
+      addContradiction(
+        "atomic-number-mismatch",
+        `${element[0].toUpperCase()}${element.slice(1)} has atomic number ${atomicNumber}, not ${stated}.`,
+      );
+    const symbolDirect = claim.match(
+      new RegExp(
+        `\\b${escaped}\\b.{0,35}\\bsymbol\\s+(?:is\\s+)?([A-Z][a-z]?)\\b`,
+        "i",
+      ),
+    );
+    const symbolReverse = claim.match(
+      new RegExp(
+        `\\bsymbol\\s+(?:for\\s+)?${escaped}\\s+(?:is\\s+)?([A-Z][a-z]?)\\b`,
+        "i",
+      ),
+    );
+    const symbol = symbolDirect?.[1] ?? symbolReverse?.[1];
+    if (symbol && symbol !== elementSymbols[element])
+      addContradiction(
+        "element-symbol-mismatch",
+        `${element[0].toUpperCase()}${element.slice(1)} is represented by the symbol ${elementSymbols[element]}, not ${symbol}.`,
+      );
+  }
+
+  if (
+    /\bclosed system\b/i.test(claim) &&
+    /\bmatter\b/i.test(claim) &&
+    /\b(?:is destroyed|disappears|is created|is not conserved|isn't conserved)\b/i.test(
+      claim,
+    )
+  )
+    addContradiction(
+      "matter-conservation",
+      "In a closed system during ordinary physical or chemical changes, matter is conserved; the claim says matter is created, destroyed, or not conserved.",
+    );
+
+  if (/\b(?:same|constant|fixed)\s+(?:net\s+)?force\b/i.test(claim)) {
+    const massIncrease =
+      /\b(?:increasing|greater|larger|more)\s+mass\b|\bmass\s+(?:increases?|is increasing|is greater|is larger)\b/i.test(
+        claim,
+      );
+    const massDecrease =
+      /\b(?:decreasing|smaller|less)\s+mass\b|\bmass\s+(?:decreases?|is decreasing|is smaller)\b(?!\s+acceleration)/i.test(
+        claim,
+      );
+    const accelerationIncrease =
+      /\b(?:increasing|greater|larger|more)\s+acceleration\b|\bacceleration\s+(?:increases?|is increasing|is greater|is larger)\b|\bincreas(?:e|es|ing)\s+acceleration\b/i.test(
+        claim,
+      );
+    const accelerationDecrease =
+      /\b(?:decreasing|smaller|less)\s+acceleration\b|\bacceleration\s+(?:decreases?|is decreasing|is smaller)\b|\bdecreas(?:e|es|ing)\s+acceleration\b/i.test(
+        claim,
+      );
+    if (
+      (massIncrease && accelerationIncrease) ||
+      (massDecrease && accelerationDecrease)
+    )
+      addContradiction(
+        "force-mass-acceleration",
+        "With net force held constant, mass and acceleration change in opposite directions according to F = ma; the claim gives them the same direction.",
+      );
   }
 
   const direction = normalized.match(
@@ -367,6 +623,10 @@ function audit(lesson, input, source) {
     "vocabulary",
     "wordProblem",
     "units",
+    "fractionCalculation",
+    "fractionReviewCalculations",
+    "ratioCalculations",
+    "ratioReviewCalculations",
   ]) {
     if (!equal(lesson[key], curriculum[key]))
       throw Error(`Curriculum mismatch in ${key}`);
@@ -477,6 +737,85 @@ function audit(lesson, input, source) {
       throw Error("Review answer must match the computed water total");
   }
 
+  for (const [index, calculation] of (
+    curriculum.ratioCalculations ?? []
+  ).entries()) {
+    const error = validateRatioCalculation(calculation);
+    if (error)
+      throw Error(`${lesson.id} ratio calculation ${index + 1}: ${error}`);
+  }
+  for (const [index, calculation] of (
+    curriculum.ratioReviewCalculations ?? []
+  ).entries()) {
+    const error = validateRatioCalculation(calculation);
+    if (error)
+      throw Error(`${lesson.id} review calculation ${index + 1}: ${error}`);
+    const answer = lesson.expectedAnswers?.[index + 3] ?? "";
+    if (calculation.kind === "unit-rate") {
+      const quotient =
+        BigInt(calculation.resultNumerator) /
+        BigInt(calculation.resultDenominator);
+      const value = quotient.toString();
+      const normalizedAnswer = answer.toLowerCase().replace(/s\b/g, "");
+      if (
+        !answer.includes(value) ||
+        !normalizedAnswer.includes(
+          calculation.amountUnit.toLowerCase().replace(/s\b/g, ""),
+        ) ||
+        !normalizedAnswer.includes(
+          calculation.countUnit.toLowerCase().replace(/s\b/g, ""),
+        )
+      )
+        throw Error(
+          `${lesson.id} verbal application answer ${index + 4} does not match its checked unit rate`,
+        );
+    } else if (
+      calculation.kind === "scaled-ratio" &&
+      !answer.includes(String(calculation.resultSecond))
+    ) {
+      throw Error(
+        `${lesson.id} verbal application answer ${index + 4} does not match its checked scaled ratio`,
+      );
+    }
+  }
+
+  for (const [index, calculation] of [
+    ...(curriculum.fractionCalculation ? [curriculum.fractionCalculation] : []),
+    ...(curriculum.fractionReviewCalculations ?? []),
+  ].entries()) {
+    const error = validateFractionCalculation(calculation);
+    if (error)
+      throw Error(`${lesson.id} fraction calculation ${index + 1}: ${error}`);
+  }
+  if (curriculum.fractionCalculation) {
+    const { result, resultUnit } = curriculum.fractionCalculation;
+    const answer = `${result.numerator}/${result.denominator}`;
+    const whole = result.denominator === 1 ? String(result.numerator) : answer;
+    const lessonText = JSON.stringify([
+      lesson.importantInformation,
+      lesson.expectedAnswers,
+      lesson.scenes,
+    ]);
+    if (!lessonText.includes(whole) || !lessonText.includes(resultUnit))
+      throw Error("The visual lesson must show the checked result and unit");
+  }
+  for (const [index, calculation] of (
+    curriculum.fractionReviewCalculations ?? []
+  ).entries()) {
+    const result = calculation.result;
+    const value =
+      result.denominator === 1
+        ? String(result.numerator)
+        : `${result.numerator}/${result.denominator}`;
+    if (
+      !lesson.expectedAnswers?.[index + 3]?.includes(value) ||
+      !lesson.expectedAnswers[index + 3].includes(calculation.resultUnit)
+    )
+      throw Error(
+        `Verbal application answer ${index + 4} does not match its checked result`,
+      );
+  }
+
   const claims = lessonClaims(lesson);
   const claimPaths = new Set(claims.map((item) => item.claimPath));
   for (const evidence of curriculum.claimEvidence ?? [])
@@ -530,6 +869,206 @@ function summarizeFindings(findings) {
   return result;
 }
 
+function gcdBigInt(a, b) {
+  a = a < 0n ? -a : a;
+  b = b < 0n ? -b : b;
+  while (b) [a, b] = [b, a % b];
+  return a || 1n;
+}
+
+function reducedBigInt(numerator, denominator) {
+  if (denominator <= 0n) throw Error("Fraction denominator must be positive");
+  const divisor = gcdBigInt(numerator, denominator);
+  return { numerator: numerator / divisor, denominator: denominator / divisor };
+}
+
+function fractionValue(value) {
+  return {
+    numerator: BigInt(value.numerator),
+    denominator: BigInt(value.denominator),
+  };
+}
+
+function sameRational(a, b) {
+  return (
+    BigInt(a.numerator) * BigInt(b.denominator) ===
+    BigInt(b.numerator) * BigInt(a.denominator)
+  );
+}
+
+function calculatedFraction(calculation) {
+  const left = fractionValue(calculation.left);
+  const right = fractionValue(calculation.right);
+  const leftScaled = left.numerator * right.denominator;
+  const rightScaled = right.numerator * left.denominator;
+  let expected;
+  if (calculation.operation === "subtract") {
+    if (leftScaled < rightScaled) throw Error("Subtraction result is negative");
+    expected = reducedBigInt(
+      leftScaled - rightScaled,
+      left.denominator * right.denominator,
+    );
+  } else if (calculation.operation === "multiply") {
+    expected = reducedBigInt(
+      left.numerator * right.numerator,
+      left.denominator * right.denominator,
+    );
+  } else if (calculation.operation === "divide") {
+    if (right.numerator === 0n) throw Error("Cannot divide by zero");
+    expected = reducedBigInt(
+      left.numerator * right.denominator,
+      left.denominator * right.numerator,
+    );
+  } else {
+    const difference = leftScaled - rightScaled;
+    expected = reducedBigInt(
+      difference < 0n ? -difference : difference,
+      left.denominator * right.denominator,
+    );
+  }
+  return { expected, left, right, leftScaled, rightScaled };
+}
+
+function validateFractionCalculation(calculation) {
+  try {
+    const { expected, left, right, leftScaled, rightScaled } =
+      calculatedFraction(calculation);
+    if (
+      expected.numerator !== BigInt(calculation.result.numerator) ||
+      expected.denominator !== BigInt(calculation.result.denominator)
+    )
+      return "Incorrect exact fraction result";
+
+    if (calculation.commonDenominator !== undefined) {
+      const denominator = BigInt(calculation.commonDenominator);
+      if (
+        denominator % left.denominator !== 0n ||
+        denominator % right.denominator !== 0n ||
+        calculation.convertedLeft.denominator !==
+          calculation.commonDenominator ||
+        calculation.convertedRight.denominator !==
+          calculation.commonDenominator ||
+        !sameRational(calculation.left, calculation.convertedLeft) ||
+        !sameRational(calculation.right, calculation.convertedRight)
+      )
+        return "Incorrect common-denominator conversion";
+      const relation =
+        leftScaled === rightScaled
+          ? "equal"
+          : leftScaled > rightScaled
+            ? "left-greater"
+            : "right-greater";
+      if (
+        calculation.operation === "compare" &&
+        calculation.comparison !== relation
+      )
+        return "Incorrect fraction comparison";
+    }
+
+    if (calculation.operation === "compare") {
+      const relation =
+        leftScaled === rightScaled
+          ? "equal"
+          : leftScaled > rightScaled
+            ? "left-greater"
+            : "right-greater";
+      if (calculation.comparison !== relation)
+        return "Incorrect fraction comparison";
+      if (calculation.leftUnit !== calculation.rightUnit)
+        return "Compared fractions must use matching units";
+      if (calculation.resultUnit !== calculation.leftUnit)
+        return "Comparison difference must retain the shared unit";
+    } else if (calculation.operation === "subtract") {
+      if (
+        calculation.leftUnit !== calculation.rightUnit ||
+        calculation.resultUnit !== calculation.leftUnit
+      )
+        return "Subtraction must preserve matching units";
+    } else if (calculation.operation === "multiply") {
+      const productUnit =
+        calculation.leftUnit === "unitless"
+          ? calculation.rightUnit
+          : calculation.rightUnit === "unitless"
+            ? calculation.leftUnit
+            : `${calculation.leftUnit}·${calculation.rightUnit}`;
+      if (calculation.resultUnit !== productUnit)
+        return "Multiplication has inconsistent units";
+    } else if (
+      calculation.operation === "divide" &&
+      calculation.rightUnit !==
+        `${calculation.leftUnit} per ${calculation.resultUnit}`
+    ) {
+      return "Division has inconsistent units";
+    }
+    return null;
+  } catch (error) {
+    return error.message;
+  }
+}
+
+function validateRatioCalculation(calculation) {
+  try {
+    const sameRatio = (a, b, c, d) =>
+      BigInt(a) * BigInt(d) === BigInt(b) * BigInt(c);
+    if (calculation.kind === "part-to-part") {
+      if (
+        !sameRatio(
+          calculation.first,
+          calculation.second,
+          calculation.resultFirst,
+          calculation.resultSecond,
+        ) ||
+        calculation.resultFirst !== calculation.first ||
+        calculation.resultSecond !== calculation.second
+      )
+        return "Part-to-part ratio must preserve the supplied quantities";
+    } else if (calculation.kind === "scaled-ratio") {
+      if (
+        !sameRatio(
+          calculation.first,
+          calculation.second,
+          calculation.targetFirst,
+          calculation.resultSecond,
+        ) ||
+        calculation.targetFirst % calculation.first !== 0 ||
+        calculation.resultSecond !==
+          calculation.second * (calculation.targetFirst / calculation.first)
+      )
+        return "Scaled ratio has an incorrect corresponding quantity";
+    } else if (calculation.kind === "unit-rate") {
+      if (
+        BigInt(calculation.amount) * BigInt(calculation.resultDenominator) !==
+        BigInt(calculation.count) * BigInt(calculation.resultNumerator)
+      )
+        return "Unit rate does not equal amount divided by count";
+    } else if (calculation.kind === "compare-unit-rates") {
+      if (
+        calculation.firstTotalCents !==
+          calculation.firstCount * calculation.firstUnitCents ||
+        calculation.secondTotalCents !==
+          calculation.secondCount * calculation.secondUnitCents
+      )
+        return "A unit price does not match its total and item count";
+      const expectedLower =
+        calculation.firstUnitCents === calculation.secondUnitCents
+          ? "equal"
+          : calculation.firstUnitCents < calculation.secondUnitCents
+            ? "first"
+            : "second";
+      if (calculation.lower !== expectedLower)
+        return "Incorrect lower unit price";
+      if (
+        calculation.differenceCents !==
+        Math.abs(calculation.firstUnitCents - calculation.secondUnitCents)
+      )
+        return "Incorrect unit-price difference";
+    }
+    return null;
+  } catch (error) {
+    return error.message;
+  }
+}
+
 module.exports = audit;
 module.exports.normalizeText = normalizeText;
 module.exports.parseMeasurements = parseMeasurements;
@@ -537,3 +1076,5 @@ module.exports.deterministicChecks = deterministicChecks;
 module.exports.traceClaim = traceClaim;
 module.exports.lessonClaims = lessonClaims;
 module.exports.summarizeFindings = summarizeFindings;
+module.exports.validateFractionCalculation = validateFractionCalculation;
+module.exports.validateRatioCalculation = validateRatioCalculation;

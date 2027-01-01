@@ -1,0 +1,518 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:26:18] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/b9b6cef0fea7975dad95                         
+                             c6c1e34510f83f8ce4036637bb                         
+                             4392a03d36939dc602.mp4'                            
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/1ba963826c5ad52e1108                         
+                             2b260f44c8e782def900e45fe0                         
+                             f49de45112fefef3d5.mp4'                            
+                    INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/4d3b36fe78a6e26ae53e                         
+                             aa13c06d6fb21644883995a824                         
+                             54f72c5d5bda1efda2.mp4'                            
+[12/31/26 00:26:19] INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/34b1ae9cca0d551b2e0b                         
+                             dd98e4c56c74e5f8aaac1df54e                         
+                             3e232c10d83b1ec39e.mp4'                            
+                    INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/6b0c22befc1d25df2b58                         
+                             e728a839796e0f0c3eb586ca69                         
+                             ab3c34692ad938d7e5.mp4'                            
+[12/31/26 00:26:20] INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/5b040708e0d7e7aad1e4                         
+                             fb5f0a3657a08c8c3c3561a747                         
+                             ab4d4ad3abdce29dcd.mp4'                            
+                    INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/4d6bed2aaadf4311efc0                         
+                             6989ac18e679dcf1887569baf7                         
+                             6729a528c4469a8da8.mp4'                            
+                    INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/a1b5aba094079dbfbaf6                         
+                             7c4e2978df6123b9e5b0f56440                         
+                             32a67ece1a60b565b8.mp4'                            
+[12/31/26 00:26:21] INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/44c94e7ab2a029b5fca4                         
+                             6e888d01794d40ee2e2dbf8d0f                         
+                             bc577eea0ffd7297dc.mp4'                            
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/37b1ae5184e4614f2ec4                         
+                             5cd0cdfaec865cbb09e13e7aaa                         
+                             286a7c2cdc3f21fec9.mp4'                            
+                    INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/f81049b51fc7aa27f103                         
+                             38d49729236d55907619157e38                         
+                             5fa50bca178fa48cd5.mp4'                            
+[12/31/26 00:26:22] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/477bf6966cae4cf48a62                         
+                             79c00a14dbfebf793992b8ea04                         
+                             aa41d2f7ed414ad04d.mp4'                            
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/ca4353f60b61c294b8dc                         
+                             d5472076bf6baa6dbe6a81c3ab                         
+                             a1c14f1bcbdecccdca.mp4'                            
+[12/31/26 00:26:23] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/76357e90c6fb41515b85                         
+                             bcb3df3592ab59c86a680e6d20                         
+                             a9b8d905b700ed6afa.mp4'                            
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/985acd85bfc5ac6f109c                         
+                             ea0ce1154d889fa1171f5fc1dc                         
+                             e62a7d25c950ffa84d.mp4'                            
+[12/31/26 00:26:24] INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d1b35244c865a703161f                         
+                             8c9c1fe178c2dfc7c5fe0d7e1c                         
+                             dd2237cfffd156d2f1.mp4'                            
+                    INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/88e51543b616b5fd0b9b                         
+                             d295d23196928981853bc4adbc                         
+                             eaa35cb8aa0c53ecf2.mp4'                            
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/22bbe3c7e4aa283904a4                         
+                             ef284e4865897dc065886be5b2                         
+                             bc427acb011db9d27c.mp4'                            
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/0a3307610f9c15069cf7                         
+                             32d4ae87c05d34a4c29c239fd4                         
+                             dcfa7bdfdf2cae14f5.mp4'                            
+[12/31/26 00:26:25] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/5b1ab744c08b3c791d0d                         
+                             43eef3c43a7f17f8e632971e0e                         
+                             71082ac872e4449a71.mp4'                            
+                    INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/15514a5e5912393d8bea                         
+                             189847fd13e5abf16585e88d4f                         
+                             3bfd97d1461302792f.mp4'                            
+[12/31/26 00:26:26] INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/a8ce73d695dc119eb699                         
+                             6187d94740ad1cbc262cf33750                         
+                             8113d7b08ab88e003e.mp4'                            
+                    INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/86fa0fe062270bd4bd32                         
+                             b3fbbe8ab3a06de03fe5c8fc3d                         
+                             32310e419c874f0bcd.mp4'                            
+[12/31/26 00:26:27] INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/ab227366502dcb33c09d                         
+                             3104939c2d684a49e288085637                         
+                             9f94b05ecd30787f64.mp4'                            
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/9c5002984470ee452273                         
+                             3d2ed4b8a1f6560a56876cf2ea                         
+                             b2f617df7f2be31948.mp4'                            
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/e1b12c4dc60243324a31                         
+                             34a0af1e70769376ea539cc205                         
+                             ccbb5969b4ef1c5472.mp4'                            
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/4986fffe4256e0cf5138                         
+                             1329c0d5a33408c124e193246f                         
+                             bed52888751c00dab8.mp4'                            
+[12/31/26 00:26:28] INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/5be02027462c4d396f15                         
+                             f28ec268df4a28dc54e1a775b0                         
+                             82860543033693a0b7.mp4'                            
+                    INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/6e1acf1d8fca2c2dd685                         
+                             0f9defa0155d488c188f987343                         
+                             17cf14df5c9b37cd49.mp4'                            
+[12/31/26 00:26:29] INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d427a59fc18a54777e23                         
+                             88805ae49e27845bc8a78d82f3                         
+                             513e984c08a7c0849b.mp4'                            
+[12/31/26 00:26:30] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/414601fb9877a4b6d6bc                         
+                             f656b0b3eb6376b4329216c0e8                         
+                             9f10bfe809a97ec5fb.mp4'                            
+                    INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/c174c1fbe0ed0f38382f                         
+                             cf623596d7d526d1b882606959                         
+                             0a8bde971bf4d341aa.mp4'                            
+[12/31/26 00:26:31] INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/4a9b61df88cb559cd5eb                         
+                             236626dd6e30422902f8c79239                         
+                             17cf0d41b97ed94f09.mp4'                            
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/ae7354f8ee594701125f                         
+                             22e4966ef93772286e5665e862                         
+                             3e5e934e47fae33a91.mp4'                            
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/7615145d7b84113e343e                         
+                             2fa4488c9f1fcbda0af7e80e3a                         
+                             6b126bfaa95c761ac6.mp4'                            
+                    INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/28ce06ecb6575aefe521                         
+                             fded0e6cafc80f7d39045a7fee                         
+                             9bda2ffcef5f257ed0.mp4'                            
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/33017860ee4865c014e5                         
+                             a8a7a08e66fe94cfb6326061bc                         
+                             28a4745eafdc332baf.mp4'                            
+[12/31/26 00:26:32] INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/07232709dbf7c3128a53                         
+                             352a4e4296875297196082c6d7                         
+                             0406b18504cd26e2bc.mp4'                            
+                    INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/e1c9de607ecb81ba68d9                         
+                             6045fec838039cdf43b0856a8a                         
+                             14956693cf64f95588.mp4'                            
+[12/31/26 00:26:33] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/b1325a913bd268f53100                         
+                             1668e2cc6a4112c2a0634f7ea6                         
+                             b55c46601b1722ccf7.mp4'                            
+                    INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/8db2b10eec51c8456272                         
+                             5b02486c09bd5c793105f75636                         
+                             07df798918755e4f27.mp4'                            
+[12/31/26 00:26:34] INFO     Animation 41 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d2add930f804796e5f6c                         
+                             5fd5324d4b68119e2a06dd21db                         
+                             974656896f84b4cb89.mp4'                            
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/convection-video/                         
+                             media/videos/convection/72                         
+                             0p16/Lesson.mp4'                                   
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 42 animations                               
+A pot of water is warmed from below. ɐ pˈɑːt ʌv wˈɔːɾɚɹ ɪz wˈɔːɹmd fɹʌm bᵻlˈoʊ.
+What happens to the water near the heat source? wˌʌt hˈæpənz tə ðə wˈɔːɾɚ nˌɪɹ ðə hˈiːt sˈɔːɹs?
+Water is a fluid, so it can move through the pot. wˈɔːɾɚɹ ɪz ɐ flˈuːɪd, sˌoʊ ɪt kæn mˈuːv θɹuː ðə pˈɑːt.
+Fluid near the bottom warms and becomes less dense. flˈuːɪd nˌɪɹ ðə bˈɑːɾəm wˈɔːɹmz ænd bɪkˌʌmz lˈɛs dˈɛns.
+The warmer fluid rises through the surrounding water. ðə wˈɔːɹmɚ flˈuːɪd ɹˈaɪzᵻz θɹuː ðə sɚɹˈaʊndɪŋ wˈɔːɾɚ.
+Show the upward part of a convection current. ʃˈoʊ ðɪ ˈʌpwɚd pˈɑːɹt əvə kənvˈɛkʃən kˈɜːɹənt.
+Higher in the pot, the rising fluid can cool. hˈaɪɚɹ ɪnðə pˈɑːt, ðə ɹˈaɪzɪŋ flˈuːɪd kæn kˈuːl.
+Cooler, denser fluid sinks toward the bottom. kˈuːlɚ, dˈɛnsɚ flˈuːɪd sˈɪŋks təwˈɔːɹd ðə bˈɑːɾəm.
+The rising and sinking movements form a circulation. ðə ɹˈaɪzɪŋ ænd sˈɪŋkɪŋ mˈuːvmənts fˈɔːɹm ɐ sˌɜːkjʊlˈeɪʃən.
+The moving fluid carries energy through the pot. ðə mˈuːvɪŋ flˈuːɪd kˈæɹiz ˈɛnɚdʒi θɹuː ðə pˈɑːt.
+This transfer by fluid motion is convection. ðɪs tɹˈænsfɜː baɪ flˈuːɪd mˈoʊʃən ɪz kənvˈɛkʃən.
+The fluid circulates; it does not stay in one place. ðə flˈuːɪd sˈɜːkjʊlˌeɪts; ɪt dʌznˌɑːt stˈeɪ ɪn wˈʌn plˈeɪs.
+Heating from below starts the temperature difference. hˈiːɾɪŋ fɹʌm bᵻlˌoʊ stˈɑːɹts ðə tˈɛmpɹɪtʃɚ dˈɪfɹəns.
+Warm fluid rises and cooler fluid sinks. wˈɔːɹm flˈuːɪd ɹˈaɪzᵻz ænd kˈuːlɚ flˈuːɪd sˈɪŋks.
+That circulation transfers thermal energy by convection. ðæt sˌɜːkjʊlˈeɪʃən tɹˈænsfɜːz θˈɜːməl ˈɛnɚdʒi baɪ kənvˈɛkʃən.
+Pacing: 39.59s speech + 7.03s pauses = 46.62s
+Measured 186.4 effective WPM; slowing Kokoro speed 1.000 → 0.711, then remeasuring.
+A pot of water is warmed from below. ɐ pˈɑːt ʌv wˈɔːɾɚɹ ɪz wˈɔːɹmd fɹʌm bᵻlˈoʊ.
+What happens to the water near the heat source? wˌʌt hˈæpənz tə ðə wˈɔːɾɚ nˌɪɹ ðə hˈiːt sˈɔːɹs?
+Water is a fluid, so it can move through the pot. wˈɔːɾɚɹ ɪz ɐ flˈuːɪd, sˌoʊ ɪt kæn mˈuːv θɹuː ðə pˈɑːt.
+Fluid near the bottom warms and becomes less dense. flˈuːɪd nˌɪɹ ðə bˈɑːɾəm wˈɔːɹmz ænd bɪkˌʌmz lˈɛs dˈɛns.
+The warmer fluid rises through the surrounding water. ðə wˈɔːɹmɚ flˈuːɪd ɹˈaɪzᵻz θɹuː ðə sɚɹˈaʊndɪŋ wˈɔːɾɚ.
+Show the upward part of a convection current. ʃˈoʊ ðɪ ˈʌpwɚd pˈɑːɹt əvə kənvˈɛkʃən kˈɜːɹənt.
+Higher in the pot, the rising fluid can cool. hˈaɪɚɹ ɪnðə pˈɑːt, ðə ɹˈaɪzɪŋ flˈuːɪd kæn kˈuːl.
+Cooler, denser fluid sinks toward the bottom. kˈuːlɚ, dˈɛnsɚ flˈuːɪd sˈɪŋks təwˈɔːɹd ðə bˈɑːɾəm.
+The rising and sinking movements form a circulation. ðə ɹˈaɪzɪŋ ænd sˈɪŋkɪŋ mˈuːvmənts fˈɔːɹm ɐ sˌɜːkjʊlˈeɪʃən.
+The moving fluid carries energy through the pot. ðə mˈuːvɪŋ flˈuːɪd kˈæɹiz ˈɛnɚdʒi θɹuː ðə pˈɑːt.
+This transfer by fluid motion is convection. ðɪs tɹˈænsfɜː baɪ flˈuːɪd mˈoʊʃən ɪz kənvˈɛkʃən.
+The fluid circulates; it does not stay in one place. ðə flˈuːɪd sˈɜːkjʊlˌeɪts; ɪt dʌznˌɑːt stˈeɪ ɪn wˈʌn plˈeɪs.
+Heating from below starts the temperature difference. hˈiːɾɪŋ fɹʌm bᵻlˌoʊ stˈɑːɹts ðə tˈɛmpɹɪtʃɚ dˈɪfɹəns.
+Warm fluid rises and cooler fluid sinks. wˈɔːɹm flˈuːɪd ɹˈaɪzᵻz ænd kˈuːlɚ flˈuːɪd sˈɪŋks.
+That circulation transfers thermal energy by convection. ðæt sˌɜːkjʊlˈeɪʃən tɹˈænsfɜːz θˈɜːməl ˈɛnɚdʒi baɪ kənvˈɛkʃən.
+Pacing: 57.61s speech + 7.02s pauses = 64.62s
+5 scenes, 15 captions, measured 64.62s, peak -2.5 dBFS
+Pacing audit: 64.62s video, 51.87s speech, 12.75s silence (19.7%), longest 1.06s, 0 unexplained pauses >2s, 6 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/convection-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 28 review item(s), 1 info item(s).
+Animation 1: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                              Animation 3: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                              Animation 5: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 5: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 111.61it/s]                                                                                        Animation 7: FadeOut(Text('A pot on the stove')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 8: FadeIn(Text('Warm fluid rises')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                    Animation 10: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 10: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 117.10it/s]                                                                                         Animation 12: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 14: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 16: FadeOut(Text('Warm fluid rises')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                      Animation 17: FadeIn(Text('Cool fluid sinks')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 19: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 21: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 23: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 25: FadeOut(Text('Cool fluid sinks')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                      Animation 26: FadeIn(Text('Energy moves with the fluid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                Animation 27: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 27: Transform(Text('')), etc.: 100%|██████████| 13/13 [00:00<00:00, 124.81it/s]                                                                                         Animation 29: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 29: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 119.01it/s]                                                                                         Animation 31: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 33: FadeOut(Text('Energy moves with the fluid')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                 Animation 34: FadeIn(Text('Connect cause and effect')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 36: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 38: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 38: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 109.83it/s]                                                                                         Animation 40: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 40: Transform(Text('')), etc.: 100%|██████████| 13/13 [00:00<00:00, 125.54it/s]                                                                                         

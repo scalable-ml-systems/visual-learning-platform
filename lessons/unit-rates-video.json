@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "unit-rates",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Calculate and interpret a cyclist\u2019s average distance per hour from a distance and time ratio.",
+  "wordProblem": {
+    "context": [
+      "A cyclist travels ",
+      {
+        "strong": "36 miles in 3 hours"
+      },
+      "."
+    ],
+    "question": "What is the average distance traveled per hour?"
+  },
+  "vocabulary": [
+    {
+      "term": "Rate",
+      "meaning": "A comparison of quantities measured in different units."
+    },
+    {
+      "term": "Unit rate",
+      "meaning": "A rate that tells how much corresponds to one unit."
+    },
+    {
+      "term": "Per",
+      "meaning": "For each one unit of the second quantity."
+    }
+  ],
+  "units": ["miles", "hours", "miles per hour"],
+  "ratioCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 36,
+      "count": 3,
+      "resultNumerator": 12,
+      "resultDenominator": 1,
+      "amountUnit": "miles",
+      "countUnit": "hours"
+    }
+  ],
+  "title": "Unit Rates",
+  "concept": {
+    "term": "Unit Rates",
+    "meaning": "Calculate and interpret a cyclist\u2019s average distance per hour from a distance and time ratio.",
+    "explanation": "Divide the first quantity by the second to find the amount for one unit."
+  },
+  "importantInformation": [
+    [
+      "A cyclist travels ",
+      {
+        "strong": "36 miles in 3 hours"
+      },
+      "."
+    ],
+    [
+      "Known information: ",
+      {
+        "strong": "36 miles and 3 hours"
+      }
+    ],
+    ["Find average miles for one hour."]
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "durationSeconds": 149.1875,
+  "animation": {
+    "source": "unit_rates.py",
+    "scene": "UnitRates",
+    "labels": ["Hours", "Miles"]
+  },
+  "scenes": [
+    {
+      "title": "The real-world question",
+      "lines": [
+        "A cyclist travels thirty-six miles in three hours.",
+        "We want the average distance for one hour.",
+        "Distance and time are different kinds of quantities.",
+        "Miles measure how far the cyclist travels.",
+        "Hours measure how long the trip takes."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A cyclist travels thirty-six miles in three hours.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: We want the average distance for one hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Distance and time are different kinds of quantities.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Miles measure how far the cyclist travels.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Hours measure how long the trip takes.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "What we know",
+      "lines": [
+        "The known distance is thirty-six miles.",
+        "The known time is three hours.",
+        "The target is one hour of travel.",
+        "A unit rate always describes one unit of the second quantity.",
+        "Here, that second quantity is time in hours."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The known distance is thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The known time is three hours.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The target is one hour of travel.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: A unit rate always describes one unit of the second quantity.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Here, that second quantity is time in hours.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Build a visual model",
+      "lines": [
+        "A ratio table can split the trip into three equal time groups.",
+        "Each group represents one hour.",
+        "Three hours can be split into three one-hour groups.",
+        "The total thirty-six miles is shared across those groups.",
+        "Each group represents the average for one hour."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A ratio table can split the trip into three equal time groups.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Each group represents one hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Three hours can be split into three one-hour groups.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The total thirty-six miles is shared across those groups.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each group represents the average for one hour.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Use the relationship",
+      "lines": [
+        "Divide thirty-six miles by three hours.",
+        "The quotient is twelve miles for each hour.",
+        "Division finds the equal distance in each hour group.",
+        "Thirty-six miles divided by three hours equals twelve.",
+        "So the rate is twelve miles per hour."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "divide",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Divide thirty-six miles by three hours.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "divide",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The quotient is twelve miles for each hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Division finds the equal distance in each hour group.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Thirty-six miles divided by three hours equals twelve.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: So the rate is twelve miles per hour.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Check the result",
+      "lines": [
+        "Check by multiplying twelve miles per hour by three hours.",
+        "That gives the original thirty-six miles.",
+        "Multiplication checks the division.",
+        "Twelve miles for each hour, times three hours, returns thirty-six miles.",
+        "The units show that the calculation matches the trip."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "table",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Check by multiplying twelve miles per hour by three hours.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "table",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: That gives the original thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Multiplication checks the division.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Twelve miles for each hour, times three hours, returns thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The units show that the calculation matches the trip.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Connect the representation",
+      "lines": [
+        "On a double number line, three hours matches thirty-six miles.",
+        "One hour lines up with twelve miles.",
+        "The paired values are zero and zero, one and twelve, three and thirty-six.",
+        "Each hour adds twelve miles at this average rate.",
+        "The straight number line keeps the scale visible."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "line",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: On a double number line, three hours matches thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "line",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: One hour lines up with twelve miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The paired values are zero and zero, one and twelve, three and thirty-six.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each hour adds twelve miles at this average rate.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The straight number line keeps the scale visible.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Explain the language",
+      "lines": [
+        "Per means for each one.",
+        "Twelve miles per hour means twelve miles for every hour, on average.",
+        "Per means for each one hour.",
+        "It does not mean the cyclist covered only twelve miles total.",
+        "It describes the average distance in one hour."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Per means for each one.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Twelve miles per hour means twelve miles for every hour, on average.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Per means for each one hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: It does not mean the cyclist covered only twelve miles total.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: It describes the average distance in one hour.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Does it make sense?",
+      "lines": [
+        "The answer has both units: miles per hour.",
+        "It describes an average rate, not every moment of the ride.",
+        "The units are part of the answer.",
+        "Miles divided by hours gives miles per hour.",
+        "Without units, the number twelve would be unclear."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "check",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The answer has both units: miles per hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "check",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: It describes an average rate, not every moment of the ride.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The units are part of the answer.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Miles divided by hours gives miles per hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Without units, the number twelve would be unclear.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    },
+    {
+      "title": "Answer the question",
+      "lines": [
+        "The cyclist travels an average of twelve miles per hour.",
+        "Twelve miles in one hour makes sense because three groups total thirty-six miles.",
+        "Three groups of twelve miles make thirty-six miles.",
+        "That matches the original distance.",
+        "The average rate is twelve miles per hour."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The cyclist travels an average of twelve miles per hour.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Twelve miles in one hour makes sense because three groups total thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Three groups of twelve miles make thirty-six miles.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That matches the original distance.",
+          "reference": "unit-rates-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The average rate is twelve miles per hour.",
+          "reference": "unit-rates-standard"
+        }
+      ]
+    }
+  ],
+  "video": "/videos/unit-rates.mp4",
+  "captions": "/videos/unit-rates.vtt",
+  "poster": "/videos/unit-rates.jpg",
+  "reviewQuestions": [
+    "What distance and time are known?",
+    "Which operation finds miles for one hour?",
+    "Why does 36 divided by 3 give the distance per hour?",
+    "A walker goes 10 miles in 2 hours. What is the average rate?"
+  ],
+  "expectedAnswers": [
+    "The cyclist travels 36 miles in 3 hours.",
+    "Divide distance by time.",
+    "The 36 miles are shared equally across 3 hours, so each hour averages 12 miles.",
+    "The average rate is 5 miles per hour."
+  ],
+  "ratioReviewCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 10,
+      "count": 2,
+      "resultNumerator": 5,
+      "resultDenominator": 1,
+      "amountUnit": "miles",
+      "countUnit": "hours"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const crypto = require("node:crypto");
 const { z } = require("zod");
 
 const root = process.cwd();
@@ -51,9 +52,19 @@ const unitSchema = z
 function unitFile(id) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id || ""))
     throw Error("Expected curriculum ID");
-  const file = path.join(dataRoot, "science", "grade8", `${id}.yaml`);
-  if (!fs.existsSync(file)) throw Error(`Curriculum not found: ${file}`);
-  return file;
+  const matches = [];
+  for (const subject of fs.readdirSync(dataRoot, { withFileTypes: true })) {
+    if (!subject.isDirectory()) continue;
+    const subjectPath = path.join(dataRoot, subject.name);
+    for (const grade of fs.readdirSync(subjectPath, { withFileTypes: true })) {
+      if (!grade.isDirectory() || !/^grade\d+$/.test(grade.name)) continue;
+      const candidate = path.join(subjectPath, grade.name, `${id}.yaml`);
+      if (fs.existsSync(candidate)) matches.push(candidate);
+    }
+  }
+  if (!matches.length) throw Error(`Curriculum not found: ${id}`);
+  if (matches.length > 1) throw Error(`Curriculum ID is ambiguous: ${id}`);
+  return matches[0];
 }
 function readManifest() {
   if (!fs.existsSync(manifestPath)) return { version: 1, lessons: {} };
@@ -62,11 +73,84 @@ function readManifest() {
     throw Error("Invalid production manifest");
   return data;
 }
-function writeManifest(manifest) {
-  fs.mkdirSync(stateDir, { recursive: true });
-  const tmp = `${manifestPath}.${process.pid}.tmp`;
-  fs.writeFileSync(tmp, `${JSON.stringify(manifest, null, 2)}\n`);
-  fs.renameSync(tmp, manifestPath);
+function writeManifest(manifest, options = {}) {
+  const destination = options.manifestPath ?? manifestPath;
+  const lockPath = options.lockPath ?? `${destination}.lock`;
+  fs.mkdirSync(path.dirname(destination), { recursive: true });
+  let lockFd;
+  const deadline = Date.now() + (options.lockTimeoutMs ?? 10000);
+  const waitBuffer = new Int32Array(new SharedArrayBuffer(4));
+  while (lockFd === undefined) {
+    try {
+      lockFd = fs.openSync(lockPath, "wx", 0o600);
+      fs.writeFileSync(
+        lockFd,
+        JSON.stringify({
+          pid: process.pid,
+          startedAt: new Date().toISOString(),
+        }),
+      );
+    } catch (error) {
+      if (error.code !== "EEXIST") throw error;
+      try {
+        const lock = JSON.parse(fs.readFileSync(lockPath, "utf8"));
+        let alive = false;
+        try {
+          process.kill(lock.pid, 0);
+          alive = true;
+        } catch (pidError) {
+          if (pidError.code !== "ESRCH") alive = true;
+        }
+        if (!alive) fs.rmSync(lockPath, { force: true });
+      } catch (readError) {
+        if (readError.code === "ENOENT") continue;
+        const age = Date.now() - fs.statSync(lockPath).mtimeMs;
+        if (age > 30000) fs.rmSync(lockPath, { force: true });
+      }
+      if (Date.now() >= deadline)
+        throw Error(
+          `Timed out waiting for production manifest lock ${lockPath}`,
+        );
+      Atomics.wait(waitBuffer, 0, 0, 20);
+    }
+  }
+
+  try {
+    const latest = fs.existsSync(destination)
+      ? JSON.parse(fs.readFileSync(destination, "utf8"))
+      : { version: 1, lessons: {} };
+    if (
+      latest.version !== 1 ||
+      !latest.lessons ||
+      typeof latest.lessons !== "object"
+    )
+      throw Error("Invalid production manifest during atomic update");
+    const merged = {
+      ...latest,
+      ...manifest,
+      version: 1,
+      lessons: { ...latest.lessons },
+    };
+    for (const [lessonId, incoming] of Object.entries(manifest.lessons ?? {})) {
+      const current = latest.lessons[lessonId];
+      const incomingTime = Date.parse(incoming.lastUpdated ?? "") || 0;
+      const currentTime = Date.parse(current?.lastUpdated ?? "") || 0;
+      if (!current || incomingTime >= currentTime)
+        merged.lessons[lessonId] = incoming;
+    }
+    const temporary = `${destination}.${process.pid}.${crypto.randomUUID()}.tmp`;
+    const fd = fs.openSync(temporary, "wx", 0o600);
+    try {
+      fs.writeFileSync(fd, `${JSON.stringify(merged, null, 2)}\n`);
+      fs.fsyncSync(fd);
+    } finally {
+      fs.closeSync(fd);
+    }
+    fs.renameSync(temporary, destination);
+  } finally {
+    fs.closeSync(lockFd);
+    fs.rmSync(lockPath, { force: true });
+  }
 }
 function outputs(id) {
   const assetId = id === "three-states-of-matter" ? "states-of-matter" : id;
@@ -160,13 +244,17 @@ function analyzeUnit(unit) {
       errors.push(
         `${lesson.id} enrichment must not claim direct standards coverage`,
       );
-    if (
-      lesson.gradeNote &&
-      !/Grade 7 prerequisite reinforcement/.test(lesson.gradeNote)
-    )
-      errors.push(`Unexpected grade note for ${lesson.id}`);
-    if (lesson.standard.startsWith("7.") && !lesson.gradeNote)
-      errors.push(`${lesson.id} needs Grade 7 reinforcement note`);
+    const standardGrade = Number(lesson.standard.match(/^(\d+)\./)?.[1]);
+    const expectedNote =
+      standardGrade >= 8
+        ? "Grade 8 core material"
+        : standardGrade >= 6
+          ? `Grade ${standardGrade} prerequisite reinforcement`
+          : `Foundational prerequisite (Grade ${standardGrade})`;
+    if (lesson.gradeNote && lesson.gradeNote !== expectedNote)
+      errors.push(`${lesson.id} needs the classification “${expectedNote}”`);
+    if (standardGrade < 8 && lesson.gradeNote !== expectedNote)
+      errors.push(`${lesson.id} needs the classification “${expectedNote}”`);
     for (const ref of unit.references)
       if (!ref.title || !ref.source)
         errors.push(`${lesson.id} has invalid reference metadata`);
@@ -306,6 +394,7 @@ if (require.main === module) command(process.argv[2], process.argv[3]);
 module.exports = {
   validate,
   command,
+  unitFile,
   unitSchema,
   analyzeUnit,
   readManifest,

@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "dividing-fractions",
+  "title": "Dividing Fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.NS.A.1 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Use equal-sized groups to find how many one-quarter-liter bottles can be filled from one and one-half liters.",
+  "concept": {
+    "term": "Fraction division as equal-sized groups",
+    "meaning": "Division asks how many groups of a given size fit in the amount.",
+    "explanation": "Count how many one-quarter-liter groups fit in one and one-half liters."
+  },
+  "wordProblem": {
+    "context": [
+      "Gregory has ",
+      {
+        "strong": "1 1/2 liters of juice"
+      },
+      ". Each bottle holds ",
+      {
+        "strong": "1/4 liter"
+      },
+      "."
+    ],
+    "question": "How many bottles can he fill?"
+  },
+  "units": ["liter", "bottle"],
+  "importantInformation": [
+    [
+      "The total juice is ",
+      {
+        "strong": "1 1/2 liters"
+      },
+      ", or 3/2 liters."
+    ],
+    [
+      "Each bottle holds ",
+      {
+        "strong": "1/4 liter"
+      },
+      "."
+    ],
+    ["We are finding the number of equal one-quarter-liter groups."]
+  ],
+  "vocabulary": [
+    {
+      "term": "Quotient",
+      "meaning": "The result of division."
+    },
+    {
+      "term": "Divisor",
+      "meaning": "The number that tells the size of each group."
+    },
+    {
+      "term": "Mixed number",
+      "meaning": "A whole number and a fraction written together."
+    }
+  ],
+  "reviewQuestions": [
+    "How much juice does Gregory have, and how much fits in one bottle?",
+    "Which operation counts groups of a known size?",
+    "Why does counting one-quarter-liter groups give the number of bottles?",
+    "How many 1/8-liter bottles can be filled with 1/2 liter?"
+  ],
+  "expectedAnswers": [
+    "Gregory has 1 1/2 liters. Each bottle holds 1/4 liter.",
+    "Division, because we need to count how many equal bottle-sized groups fit.",
+    "There are six one-quarter-liter groups in 3/2 liters. The quotient is 6 bottles.",
+    "One half liter divided into 1/8-liter bottles makes 4 bottles."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "Juice and bottle size",
+      "lines": [
+        "Gregory has one and one half liters of juice.",
+        "Each bottle holds one fourth liter.",
+        "How many bottles can he fill?"
+      ],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Gregory has one and one half liters of juice.",
+          "reference": "problem"
+        },
+        {
+          "action": "known",
+          "visual": "Each bottle holds one fourth liter.",
+          "reference": "problem"
+        },
+        {
+          "action": "find",
+          "visual": "How many bottles can he fill?",
+          "reference": "problem"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "question"]
+    },
+    {
+      "title": "Choose division",
+      "lines": [
+        "We know the total amount and the size of each group.",
+        "Division counts how many equal groups fit.",
+        "Each group here is one quarter liter."
+      ],
+      "storyboard": [
+        {
+          "action": "total_and_group",
+          "visual": "We know the total amount and the size of each group.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "operation",
+          "visual": "Division counts how many equal groups fit.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "group_size",
+          "visual": "Each group here is one quarter liter.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "concept", "sentence"]
+    },
+    {
+      "title": "Make equal-sized groups",
+      "lines": [
+        "One and one half liters equals six fourth-liters.",
+        "Each fourth-liter is one bottle-sized group.",
+        "The same group size continues across the full amount."
+      ],
+      "storyboard": [
+        {
+          "action": "partition_total",
+          "visual": "One and one half liters equals six fourth-liters.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "bottle_groups",
+          "visual": "Each fourth-liter is one bottle-sized group.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "count_groups",
+          "visual": "The same group size continues across the full amount.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "concept", "sentence"]
+    },
+    {
+      "title": "Write the quotient",
+      "lines": [
+        "We divide three halves by one fourth.",
+        "The quotient is six.",
+        "The unit is bottles because liters divide by liters per bottle."
+      ],
+      "storyboard": [
+        {
+          "action": "division_notation",
+          "visual": "We divide three halves by one fourth.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "quotient",
+          "visual": "The quotient is six.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "units",
+          "visual": "The unit is bottles because liters divide by liters per bottle.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "concept"]
+    },
+    {
+      "title": "Check the count",
+      "lines": [
+        "Gregory can fill six bottles.",
+        "Six fourth-liters use six fourths, or one and one half liters.",
+        "Half a liter fills four bottles that each hold one eighth liter."
+      ],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Gregory can fill six bottles.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "check",
+          "visual": "Six fourth-liters use six fourths, or one and one half liters.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "transfer",
+          "visual": "Half a liter fills four bottles that each hold one eighth liter.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "sentence"]
+    }
+  ],
+  "fractionCalculation": {
+    "operation": "divide",
+    "left": {
+      "numerator": 3,
+      "denominator": 2
+    },
+    "right": {
+      "numerator": 1,
+      "denominator": 4
+    },
+    "result": {
+      "numerator": 6,
+      "denominator": 1
+    },
+    "leftUnit": "liter",
+    "rightUnit": "liter per bottle",
+    "resultUnit": "bottle"
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "divide",
+      "left": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "right": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "result": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "leftUnit": "liter",
+      "rightUnit": "liter per bottle",
+      "resultUnit": "bottle"
+    }
+  ],
+  "animation": {
+    "source": "dividing_fractions.py",
+    "scene": "Lesson",
+    "labels": ["Given amount", "Fraction", "Result"]
+  },
+  "video": "/videos/dividing-fractions.mp4",
+  "captions": "/videos/dividing-fractions.vtt",
+  "poster": "/videos/dividing-fractions.jpg",
+  "durationSeconds": 46.875
+}

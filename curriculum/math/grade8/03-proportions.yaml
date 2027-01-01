@@ -1,0 +1,75 @@
+curriculumId: 03-proportions
+subject: Mathematics
+grade: 8
+unit: Proportional Relationships
+learningObjectives:
+- Recognize proportional relationships and identify their constant of proportionality.
+- Use equivalent ratios, tables, graphs, equations, or scale drawings to solve proportional problems.
+standards:
+- id: 7.RP.A.2
+  lessons:
+  - proportional-relationships
+  - constant-of-proportionality
+  - solve-proportions
+- id: 7.G.A.1
+  lessons:
+  - scale-drawings
+references:
+- id: ma-mathematics-framework-2017
+  source: https://www.doe.mass.edu/frameworks/math/2017-06.pdf
+  title: Massachusetts Curriculum Framework for Mathematics (2017)
+  approved: true
+lessons:
+- sequence: 1
+  id: proportional-relationships
+  title: Recognizing Proportional Relationships
+  standard: 7.RP.A.2
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites: []
+  durationSeconds: 240
+  vocabulary:
+  - proportional-relationship
+  - ratio
+  - constant-of-proportionality
+  assessmentQuestions: 4
+- sequence: 2
+  id: constant-of-proportionality
+  title: Finding the Constant of Proportionality
+  standard: 7.RP.A.2
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites:
+  - proportional-relationships
+  durationSeconds: 240
+  vocabulary:
+  - constant-of-proportionality
+  - unit-rate
+  assessmentQuestions: 4
+- sequence: 3
+  id: solve-proportions
+  title: Solving Proportions
+  standard: 7.RP.A.2
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites:
+  - constant-of-proportionality
+  durationSeconds: 240
+  vocabulary:
+  - proportion
+  - equivalent-ratios
+  - cross-products
+  assessmentQuestions: 4
+- sequence: 4
+  id: scale-drawings
+  title: Scale Drawings
+  standard: 7.G.A.1
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites:
+  - solve-proportions
+  durationSeconds: 240
+  vocabulary:
+  - scale
+  - scale-factor
+  - proportion
+  assessmentQuestions: 4
+instructionalStyle: One real-world word problem per lesson; show corresponding quantities with a table,
+  double number line, or scale model before equations; keep units and scale factors visible; verify both
+  sides of a proportion; four optional verbal review prompts; no mandatory response or screen.

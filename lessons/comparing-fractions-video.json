@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "comparing-fractions",
+  "title": "Comparing Fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 4.NF.A.2 (foundational prerequisite reinforcement)",
+  "learningObjective": "Compare two fractions by renaming them with a common denominator and find the difference between the distances.",
+  "concept": {
+    "term": "Compare fractions with unlike denominators",
+    "meaning": "Use a common denominator to compare fractions made of equal-sized parts.",
+    "explanation": "Three fourths is nine twelfths. Two thirds is eight twelfths. Gregory walks one twelfth mile farther."
+  },
+  "wordProblem": {
+    "context": [
+      "Gregory walks ",
+      {
+        "strong": "3/4 mile"
+      },
+      ". Alex walks ",
+      {
+        "strong": "2/3 mile"
+      },
+      "."
+    ],
+    "question": "Who walks farther and by how much?"
+  },
+  "units": ["mile"],
+  "importantInformation": [
+    [
+      "Gregory walks ",
+      {
+        "strong": "3/4 mile"
+      },
+      "."
+    ],
+    [
+      "Alex walks ",
+      {
+        "strong": "2/3 mile"
+      },
+      "."
+    ],
+    ["We need to find who walks farther and the difference."]
+  ],
+  "vocabulary": [
+    {
+      "term": "Compare",
+      "meaning": "Decide how two quantities are related in size."
+    },
+    {
+      "term": "Common denominator",
+      "meaning": "A shared denominator that names equal-sized parts."
+    },
+    {
+      "term": "Difference",
+      "meaning": "The amount between two values."
+    }
+  ],
+  "reviewQuestions": [
+    "What distances did Gregory and Alex walk?",
+    "What can we do when the denominators are different?",
+    "How does rewriting both distances in twelfths show who walked farther?",
+    "Compare 5/8 mile and 3/4 mile. Who went farther, and by how much?"
+  ],
+  "expectedAnswers": [
+    "Gregory walks 3/4 mile. Alex walks 2/3 mile.",
+    "A common denominator lets us compare equal-sized parts.",
+    "Three fourths is 9/12 and two thirds is 8/12. Nine twelfths is greater by 1/12 mile.",
+    "For 5/8 mile and 3/4 mile, 3/4 is 6/8, so it is farther by 1/8 mile."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "Two walks",
+      "lines": [
+        "Gregory walks three fourths of a mile.",
+        "Alex walks two thirds of a mile.",
+        "Who walks farther, and what is the difference?"
+      ],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Gregory walks three fourths of a mile.",
+          "reference": "problem"
+        },
+        {
+          "action": "known",
+          "visual": "Alex walks two thirds of a mile.",
+          "reference": "problem"
+        },
+        {
+          "action": "find",
+          "visual": "Who walks farther, and what is the difference?",
+          "reference": "problem"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "question"]
+    },
+    {
+      "title": "Make equal-sized parts",
+      "lines": [
+        "The denominators are four and three.",
+        "Twelve is a common denominator.",
+        "Three fourths becomes nine twelfths."
+      ],
+      "storyboard": [
+        {
+          "action": "denominators",
+          "visual": "The denominators are four and three.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "common",
+          "visual": "Twelve is a common denominator.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "rename_gregory",
+          "visual": "Three fourths becomes nine twelfths.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "concept", "sentence"]
+    },
+    {
+      "title": "Compare the distances",
+      "lines": [
+        "Two thirds becomes eight twelfths.",
+        "Now each part has the same size.",
+        "Nine twelfths is one twelfth more than eight twelfths."
+      ],
+      "storyboard": [
+        {
+          "action": "rename_alex",
+          "visual": "Two thirds becomes eight twelfths.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "equal_parts",
+          "visual": "Now each part has the same size.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "compare",
+          "visual": "Nine twelfths is one twelfth more than eight twelfths.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "concept"]
+    },
+    {
+      "title": "State the result",
+      "lines": [
+        "Gregory walks farther.",
+        "The difference is one twelfth mile.",
+        "We compare first, then subtract to find how much farther."
+      ],
+      "storyboard": [
+        {
+          "action": "who",
+          "visual": "Gregory walks farther.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "difference",
+          "visual": "The difference is one twelfth mile.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "reason",
+          "visual": "We compare first, then subtract to find how much farther.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "concept"]
+    },
+    {
+      "title": "Try another pair",
+      "lines": [
+        "Five eighths is five eighth-sized parts.",
+        "Three fourths is six eighths.",
+        "Alex would walk one eighth mile farther."
+      ],
+      "storyboard": [
+        {
+          "action": "transfer_known",
+          "visual": "Five eighths is five eighth-sized parts.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "transfer_common",
+          "visual": "Three fourths is six eighths.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "transfer_answer",
+          "visual": "Alex would walk one eighth mile farther.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "sentence"]
+    }
+  ],
+  "fractionCalculation": {
+    "operation": "compare",
+    "left": {
+      "numerator": 3,
+      "denominator": 4
+    },
+    "right": {
+      "numerator": 2,
+      "denominator": 3
+    },
+    "result": {
+      "numerator": 1,
+      "denominator": 12
+    },
+    "leftUnit": "mile",
+    "rightUnit": "mile",
+    "resultUnit": "mile",
+    "commonDenominator": 12,
+    "convertedLeft": {
+      "numerator": 9,
+      "denominator": 12
+    },
+    "convertedRight": {
+      "numerator": 8,
+      "denominator": 12
+    },
+    "comparison": "left-greater"
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "compare",
+      "left": {
+        "numerator": 5,
+        "denominator": 8
+      },
+      "right": {
+        "numerator": 3,
+        "denominator": 4
+      },
+      "result": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "leftUnit": "mile",
+      "rightUnit": "mile",
+      "resultUnit": "mile",
+      "commonDenominator": 8,
+      "convertedLeft": {
+        "numerator": 5,
+        "denominator": 8
+      },
+      "convertedRight": {
+        "numerator": 6,
+        "denominator": 8
+      },
+      "comparison": "right-greater"
+    }
+  ],
+  "animation": {
+    "source": "comparing_fractions.py",
+    "scene": "Lesson",
+    "labels": ["Given amount", "Fraction", "Result"]
+  },
+  "video": "/videos/comparing-fractions.mp4",
+  "captions": "/videos/comparing-fractions.vtt",
+  "poster": "/videos/comparing-fractions.jpg",
+  "durationSeconds": 39.875
+}

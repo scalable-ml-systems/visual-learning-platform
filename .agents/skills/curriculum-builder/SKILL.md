@@ -83,6 +83,23 @@ separate review report; do not treat generated text as scientific evidence.
 
 ## Validate and record production state
 
+Before rendering any new or changed lesson, run instructional QA:
+
+```bash
+npm run qa:lesson -- <lesson-id>
+npm run qa:unit -- <unit-id>
+npm run qa:all
+```
+
+The rules and readable thresholds live in `config/instructional-quality.yaml`.
+QA validates both authoring input and lesson JSON with the existing Zod
+schemas, then inspects the actual rendered Learn DOM. `ERROR` findings block
+new production; `REVIEW` findings remain visible and permit a draft render;
+`INFO` findings are informational. Do not remove required terminology or
+curriculum rigor to meet readability preferences. Keep JSON and Markdown QA
+reports under `reports/`. Preserve existing rendered assets, manifest review
+states, and approval history when a later QA run finds a problem.
+
 1. Parse the authoring input with `curriculumSchema` and the lesson with
    `visualLessonSchema`. Run `node animations/validate.cjs <lesson-id>` to
    check pipeline structure, references, source methods, and consistency.
@@ -156,3 +173,109 @@ The deterministic local commands include `curriculum:validate`,
 `curriculum:plan`, `curriculum:status`, `curriculum:claims`, and
 `curriculum:review`. Rendering remains the existing
 `npm run visual:build -- <lesson-id>` command and is separate from authoring.
+
+## Mathematical and scientific QA (M4.6.2)
+
+- Run the lesson, unit, or catalog QA commands before rendering. Deterministic
+  arithmetic and scientific contradictions are `ERROR` and block production;
+  unsupported or unparseable claims are `REVIEW` and remain draftable.
+- Use exact rational checks for fractions, ratios, percents, equations,
+  unit conversions, rounding, and answer values. A parser that cannot safely
+  interpret a claim must report it unchecked or for review, never pass it by
+  similarity.
+- Scientific relationships must be checked within their stated conditions
+  and against the lesson's approved source metadata. Exact source wording is
+  traceable evidence; it is not human approval. Reuse a knowledge entry only
+  when its statement, lesson association, claim path, and evidence metadata
+  all match and its status is `APPROVED`.
+- Never change knowledge statuses or review history during QA. Preserve
+  `PENDING`, `REJECTED`, and `STALE` states and require explicit human action.
+- Scene geometry without structured data is `unchecked` for M4.6.3 visual
+  inspection. Do not claim shaded proportions, graph placement, or fill-level
+  accuracy from source text alone.
+- Reports separate deterministic passes, failures, unchecked checks, exact
+  source matches, and claims awaiting review. A passed automated check does
+  not approve a lesson.
+
+## Visual and layout QA (M4.6.3)
+
+- Run `npm run qa:visual -- <lesson-id>` after a lesson is rendered,
+  `npm run qa:visual:unit -- <unit-id>` for a unit, and
+  `npm run qa:visual:all` for the catalog. Visual ERROR findings block lesson
+  approval; REVIEW and UNCHECKED evidence stays available for parent review.
+- Browser layout checks use local Playwright only when Playwright and Chromium
+  are available. They inspect the four configured desktop/mobile viewports on
+  direct learner routes. Never access a protected `/review/visual/<id>` route
+  as a substitute or bypass its authentication. Missing tooling or routes are
+  UNCHECKED, not passed.
+- FFmpeg/ffprobe checks media and samples three representative frames per
+  scene. Use the generated contact sheet to review overlap, clipping, residual
+  scene text, and notation. Sampled-frame automation only detects mostly-black
+  frames; it cannot prove general visual correctness. Keep source-level
+  structured geometry checks separate from rendered-frame evidence.
+- Add geometry metadata only when the quantities and source mapping are
+  explicit. Validate equal units, partitions, ratios, fill levels, graph
+  scales, particles, arrows, atomic identities, or vectors deterministically.
+  Missing metadata remains UNCHECKED. Do not manufacture geometry evidence or
+  mark an unverified visual as passed.
+- Inspect `reports/visual-qa/visual-quality.json`, the Markdown report, and
+  contact sheets. Cache invalidation follows media, source, timeline,
+  configuration, schema, route, and validator changes. QA must never regenerate
+  an existing video, rewrite lesson content, or change human approval records.
+- Curriculum manifest writes are lock-protected and atomically merged. Keep
+  that concurrency contract and its multi-process regression test when
+  changing production persistence.
+
+## Narration, silence, and video pacing QA (M4.6.4)
+
+- Use centralized `animations/pacing.json`. Three to five minutes is a
+  guideline; never allocate equal scene durations or pad to a fixed target.
+  Derive each scene from measured narration, necessary visual work, configured
+  pauses, and transitions. Preserve the natural Kokoro speed.
+- Use shared sentence, concept, question, transition, and final-summary pause
+  defaults. Longer intervals need a meaningful visual demonstration or
+  thinking-time reason in timeline metadata. Do not add a second pause with
+  Manim `wait()`.
+- Verify reported high WPM before changing Kokoro speed. Distinguish effective
+  narration WPM (normalized words divided by narration cue-window duration)
+  from articulation WPM (words divided by FFmpeg-detected active audio at the
+  disclosed threshold) and full-track WPM (including pauses and padding).
+  Acoustic silence filtering can overstate learner-facing narration pace.
+- Pre-render checks measure the narration WAV and generated timeline. After
+  render, run `npm run qa:pacing -- <lesson-id>`; for broader coverage use
+  `npm run qa:pacing:unit -- <unit-id>` or `npm run qa:pacing:all`. The shared
+  `npm run qa:all` runs instructional and pacing QA independently.
+- Unexplained silence over 2 seconds is REVIEW; over 4 seconds is ERROR.
+  Reports distinguish intentional demonstrations, silence, estimated speech
+  rate, captions, static frames, loudness, and unchecked pronunciation. Text
+  normalization does not verify actual spoken pronunciation.
+- Pacing cache keys include lesson, media, timeline, captions, policy, and
+  validator content. QA does not rewrite media, manifests, knowledge entries,
+  review history, or approvals. Technical QA is not educational approval.
+
+## Catalog regeneration and candidate review (M4.6.4b)
+
+- Reconcile IDs from `lessons/visual-catalog.json`, including any existing
+  visual lesson that uses a special review route, before a catalog batch.
+  Snapshot original media checksums and protected metadata first.
+- Use `npm run curriculum:regenerate -- --all --dry-run` before
+  `npm run curriculum:regenerate -- --all`. Use `--all --resume` after an
+  interruption and `--failed` for only `QA_FAILED` or `BLOCKED` entries.
+  Rendering is sequential and has at most two retries per lesson.
+- Candidate media belongs under `animations/.cache/candidates/<run>/`; only
+  review copies go under `public/review-candidates/<run>/<lesson-id>/`.
+  Never overwrite `public/videos`, alter the approved catalog, or carry human
+  approvals across revisions. Candidate state is separate from approval state.
+- Verify pilot integrity through the render input fingerprint and candidate
+  media QA before reuse. Run `npm run qa:candidates` after candidate renders;
+  it checks candidate MP4 streams and decode, captions, pacing, instructional
+  and mathematical/scientific rules, structured geometry, representative
+  frames, and available browser review routes. Keep insufficient frame or
+  browser evidence `UNCHECKED`.
+- Visit `/review/visual/<lesson-id>` for the candidate player and QA summary.
+  The `/review` dashboard groups candidates by subject and unit. Keep existing
+  review authentication; never mark a lesson approved from production or QA.
+- Generate the consolidated outcome with `npm run curriculum:production-report`.
+  Preserve `reports/m4.6.4b/` as the audit record. Rollback removes only that
+  run's candidate cache, review media, and candidate registry; never restore
+  or replace learner media, approvals, or review history.

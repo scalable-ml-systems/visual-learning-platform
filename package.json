@@ -8,16 +8,28 @@
     "start": "next start",
     "lint": "biome check",
     "format": "biome format --write",
-    "test": "tsc --ignoreConfig --module node16 --target es2022 --jsx react-jsx --skipLibCheck --rootDir . --outDir .next/tests --resolveJsonModule components/LessonPlayer.tsx components/VisualLessonPlayer.tsx lib/loadLesson.ts app/api/explain/route.ts && node tests/math.test.cjs && node tests/ai.test.cjs && node tests/forces.test.cjs && node tests/navigation.test.cjs && node tests/visual.test.cjs && node tests/production.test.cjs && node tests/curriculum.test.cjs && node tests/content-validation.test.cjs && node tests/curriculum-build.test.cjs && node tests/knowledge-review.test.cjs",
+    "test": "tsc --ignoreConfig --module node16 --target es2022 --jsx react-jsx --skipLibCheck --rootDir . --outDir .next/tests --resolveJsonModule components/LessonPlayer.tsx components/VisualLessonPlayer.tsx lib/loadLesson.ts app/api/explain/route.ts && node tests/math.test.cjs && node tests/ai.test.cjs && node tests/forces.test.cjs && node tests/navigation.test.cjs && node tests/visual.test.cjs && node tests/production.test.cjs && node tests/curriculum.test.cjs && node tests/content-validation.test.cjs && node tests/curriculum-build.test.cjs && node tests/knowledge-review.test.cjs && node tests/instructional-quality.test.cjs && node tests/mathematical-validation.test.cjs && node tests/visual-quality.test.cjs && node tests/manifest-concurrency.test.cjs && node tests/pacing-quality.test.cjs && node tests/regeneration.test.cjs && animations/.cache/tts/bin/python tests/pacing_report.test.py",
     "visual:build": "bash animations/render.sh",
     "visual:brief": "node animations/brief.cjs",
     "curriculum:validate": "bash scripts/curriculum/run.sh validate",
     "curriculum:plan": "bash scripts/curriculum/run.sh plan",
     "curriculum:status": "bash scripts/curriculum/run.sh status",
     "curriculum:build": "node scripts/curriculum/build.cjs",
+    "curriculum:regenerate": "node scripts/curriculum/regenerate.cjs",
+    "curriculum:production-report": "node scripts/curriculum/production-report.cjs",
     "curriculum:content-report": "node scripts/curriculum/content-report.cjs",
     "curriculum:claims": "node scripts/curriculum/review.cjs claims",
-    "curriculum:review": "node scripts/curriculum/review.cjs review"
+    "curriculum:review": "node scripts/curriculum/review.cjs review",
+    "qa:lesson": "node scripts/qa/instructional-quality.cjs lesson",
+    "qa:unit": "node scripts/qa/instructional-quality.cjs unit",
+    "qa:all": "node scripts/qa/all.cjs",
+    "qa:pacing": "node scripts/qa/pacing-quality.cjs lesson",
+    "qa:pacing:unit": "node scripts/qa/pacing-quality.cjs unit",
+    "qa:pacing:all": "node scripts/qa/pacing-quality.cjs all",
+    "qa:visual": "node scripts/qa/visual-quality.cjs lesson",
+    "qa:visual:unit": "node scripts/qa/visual-quality.cjs unit",
+    "qa:visual:all": "node scripts/qa/visual-quality.cjs all",
+    "qa:candidates": "node scripts/qa/candidates.cjs"
   },
   "dependencies": {
     "motion": "15.0.3",
@@ -33,6 +45,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "jsdom": "^31.3.0",
+    "playwright": "^1.66.1",
     "tailwindcss": "4.3.3",
     "typescript": "7.1.2"
   }

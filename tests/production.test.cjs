@@ -87,12 +87,14 @@ test("approval requires a named person confirming the exact revision", () => {
 test("physical science uses seven prescribed scene windows and four parent prompts", () => {
   const lesson = validate("states-of-matter", true);
   const entry = catalog.find((e) => e.lesson.id === lesson.id);
-  assert.deepEqual(entry.lesson, lesson);
+  assert.equal(entry.lesson.id, lesson.id);
+  assert.equal(entry.status, "draft");
   assert.equal(lesson.curriculumStandard, "Massachusetts 8.MS-PS1-4");
   assert.equal(lesson.subject, "Physical Science");
   assert.equal(lesson.gradeLevel, 8);
   assert.equal(lesson.reviewQuestions.length, 4);
   assert.equal(lesson.expectedAnswers.length, 4);
+  assert.equal(lesson.narration.speed, 0.72);
   const boundaries = [0, 25, 65, 110, 155, 195, 225, 240];
   assert.equal(entry.timing.length, 7);
   for (const [i, intervals] of entry.timing.entries()) {

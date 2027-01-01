@@ -4,6 +4,9 @@ const crypto = require("node:crypto");
 const { spawnSync } = require("node:child_process");
 const lessonValidator = require("../../animations/validate.cjs");
 const contentAudit = require("../../animations/curriculum.cjs");
+const instructionalQuality = require("../qa/instructional-quality.cjs");
+const visualGeometry = require("../qa/visual-geometry.cjs");
+const pacingQuality = require("../qa/pacing-quality.cjs");
 const {
   unitSchema,
   readManifest,
@@ -95,9 +98,19 @@ function inputDigest(lesson) {
     "animations/build.py",
     "animations/narrate.py",
     "animations/check.py",
+    "animations/pacing.json",
+    "animations/pacing_report.py",
+    "animations/spoken_forms.py",
     "animations/visual_scene.py",
     "animations/curriculum.cjs",
     "animations/validate.cjs",
+    "scripts/qa/visual-geometry.cjs",
+    "scripts/qa/visual-quality.cjs",
+    "scripts/qa/pacing-quality.cjs",
+    "config/visual-quality.json",
+    "reports/visual-qa/observations.json",
+    "components/VisualLessonPlayer.tsx",
+    "package.json",
     "animations/weights.sha256",
     "lib/visualLessonSchema.ts",
   ];
@@ -131,7 +144,7 @@ function assertPlayableProbe(probe, expectedDuration) {
   const duration = Number(probe.format?.duration);
   if (!Number.isFinite(duration) || duration <= 0)
     throw Error("MP4 has no finite positive duration");
-  if (Math.abs(duration - expectedDuration) > 1 / 16)
+  if (Math.abs(duration - expectedDuration) > 2 / 16)
     throw Error(
       `MP4 duration ${duration} differs from lesson duration ${expectedDuration}`,
     );
@@ -192,6 +205,9 @@ function planLessons(unit, manifest, options, details) {
       action: "skip",
       reason: "No eligible authored lesson assets.",
       validation: detail?.summary ?? { ERROR: 0, REVIEW: 0, INFO: 0 },
+      instructionalQuality: detail?.instructionalQuality ?? null,
+      visualQuality: detail?.visualQuality ?? null,
+      pacingPreflight: detail?.pacingPreflight ?? null,
       inputHash: detail?.inputHash ?? null,
       media: detail?.media ?? null,
       lesson,
@@ -211,17 +227,17 @@ function planLessons(unit, manifest, options, details) {
     } else if (!detail) {
       row.reason = "Lesson JSON, curriculum input, or Manim source is missing.";
       row.action = "blocked";
-    } else if (detail.summary.ERROR > 0) {
-      row.reason = `${detail.summary.ERROR} ERROR finding(s) block rendering.`;
-      row.action = "blocked";
-    } else if (status === "rendering" && !options.resume) {
-      row.reason = "Interrupted rendering record; pass --resume to recover.";
     } else if (
       status === "needs-review" &&
       existingRenderHash === detail.inputHash &&
       detail.media.valid
     ) {
       row.reason = "Unchanged draft output is valid; keeping it in review.";
+    } else if (detail.summary.ERROR > 0) {
+      row.reason = `${detail.summary.ERROR} ERROR finding(s) block rendering.`;
+      row.action = "blocked";
+    } else if (status === "rendering" && !options.resume) {
+      row.reason = "Interrupted rendering record; pass --resume to recover.";
     } else if (
       status === "rendering" &&
       options.resume &&
@@ -351,7 +367,15 @@ function outputPaths(lesson, draftPreviewUrl) {
 }
 
 function formatSummary(item) {
-  return `${item.lessonId}\t${item.action}\t${item.status}\tERROR ${item.validation.ERROR} · REVIEW ${item.validation.REVIEW} · INFO ${item.validation.INFO}\t${item.reason}`;
+  const qa = item.instructionalQuality?.summary;
+  const qaSummary = qa
+    ? ` · QA ERROR ${qa.ERROR} · REVIEW ${qa.REVIEW} · INFO ${qa.INFO}`
+    : "";
+  const visual = item.visualQuality?.summary;
+  const visualSummary = visual
+    ? ` · Visual ERROR ${visual.ERROR} · REVIEW ${visual.REVIEW} · UNCHECKED ${visual.UNCHECKED}`
+    : "";
+  return `${item.lessonId}\t${item.action}\t${item.status}\tERROR ${item.validation.ERROR} · REVIEW ${item.validation.REVIEW} · INFO ${item.validation.INFO}${qaSummary}${visualSummary}\t${item.reason}`;
 }
 
 function runRender(lessonId) {
@@ -388,11 +412,84 @@ function buildDetails(unit) {
     }
     try {
       const { lesson, report } = contentForLesson(item.id);
-      const summary = contentAudit.summarizeFindings(report.findings);
+      const contentSummary = contentAudit.summarizeFindings(report.findings);
+      const qaReport = instructionalQuality.inspectLesson(item.id);
+      const qaSummary = {
+        ERROR: qaReport.findings.filter(
+          (finding) => finding.severity === "ERROR",
+        ).length,
+        REVIEW: qaReport.findings.filter(
+          (finding) => finding.severity === "REVIEW",
+        ).length,
+        INFO: qaReport.findings.filter((finding) => finding.severity === "INFO")
+          .length,
+      };
+      const geometryChecks = visualGeometry.validateGeometry(
+        lesson,
+        fs.readFileSync(
+          path.join(ROOT, "animations", lesson.animation.source),
+          "utf8",
+        ),
+      );
+      const pacingSource = pacingQuality.sourceAudit(
+        lesson,
+        null,
+        JSON.parse(
+          fs.readFileSync(path.join(ROOT, "animations/pacing.json"), "utf8"),
+        ),
+        fs.readFileSync(
+          path.join(ROOT, "animations", lesson.animation.source),
+          "utf8",
+        ),
+      );
+      const pacingPreflightChecks = pacingSource.checks.filter(
+        (finding) => finding.ruleId !== "timeline-not-generated",
+      );
+      const visualSummary = {
+        ERROR: geometryChecks.filter((finding) => finding.status === "ERROR")
+          .length,
+        REVIEW: geometryChecks.filter((finding) => finding.status === "REVIEW")
+          .length,
+        INFO: geometryChecks.filter((finding) => finding.status === "INFO")
+          .length,
+        UNCHECKED: geometryChecks.filter(
+          (finding) => finding.status === "UNCHECKED",
+        ).length,
+      };
+      const summary = {
+        ERROR:
+          contentSummary.ERROR +
+          qaSummary.ERROR +
+          visualSummary.ERROR +
+          pacingPreflightChecks.filter((finding) => finding.status === "ERROR")
+            .length,
+        REVIEW:
+          contentSummary.REVIEW +
+          qaSummary.REVIEW +
+          visualSummary.REVIEW +
+          pacingPreflightChecks.filter((finding) => finding.status === "REVIEW")
+            .length,
+        INFO: contentSummary.INFO + qaSummary.INFO + visualSummary.INFO,
+      };
       const hash = inputDigest(lesson);
       details[item.id] = {
         lesson,
         report,
+        instructionalQuality: {
+          summary: qaSummary,
+          findings: qaReport.findings,
+          metrics: qaReport.metrics,
+        },
+        visualQuality: { summary: visualSummary, findings: geometryChecks },
+        pacingPreflight: {
+          checks: pacingPreflightChecks,
+          REVIEW: pacingPreflightChecks.filter(
+            (finding) => finding.status === "REVIEW",
+          ).length,
+          ERROR: pacingPreflightChecks.filter(
+            (finding) => finding.status === "ERROR",
+          ).length,
+        },
         summary,
         inputHash: hash,
         media: inspectPublished(lesson),
@@ -432,6 +529,7 @@ function planWithDetails(unit, manifest, options, details) {
       row.validation = detail.summary ?? { ERROR: 1, REVIEW: 0, INFO: 0 };
       row.media = detail.media ?? null;
       row.report = detail.report ?? null;
+      row.instructionalQuality = detail.instructionalQuality ?? null;
     }
   }
   return rows;
@@ -457,6 +555,12 @@ function persistRecord(manifest, row, recordData) {
       fileSizeBytes: recordData.fileSizeBytes ?? null,
       validationFindings: recordData.validation ?? row.validation,
       validationIssueDetails: row.report?.findings ?? [],
+      instructionalQualitySummary: row.instructionalQuality?.summary ?? null,
+      instructionalQualityFindings: row.instructionalQuality?.findings ?? [],
+      visualQualitySummary:
+        recordData.visualQuality?.summary ?? row.visualQuality?.summary ?? null,
+      visualQualityFindings:
+        recordData.visualQuality?.checks ?? row.visualQuality?.findings ?? [],
       attemptCount: recordData.attemptCount ?? 1,
       retryCount: recordData.retryCount ?? 0,
       lastUpdated: new Date().toISOString(),
@@ -472,6 +576,11 @@ function verifyBuiltLesson(lesson, options = {}) {
 }
 
 function draftPreview(lessonId) {
+  if (
+    lessonId === "equivalent-fractions" &&
+    fs.existsSync(path.join(ROOT, "public/videos/equivalent-fractions.mp4"))
+  )
+    return "/review/visual/equivalent-fractions";
   const file = path.join(ROOT, "lessons", "visual-catalog.json");
   if (!fs.existsSync(file)) return null;
   const entry = JSON.parse(fs.readFileSync(file, "utf8")).find(
@@ -483,6 +592,48 @@ function draftPreview(lessonId) {
       `Expected draft catalog entry for ${lessonId}; found ${entry.status}`,
     );
   return `/review/visual/${lessonId}`;
+}
+
+function readPacingReport(lessonId) {
+  const file = path.join(
+    ROOT,
+    "animations/.cache",
+    `${lessonId}-video`,
+    "pacing-report.json",
+  );
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+}
+
+function runVisualQa(lessonId, options = {}) {
+  if (options.inspectVisual) return options.inspectVisual(lessonId);
+  const result = spawnSync(
+    process.execPath,
+    [path.join(ROOT, "scripts/qa/visual-quality.cjs"), "lesson", lessonId],
+    { cwd: ROOT, encoding: "utf8", maxBuffer: 1024 * 1024 * 8 },
+  );
+  const file = path.join(ROOT, "reports/visual-qa/visual-quality.json");
+  if (!fs.existsSync(file))
+    throw Error(result.stderr?.trim() || "Visual QA did not write its report");
+  const report = JSON.parse(fs.readFileSync(file, "utf8"));
+  const lesson = report.lessons.find((entry) => entry.lessonId === lessonId);
+  if (!lesson) throw Error(`Visual QA report omitted ${lessonId}`);
+  return { ...lesson, commandStatus: result.status };
+}
+
+function runPacingQa(lessonId, options = {}) {
+  if (options.inspectPacing) return options.inspectPacing(lessonId);
+  const result = spawnSync(
+    process.execPath,
+    [path.join(ROOT, "scripts/qa/pacing-quality.cjs"), "lesson", lessonId],
+    { cwd: ROOT, encoding: "utf8", maxBuffer: 1024 * 1024 * 8 },
+  );
+  const file = path.join(ROOT, "reports/pacing-qa/pacing-quality.json");
+  if (!fs.existsSync(file))
+    throw Error(result.stderr?.trim() || "Pacing QA did not write its report");
+  const report = JSON.parse(fs.readFileSync(file, "utf8"));
+  const lesson = report.lessons.find((entry) => entry.lessonId === lessonId);
+  if (!lesson) throw Error(`Pacing QA report omitted ${lessonId}`);
+  return { ...lesson, commandStatus: result.status };
 }
 
 function runBatch(options, injected = {}) {
@@ -545,11 +696,16 @@ function runBatch(options, injected = {}) {
           validation: row.validation,
           validationFindings:
             row.report?.findings ?? refreshed.validationIssueDetails ?? [],
-          draftPreviewUrl: refreshed.outputPaths?.preview ?? null,
+          instructionalQuality: row.instructionalQuality,
+          draftPreviewUrl:
+            refreshed.outputPaths?.preview ?? draftPreview(row.lessonId),
+          pacing: readPacingReport(row.lessonId),
           cache: {
-            disposition: row.media?.valid
-              ? "valid unchanged output reused"
-              : "no valid output",
+            disposition: COMPLETED.has(refreshed.status)
+              ? "preserving existing completed assets"
+              : row.media?.valid
+                ? "valid unchanged output reused"
+                : "no valid output",
           },
         });
         continue;
@@ -560,9 +716,16 @@ function runBatch(options, injected = {}) {
           persistRecord(manifest, row, {
             status: "failed",
             failureReason: row.reason,
-            validationErrors: row.report?.findings.filter(
-              (finding) => finding.classification === "ERROR",
-            ) ?? [row.reason],
+            validationErrors: [
+              ...(row.report?.findings.filter(
+                (finding) =>
+                  finding.classification === "ERROR" ||
+                  finding.severity === "ERROR",
+              ) ?? []),
+              ...(row.instructionalQuality?.findings.filter(
+                (finding) => finding.severity === "ERROR",
+              ) ?? []),
+            ],
             attemptCount: record?.attemptCount ?? 0,
             retryCount: record?.retryCount ?? 0,
           });
@@ -573,6 +736,7 @@ function runBatch(options, injected = {}) {
           status: "blocked",
           reason: row.reason,
           validation: row.validation,
+          instructionalQuality: row.instructionalQuality,
         });
         continue;
       }
@@ -605,6 +769,7 @@ function runBatch(options, injected = {}) {
           reason,
           validation: row.validation,
           validationFindings: row.report?.findings ?? [],
+          instructionalQuality: row.instructionalQuality,
         });
         continue;
       }
@@ -637,6 +802,7 @@ function runBatch(options, injected = {}) {
           finalVideoDurationSeconds: verified.media.durationSeconds,
           fileSizeBytes: verified.media.fileSizeBytes,
           validation: row.validation,
+          instructionalQuality: row.instructionalQuality,
           attemptCount: previous?.attemptCount ?? 1,
           retryCount: previous?.retryCount ?? 0,
           draftPreviewUrl: previewUrl,
@@ -650,6 +816,7 @@ function runBatch(options, injected = {}) {
           validation: row.validation,
           video: row.lesson.video,
           previewUrl,
+          pacing: readPacingReport(row.lessonId),
         });
         continue;
       }
@@ -710,7 +877,29 @@ function runBatch(options, injected = {}) {
         const previewUrl = draftPreview(row.lessonId);
         const renderingDurationSeconds =
           Number(process.hrtime.bigint() - started) / 1e9;
-        const state = row.validation.REVIEW ? "needs-review" : "rendered";
+        const visualQuality = injected.render
+          ? row.visualQuality
+          : runVisualQa(row.lessonId, injected);
+        row.visualQuality = visualQuality;
+        const pacingQuality = injected.render
+          ? (injected.inspectPacing?.(row.lessonId) ?? row.pacing ?? null)
+          : runPacingQa(row.lessonId, injected);
+        row.pacingQuality = pacingQuality;
+        const visualErrors =
+          visualQuality?.checks?.filter((finding) => finding.status === "ERROR")
+            .length ?? 0;
+        const visualReviews =
+          visualQuality?.checks?.filter(
+            (finding) =>
+              finding.status === "REVIEW" || finding.status === "UNCHECKED",
+          ).length ?? 0;
+        const pacingErrors =
+          pacingQuality?.checks?.filter((finding) => finding.status === "ERROR")
+            .length ?? 0;
+        const state =
+          row.validation.REVIEW || visualErrors || visualReviews || pacingErrors
+            ? "needs-review"
+            : "rendered";
         persistRecord(manifest, row, {
           status: state,
           failureReason: null,
@@ -720,6 +909,9 @@ function runBatch(options, injected = {}) {
           finalVideoDurationSeconds: verified.media.durationSeconds,
           fileSizeBytes: verified.media.fileSizeBytes,
           validation: row.validation,
+          visualQuality,
+          pacingPreflight: row.pacingPreflight,
+          pacingQuality,
           attemptCount: attemptCount(previous),
           retryCount,
           draftPreviewUrl: previewUrl,
@@ -743,7 +935,10 @@ function runBatch(options, injected = {}) {
           fileSizeBytes: verified.media.fileSizeBytes,
           validation: row.validation,
           validationFindings: row.report.findings,
+          instructionalQuality: row.instructionalQuality,
+          visualQuality,
           draftPreviewUrl: previewUrl,
+          pacing: pacingQuality ?? readPacingReport(row.lessonId),
           cache: rendererCache,
           failureDetails: null,
         });
@@ -771,6 +966,7 @@ function runBatch(options, injected = {}) {
           },
           validation: row.validation,
           validationFindings: row.report?.findings ?? [],
+          instructionalQuality: row.instructionalQuality,
         });
       }
     }

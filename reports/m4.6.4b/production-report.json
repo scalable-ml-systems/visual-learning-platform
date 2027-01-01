@@ -1,0 +1,752 @@
+{
+  "generatedAt": "2026-12-31T06:08:57.710Z",
+  "measurementMethod": "Original and candidate media are measured with the same M4.6.4 pacing analyzer; effective WPM uses cue duration, articulation rate is reported separately in per-lesson candidate QA.",
+  "totals": {
+    "lessonsDiscovered": 19,
+    "pilotCandidatesReused": 3,
+    "lessonsRegenerated": 16,
+    "lessonsFailed": 0,
+    "lessonsAwaitingHumanReview": 19,
+    "originalTotalDurationSeconds": 2970.625,
+    "candidateTotalDurationSeconds": 1884.8760000000002,
+    "originalDetectedSilenceSeconds": 1888.2727760000002,
+    "candidateDetectedSilenceSeconds": 369.6390004999999,
+    "detectedSilentAudioReductionSeconds": 1518.6337755000004,
+    "estimatedRemovedDeadTimeSeconds": 1247.614,
+    "remainingTechnicalErrors": 0,
+    "remainingInstructionalReviews": 664,
+    "processingSeconds": 1483.2939999999999,
+    "statusCounts": {
+      "QUEUED": 0,
+      "RENDERING": 0,
+      "RENDERED": 0,
+      "QA_FAILED": 0,
+      "NEEDS_REVIEW": 19,
+      "BLOCKED": 0
+    }
+  },
+  "lessons": [
+    {
+      "lessonId": "adding-fractions",
+      "title": "Adding Fractions with Unlike Denominators",
+      "subject": "Math",
+      "originalDurationSeconds": 180,
+      "candidateDurationSeconds": 105.438,
+      "originalEffectiveWpm": 153.24,
+      "candidateEffectiveWpm": 129.48,
+      "originalSilencePercent": 68.01,
+      "candidateSilencePercent": 18.48,
+      "longestUnexplainedPauseSeconds": 0.546,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 31,
+        "info": 3
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 70.73,
+      "fileSizeBytes": 2024024,
+      "previewUrl": "http://localhost:3000/review/visual/adding-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "atoms-and-elements",
+      "title": "Atoms and Elements",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 72.562,
+      "originalEffectiveWpm": 146.64,
+      "candidateEffectiveWpm": 127.33,
+      "originalSilencePercent": 82.55,
+      "candidateSilencePercent": 18.79,
+      "longestUnexplainedPauseSeconds": 0.519,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 31,
+        "info": 4
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 51.424,
+      "fileSizeBytes": 2188013,
+      "previewUrl": "http://localhost:3000/review/visual/atoms-and-elements",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "changes-of-state",
+      "title": "Changes of State",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 121.062,
+      "originalEffectiveWpm": 134.73,
+      "candidateEffectiveWpm": 129.72,
+      "originalSilencePercent": 68.12,
+      "candidateSilencePercent": 20.08,
+      "longestUnexplainedPauseSeconds": 0.475,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync; 1 reading-rate review",
+      "captionReadingRateReviews": 1,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 48,
+        "info": 3
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 142.48700000000002,
+      "fileSizeBytes": 3275011,
+      "previewUrl": "http://localhost:3000/review/visual/changes-of-state",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "comparing-fractions",
+      "title": "Comparing Fractions",
+      "subject": "Math",
+      "originalDurationSeconds": 39.875,
+      "candidateDurationSeconds": 52.812,
+      "originalEffectiveWpm": 192.1,
+      "candidateEffectiveWpm": 126.31,
+      "originalSilencePercent": 29.52,
+      "candidateSilencePercent": 19.16,
+      "longestUnexplainedPauseSeconds": 0.368,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 28,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 59.012,
+      "fileSizeBytes": 1402221,
+      "previewUrl": "http://localhost:3000/review/visual/comparing-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "comparing-unit-prices",
+      "title": "Comparing Unit Prices",
+      "subject": "Math",
+      "originalDurationSeconds": 159.5,
+      "candidateDurationSeconds": 218.438,
+      "originalEffectiveWpm": 193.04,
+      "candidateEffectiveWpm": 129.63,
+      "originalSilencePercent": 23.72,
+      "candidateSilencePercent": 19.28,
+      "longestUnexplainedPauseSeconds": 0.556,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 60,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 196.954,
+      "fileSizeBytes": 5322083,
+      "previewUrl": "http://localhost:3000/review/visual/comparing-unit-prices",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "conduction",
+      "title": "Conduction",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 69.938,
+      "originalEffectiveWpm": 138.64,
+      "candidateEffectiveWpm": 125.93,
+      "originalSilencePercent": 82.61,
+      "candidateSilencePercent": 19.16,
+      "longestUnexplainedPauseSeconds": 0.477,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 30,
+        "info": 3
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 69.692,
+      "fileSizeBytes": 2141791,
+      "previewUrl": "http://localhost:3000/review/visual/conduction",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "convection",
+      "title": "Convection",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 64.625,
+      "originalEffectiveWpm": 146.57,
+      "candidateEffectiveWpm": 128.1,
+      "originalSilencePercent": 85.04,
+      "candidateSilencePercent": 19.74,
+      "longestUnexplainedPauseSeconds": 0.415,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 30,
+        "info": 4
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 63.214,
+      "fileSizeBytes": 1871171,
+      "previewUrl": "http://localhost:3000/review/visual/convection",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "dividing-fractions",
+      "title": "Dividing Fractions",
+      "subject": "Math",
+      "originalDurationSeconds": 46.875,
+      "candidateDurationSeconds": 62.562,
+      "originalEffectiveWpm": 194.96,
+      "candidateEffectiveWpm": 129.55,
+      "originalSilencePercent": 27.8,
+      "candidateSilencePercent": 18.99,
+      "longestUnexplainedPauseSeconds": 0.461,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 25,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 61.914,
+      "fileSizeBytes": 1610364,
+      "previewUrl": "http://localhost:3000/review/visual/dividing-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "equivalent-fractions",
+      "title": "Equivalent Fractions",
+      "subject": "Math",
+      "originalDurationSeconds": 90,
+      "candidateDurationSeconds": 60.938,
+      "originalEffectiveWpm": 140.51,
+      "candidateEffectiveWpm": 127.23,
+      "originalSilencePercent": 63.01,
+      "candidateSilencePercent": 20.59,
+      "longestUnexplainedPauseSeconds": 0.414,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 3,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 60.838,
+      "fileSizeBytes": 2210708,
+      "previewUrl": "http://localhost:3000/review/visual/equivalent-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "equivalent-ratios",
+      "title": "Equivalent Ratios",
+      "subject": "Math",
+      "originalDurationSeconds": 159.938,
+      "candidateDurationSeconds": 206,
+      "originalEffectiveWpm": 186.97,
+      "candidateEffectiveWpm": 134.44,
+      "originalSilencePercent": 24.05,
+      "candidateSilencePercent": 18.4,
+      "longestUnexplainedPauseSeconds": 0.49,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 57,
+        "info": 1
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 1
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 3,
+      "renderingSeconds": 0,
+      "fileSizeBytes": 4543685,
+      "previewUrl": "http://localhost:3000/review/visual/equivalent-ratios",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "heating-and-cooling-curves",
+      "title": "Heating and Cooling Curves",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 71.75,
+      "originalEffectiveWpm": 138.07,
+      "candidateEffectiveWpm": 126.03,
+      "originalSilencePercent": 81.94,
+      "candidateSilencePercent": 19.27,
+      "longestUnexplainedPauseSeconds": 0.465,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 35,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 77.175,
+      "fileSizeBytes": 2237912,
+      "previewUrl": "http://localhost:3000/review/visual/heating-and-cooling-curves",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "kinetic-molecular-theory",
+      "title": "Kinetic Molecular Theory",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 180,
+      "candidateDurationSeconds": 60.688,
+      "originalEffectiveWpm": 138.4,
+      "candidateEffectiveWpm": 144.44,
+      "originalSilencePercent": 77,
+      "candidateSilencePercent": 21.41,
+      "longestUnexplainedPauseSeconds": 0.506,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync; 1 reading-rate review",
+      "captionReadingRateReviews": 1,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 27,
+        "info": 1
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 81.516,
+      "fileSizeBytes": 5774492,
+      "previewUrl": "http://localhost:3000/review/visual/kinetic-molecular-theory",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "multiplying-fractions",
+      "title": "Multiplying Fractions",
+      "subject": "Math",
+      "originalDurationSeconds": 43.562,
+      "candidateDurationSeconds": 61.75,
+      "originalEffectiveWpm": 206.86,
+      "candidateEffectiveWpm": 127.04,
+      "originalSilencePercent": 27.37,
+      "candidateSilencePercent": 20.5,
+      "longestUnexplainedPauseSeconds": 0.691,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 27,
+        "info": 1
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 70.332,
+      "fileSizeBytes": 1565693,
+      "previewUrl": "http://localhost:3000/review/visual/multiplying-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "periodic-table",
+      "title": "Periodic Table",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 75.312,
+      "candidateDurationSeconds": 64.438,
+      "originalEffectiveWpm": 140.71,
+      "candidateEffectiveWpm": 137.9,
+      "originalSilencePercent": 49.42,
+      "candidateSilencePercent": 25,
+      "longestUnexplainedPauseSeconds": 0.439,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 29,
+        "info": 3
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 0,
+      "fileSizeBytes": 1928593,
+      "previewUrl": "http://localhost:3000/review/visual/periodic-table",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "radiation",
+      "title": "Radiation",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 57.875,
+      "originalEffectiveWpm": 126.26,
+      "candidateEffectiveWpm": 139.31,
+      "originalSilencePercent": 83,
+      "candidateSilencePercent": 21.45,
+      "longestUnexplainedPauseSeconds": 0.596,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 31,
+        "info": 4
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 67.413,
+      "fileSizeBytes": 1949548,
+      "previewUrl": "http://localhost:3000/review/visual/radiation",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "ratio-language",
+      "title": "Understanding Ratios",
+      "subject": "Math",
+      "originalDurationSeconds": 120.625,
+      "candidateDurationSeconds": 172.562,
+      "originalEffectiveWpm": 198.92,
+      "candidateEffectiveWpm": 124.95,
+      "originalSilencePercent": 25.6,
+      "candidateSilencePercent": 18.98,
+      "longestUnexplainedPauseSeconds": 0.532,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 51,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 169.48,
+      "fileSizeBytes": 3694692,
+      "previewUrl": "http://localhost:3000/review/visual/ratio-language",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "states-of-matter",
+      "title": "Three States of Matter",
+      "subject": "Physical Science",
+      "originalDurationSeconds": 240,
+      "candidateDurationSeconds": 104.938,
+      "originalEffectiveWpm": 141.79,
+      "candidateEffectiveWpm": 130,
+      "originalSilencePercent": 74.53,
+      "candidateSilencePercent": 18.43,
+      "longestUnexplainedPauseSeconds": 0.545,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 34,
+        "info": 1
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 0,
+      "fileSizeBytes": 4548951,
+      "previewUrl": "http://localhost:3000/review/visual/states-of-matter",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "subtracting-fractions",
+      "title": "Subtracting Fractions with Unlike Denominators",
+      "subject": "Math",
+      "originalDurationSeconds": 45.75,
+      "candidateDurationSeconds": 59.875,
+      "originalEffectiveWpm": 189.35,
+      "candidateEffectiveWpm": 128.15,
+      "originalSilencePercent": 27.92,
+      "candidateSilencePercent": 19.04,
+      "longestUnexplainedPauseSeconds": 0.425,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 27,
+        "info": 1
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 0,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 61.557,
+      "fileSizeBytes": 1452865,
+      "previewUrl": "http://localhost:3000/review/visual/subtracting-fractions",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    },
+    {
+      "lessonId": "unit-rates",
+      "title": "Unit Rates",
+      "subject": "Math",
+      "originalDurationSeconds": 149.188,
+      "candidateDurationSeconds": 196.625,
+      "originalEffectiveWpm": 183.29,
+      "candidateEffectiveWpm": 127.62,
+      "originalSilencePercent": 25.44,
+      "candidateSilencePercent": 20.34,
+      "longestUnexplainedPauseSeconds": 0.531,
+      "pausesOverTwoSeconds": 0,
+      "pausesOverFourSeconds": 0,
+      "captionValidation": "PASS sync",
+      "captionReadingRateReviews": 0,
+      "instructionalQa": {
+        "errors": 0,
+        "reviews": 60,
+        "info": 2
+      },
+      "mathOrScienceQa": "checked with review items",
+      "visualQa": {
+        "errors": 0,
+        "review": 1,
+        "unchecked": 2
+      },
+      "browserQa": {
+        "passed": 4,
+        "errors": 0,
+        "unchecked": 0
+      },
+      "remainingUncheckedValidations": 4,
+      "renderingSeconds": 179.556,
+      "fileSizeBytes": 4496390,
+      "previewUrl": "http://localhost:3000/review/visual/unit-rates",
+      "status": "NEEDS_REVIEW",
+      "productionErrors": []
+    }
+  ]
+}

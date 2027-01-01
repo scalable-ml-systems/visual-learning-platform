@@ -1,0 +1,18 @@
+
+===== M4.6.4a pilot verification =====
+Narration cache hit: Three States of Matter
+Narration cache hit: SOLID
+Narration cache hit: MELTING
+Narration cache hit: VAPORIZATION
+Narration cache hit: Removing thermal energy
+Narration cache hit: Water molecule models
+Narration cache hit: Three states • One substance
+Pacing: 93.69s speech + 11.25s pauses = 104.94s
+Animation cache hit: states-of-matter
+7 scenes, 25 captions, measured 104.94s, peak -2.5 dBFS
+Pacing audit: 104.94s video, 85.60s speech, 19.34s silence (18.4%), longest 1.08s, 0 unexplained pauses >2s, 2 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /tmp/m4.6.4a-candidates/states-of-matter-video
+Candidate render isolated under /tmp/m4.6.4a-candidates; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 32 review item(s), 5 info item(s).
+

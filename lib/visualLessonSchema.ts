@@ -16,6 +16,181 @@ const operands = z.strictObject({
   right: fraction,
   unit: text,
 });
+const fractionCalculation = z
+  .strictObject({
+    operation: z.enum(["subtract", "multiply", "divide", "compare"]),
+    left: fraction,
+    right: fraction,
+    result: fraction,
+    leftUnit: text,
+    rightUnit: text,
+    resultUnit: text,
+    commonDenominator: z.int().positive().optional(),
+    convertedLeft: fraction.optional(),
+    convertedRight: fraction.optional(),
+    comparison: z.enum(["left-greater", "right-greater", "equal"]).optional(),
+  })
+  .superRefine((calculation, ctx) => {
+    if (
+      calculation.commonDenominator !== undefined &&
+      (!calculation.convertedLeft || !calculation.convertedRight)
+    )
+      ctx.addIssue({
+        code: "custom",
+        path: ["commonDenominator"],
+        message: "A common denominator needs both converted fractions.",
+      });
+    if (
+      calculation.operation === "compare" &&
+      calculation.comparison === undefined
+    )
+      ctx.addIssue({
+        code: "custom",
+        path: ["comparison"],
+        message: "A comparison calculation needs its ordering result.",
+      });
+  });
+const ratioCalculation = z.discriminatedUnion("kind", [
+  z.strictObject({
+    kind: z.literal("part-to-part"),
+    first: z.int().positive(),
+    second: z.int().positive(),
+    resultFirst: z.int().positive(),
+    resultSecond: z.int().positive(),
+  }),
+  z.strictObject({
+    kind: z.literal("scaled-ratio"),
+    first: z.int().positive(),
+    second: z.int().positive(),
+    targetFirst: z.int().positive(),
+    resultSecond: z.int().positive(),
+  }),
+  z.strictObject({
+    kind: z.literal("unit-rate"),
+    amount: z.int().positive(),
+    count: z.int().positive(),
+    resultNumerator: z.int().positive(),
+    resultDenominator: z.int().positive(),
+    amountUnit: text,
+    countUnit: text,
+  }),
+  z.strictObject({
+    kind: z.literal("compare-unit-rates"),
+    firstTotalCents: z.int().positive(),
+    firstCount: z.int().positive(),
+    firstUnitCents: z.int().positive(),
+    secondTotalCents: z.int().positive(),
+    secondCount: z.int().positive(),
+    secondUnitCents: z.int().positive(),
+    lower: z.enum(["first", "second", "equal"]),
+    differenceCents: z.int().nonnegative(),
+    itemUnit: text,
+  }),
+]);
+const visualGeometry = z
+  .array(
+    z.discriminatedUnion("kind", [
+      z.strictObject({
+        kind: z.literal("equal-unit-size"),
+        id: slug,
+        unit: text,
+        dimensions: z.array(z.number().positive()).min(2),
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("fraction-model"),
+        id: slug,
+        partitionCount: z.int().positive(),
+        equalUnitCount: z.int().positive(),
+        shadedCount: z.int().nonnegative(),
+        expectedFraction: text,
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("ratio-scale"),
+        id: slug,
+        before: z.tuple([z.number().positive(), z.number().positive()]),
+        after: z.tuple([z.number().positive(), z.number().positive()]),
+        scaleFactor: z.number().positive(),
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("container-fill"),
+        id: slug,
+        amount: text,
+        capacity: text,
+        fillFraction: text,
+        unit: text,
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("graph"),
+        id: slug,
+        xUnitsPerGrid: z.number().positive(),
+        yUnitsPerGrid: z.number().positive(),
+        points: z.array(
+          z.strictObject({
+            x: z.number(),
+            y: z.number(),
+            gridX: z.number(),
+            gridY: z.number(),
+          }),
+        ),
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("particle-model"),
+        id: slug,
+        particles: z
+          .array(
+            z.strictObject({
+              state: text,
+              identity: text,
+              count: z.int().positive(),
+              size: z.number().positive(),
+            }),
+          )
+          .min(2),
+        illustrativeModelNote: text,
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("energy-arrow"),
+        id: slug,
+        expectedDirection: z.enum([
+          "warm-to-cool",
+          "cool-to-warm",
+          "into-system",
+          "out-of-system",
+        ]),
+        observedDirection: z.enum([
+          "warm-to-cool",
+          "cool-to-warm",
+          "into-system",
+          "out-of-system",
+        ]),
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("atomic-identity"),
+        id: slug,
+        element: text,
+        symbol: text,
+        atomicNumber: z.int().positive(),
+        sourceEvidence: text,
+      }),
+      z.strictObject({
+        kind: z.literal("force-vector"),
+        id: slug,
+        expectedAngleDegrees: z.number(),
+        observedAngleDegrees: z.number(),
+        expectedMagnitude: z.number().nonnegative(),
+        observedMagnitude: z.number().nonnegative(),
+        sourceEvidence: text,
+      }),
+    ]),
+  )
+  .optional();
 const wordProblem = z.strictObject({ context: paragraph, question: text });
 export const curriculumSchema = z
   .strictObject({
@@ -29,6 +204,10 @@ export const curriculumSchema = z
     vocabulary: z.array(definition).min(1),
     units: z.array(text),
     fractionAddition: operands.optional(),
+    fractionCalculation: fractionCalculation.optional(),
+    fractionReviewCalculations: z.array(fractionCalculation).optional(),
+    ratioCalculations: z.array(ratioCalculation).optional(),
+    ratioReviewCalculations: z.array(ratioCalculation).optional(),
     references: z
       .array(
         z
@@ -115,6 +294,11 @@ export const visualLessonSchema = z
         sum: fraction,
       })
       .optional(),
+    fractionCalculation: fractionCalculation.optional(),
+    fractionReviewCalculations: z.array(fractionCalculation).optional(),
+    ratioCalculations: z.array(ratioCalculation).optional(),
+    ratioReviewCalculations: z.array(ratioCalculation).optional(),
+    visualGeometry,
     importantInformation: z.array(paragraph).min(1),
     vocabulary: z.array(definition).min(1),
     reviewQuestions: z.array(text).min(1).optional(),

@@ -1,0 +1,525 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:20:51] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/b2                         
+                             128cb1f948f5af6a3a96c37026                         
+                             9c1b29df6d2f7101b3b733c983                         
+                             f44a33461b.mp4'                                    
+[12/31/26 00:20:52] INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/c2                         
+                             5806db4b03b46192337a35f133                         
+                             4852cac3979fb7ba9f925632c0                         
+                             713643ce89.mp4'                                    
+                    INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/90                         
+                             840b4ac05bd81243fbcc5014f0                         
+                             891a68ef92c08ac3d4fc65b0ac                         
+                             e2ece5b154.mp4'                                    
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/27                         
+                             bf62bff3c2203e0edc989c48f7                         
+                             9f51593779492d98ac72311810                         
+                             b51aeaed11.mp4'                                    
+[12/31/26 00:20:53] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/b0                         
+                             4cd702d3a038953f4794a9d727                         
+                             5dbf8095f50c3deee7054b360e                         
+                             488fccec82.mp4'                                    
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/70                         
+                             f225d1389354210603b98d747d                         
+                             4d9fb38f82e2dfbd0b316349e6                         
+                             52b4fc4c69.mp4'                                    
+                    INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/fd                         
+                             474b9910a8d19c7a76acb910ba                         
+                             49010d4a5d9555089cd921f29a                         
+                             e46837257e.mp4'                                    
+[12/31/26 00:20:54] INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/35                         
+                             6b94aae33e392eaa349ba73bbe                         
+                             f80b1decaf43ba21cd82481337                         
+                             3690f70d2b.mp4'                                    
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/a3                         
+                             7b9be73413b3a811928b057b18                         
+                             04841aff85b076869827b114a7                         
+                             f428f9c5d3.mp4'                                    
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/20                         
+                             b546805b1699ec9f63b937bdde                         
+                             62091d3096dd681d134165924f                         
+                             e3b121e06b.mp4'                                    
+                    INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/53                         
+                             61153d08c69190ffea3308cb50                         
+                             03564625758f6fbb1fd3b1b304                         
+                             a68421a5a2.mp4'                                    
+[12/31/26 00:20:55] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/b2                         
+                             56df8303e6fc9888bbe5859569                         
+                             a0fd576c62891189152e71c86a                         
+                             1108ff477a.mp4'                                    
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/bc                         
+                             0ec23f1e45bc9a6e8a2911b338                         
+                             16c7ca0ea5a869706e31b64a6c                         
+                             f7bfe9cc8f.mp4'                                    
+[12/31/26 00:20:56] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/3f                         
+                             1637d84398ddaedc2b4c80817f                         
+                             079dcdd2e5b82a2e41771ed2d6                         
+                             db5548ac23.mp4'                                    
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/86                         
+                             f9dfb9be83fbb5542be90d23fb                         
+                             c9acc3b12eb63a14469cc54633                         
+                             81f3c1eda8.mp4'                                    
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/4c                         
+                             59901e3c6e114e3a731f5b74a9                         
+                             d85810e271216dc073fa959841                         
+                             5381e98bd6.mp4'                                    
+                    INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/42                         
+                             23ac148589c41a50790286bd4b                         
+                             2e781362bde04b78cfbbdeb5f3                         
+                             bfd8000570.mp4'                                    
+[12/31/26 00:20:57] INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/ad                         
+                             6d4f342e4b60839920b6e637d1                         
+                             45d034f566c6a224df0b4779bc                         
+                             92d4a48823.mp4'                                    
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/d9                         
+                             f0078e6558fc82aafb12bb592e                         
+                             152b8bed7791ece59524e578f2                         
+                             b3493e29df.mp4'                                    
+                    INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/df                         
+                             bdd600fb0f9f8afbb136d2f922                         
+                             099f5f0948a60212657cbbcf44                         
+                             c7957b0f02.mp4'                                    
+[12/31/26 00:20:58] INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/dc                         
+                             1ccd21c1c2a11588d37e4c273b                         
+                             8fea4b83860774e15c0701fc57                         
+                             cf5f907e19.mp4'                                    
+                    INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/c8                         
+                             6ee282fc0647e807c2acd155e7                         
+                             89378e73d9011381ecada23bbb                         
+                             585d541671.mp4'                                    
+[12/31/26 00:20:59] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/e5                         
+                             02aec671f0528934226eef474c                         
+                             2a2a8c8e78251c8a5f8045389e                         
+                             a3472d3d0b.mp4'                                    
+                    INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/10                         
+                             5263001c840ddd1bac5c497353                         
+                             11406b06a8526f54639d2e405e                         
+                             e497d1e822.mp4'                                    
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/62                         
+                             01821506466f1f1f4add205a4a                         
+                             e05901bacf8a2b4f7864f64976                         
+                             c2b48de41e.mp4'                                    
+[12/31/26 00:21:00] INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/f2                         
+                             d7f20409192eaa3c633ff484ee                         
+                             65597095b4e7eaa1cccf4f4e55                         
+                             c9a05e1b83.mp4'                                    
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/24                         
+                             0d071b10a693b6d8a0229223c0                         
+                             e6c787e531ccb0b4f7a2e12e8d                         
+                             713874510a.mp4'                                    
+                    INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/e2                         
+                             f6e903f74a885d05ee49e02759                         
+                             238b64f598ee3ce6f359149d5f                         
+                             87265d3281.mp4'                                    
+[12/31/26 00:21:01] INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/fd                         
+                             6daef006744efdd61b4324d1e6                         
+                             9a36989f355dcef7714d599d8b                         
+                             de627f9464.mp4'                                    
+                    INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/b5                         
+                             8a79a47874f4f2adeeda5c1b12                         
+                             37878c18686e716d12f3f38fce                         
+                             e4d2399671.mp4'                                    
+[12/31/26 00:21:02] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/5f                         
+                             679e4ff8cb5ac8f2dba1ab7d1e                         
+                             d7258d01f92fae01fb2c646bb8                         
+                             70ce54d874.mp4'                                    
+                    INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/60                         
+                             14153293c4b7da3dc4347ac334                         
+                             d473d22684ad9a6bacce12a3f0                         
+                             9cdc8f9471.mp4'                                    
+                    INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/92                         
+                             e1d6ff48f17d2c888d13f7e187                         
+                             3394916366a3138434295f4018                         
+                             f8dd9e096d.mp4'                                    
+[12/31/26 00:21:03] INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/a7                         
+                             20949bf5a36960c83bb47aadf9                         
+                             94b434b548ca3148db7bf3ff7a                         
+                             64b7241f8f.mp4'                                    
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/2b                         
+                             6ff57b131288ac4563003a7fb2                         
+                             bd142815f7da282a7aedfcf169                         
+                             c1fe1c7deb.mp4'                                    
+[12/31/26 00:21:04] INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/72                         
+                             6a07ab4109dc867555ecb7ddca                         
+                             770112c7e259498c85ff220ed8                         
+                             cc11f2ff7e.mp4'                                    
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/53                         
+                             8f37c46d404edbf4ab8eab30b8                         
+                             04d805b63950596aa6d481c7b8                         
+                             e7007a0fa8.mp4'                                    
+                    INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/26                         
+                             70b51b0ec8046998231a567a86                         
+                             3dd6ecfb789f3094ae1c79e302                         
+                             f76e701629.mp4'                                    
+[12/31/26 00:21:05] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/par                         
+                             tial_movie_files/Lesson/d7                         
+                             3290cce69fb03fe70dcbcd5085                         
+                             91c6a561ad2d32010662c8827b                         
+                             32d7673341.mp4'                                    
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/comparing-fractio                         
+                             ns-video/media/videos/comp                         
+                             aring_fractions/720p16/Les                         
+                             son.mp4'                                           
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 39 animations                               
+Gregory walks three fourths of a mile. ɡɹˈɛɡɚɹi wˈɔːks θɹˈiː fˈɔːɹθs əvə mˈaɪl.
+Alex walks two thirds of a mile. ˈælɪks wˈɔːks tˈuː θˈɜːdz əvə mˈaɪl.
+Who walks farther, and what is the difference? hˌuː wˈɔːks fˈɑːɹðɚ, ænd wʌt ɪz ðə dˈɪfɹəns?
+The denominators are four and three. ðə dᵻnˈɑːmᵻnˌeɪɾɚz ɑːɹ fˈɔːɹ ænd θɹˈiː.
+Twelve is a common denominator. twˈɛlv ɪz ɐ kˈɑːmən dᵻnˈɑːmᵻnˌeɪɾɚ.
+Three fourths becomes nine twelfths. θɹˈiː fˈɔːɹθs bɪkˌʌmz nˈaɪn twˈɛlfθs.
+Two thirds becomes eight twelfths. tˈuː θˈɜːdz bɪkˌʌmz ˈeɪt twˈɛlfθs.
+Now each part has the same size. nˈaʊ ˈiːtʃ pˈɑːɹt hɐz ðə sˈeɪm sˈaɪz.
+Nine twelfths is one twelfth more than eight twelfths. nˈaɪn twˈɛlfθs ɪz wˈʌn twˈɛlfθ mˈɔːɹ ðɐn ˈeɪt twˈɛlfθs.
+Gregory walks farther. ɡɹˈɛɡɚɹi wˈɔːks fˈɑːɹðɚ.
+The difference is one twelfth mile. ðə dˈɪfɹəns ɪz wˈʌn twˈɛlfθ mˈaɪl.
+We compare first, then subtract to find how much farther. wiː kəmpˈɛɹ fˈɜːst, ðˈɛn sʌbtɹˈækt tə fˈaɪnd hˌaʊ mˈʌtʃ fˈɑːɹðɚ.
+Five eighths is five eighth-sized parts. fˈaɪv ˈeɪtθs ɪz fˈaɪv ˈeɪtθsˈaɪzd pˈɑːɹts.
+Three fourths is six eighths. θɹˈiː fˈɔːɹθs ɪz sˈɪks ˈeɪtθs.
+Alex would walk one eighth mile farther. ˈælɪks wʊd wˈɔːk wˈʌn ˈeɪtθ mˈaɪl fˈɑːɹðɚ.
+Pacing: 29.98s speech + 7.20s pauses = 37.19s
+Measured 192.1 effective WPM; slowing Kokoro speed 1.000 → 0.690, then remeasuring.
+Gregory walks three fourths of a mile. ɡɹˈɛɡɚɹi wˈɔːks θɹˈiː fˈɔːɹθs əvə mˈaɪl.
+Alex walks two thirds of a mile. ˈælɪks wˈɔːks tˈuː θˈɜːdz əvə mˈaɪl.
+Who walks farther, and what is the difference? hˌuː wˈɔːks fˈɑːɹðɚ, ænd wʌt ɪz ðə dˈɪfɹəns?
+The denominators are four and three. ðə dᵻnˈɑːmᵻnˌeɪɾɚz ɑːɹ fˈɔːɹ ænd θɹˈiː.
+Twelve is a common denominator. twˈɛlv ɪz ɐ kˈɑːmən dᵻnˈɑːmᵻnˌeɪɾɚ.
+Three fourths becomes nine twelfths. θɹˈiː fˈɔːɹθs bɪkˌʌmz nˈaɪn twˈɛlfθs.
+Two thirds becomes eight twelfths. tˈuː θˈɜːdz bɪkˌʌmz ˈeɪt twˈɛlfθs.
+Now each part has the same size. nˈaʊ ˈiːtʃ pˈɑːɹt hɐz ðə sˈeɪm sˈaɪz.
+Nine twelfths is one twelfth more than eight twelfths. nˈaɪn twˈɛlfθs ɪz wˈʌn twˈɛlfθ mˈɔːɹ ðɐn ˈeɪt twˈɛlfθs.
+Gregory walks farther. ɡɹˈɛɡɚɹi wˈɔːks fˈɑːɹðɚ.
+The difference is one twelfth mile. ðə dˈɪfɹəns ɪz wˈʌn twˈɛlfθ mˈaɪl.
+We compare first, then subtract to find how much farther. wiː kəmpˈɛɹ fˈɜːst, ðˈɛn sʌbtɹˈækt tə fˈaɪnd hˌaʊ mˈʌtʃ fˈɑːɹðɚ.
+Five eighths is five eighth-sized parts. fˈaɪv ˈeɪtθs ɪz fˈaɪv ˈeɪtθsˈaɪzd pˈɑːɹts.
+Three fourths is six eighths. θɹˈiː fˈɔːɹθs ɪz sˈɪks ˈeɪtθs.
+Alex would walk one eighth mile farther. ˈælɪks wʊd wˈɔːk wˈʌn ˈeɪtθ mˈaɪl fˈɑːɹðɚ.
+Pacing: 45.60s speech + 7.21s pauses = 52.81s
+5 scenes, 15 captions, measured 52.81s, peak -2.5 dBFS
+Pacing audit: 52.81s video, 42.69s speech, 10.12s silence (19.2%), longest 1.06s, 0 unexplained pauses >2s, 7 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/comparing-fractions-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 26 review item(s), 1 info item(s).
+Animation 1: FadeIn(Text('GREGORY')), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                  Animation 3: FadeIn(VGroup of 4 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                          Animation 5: FadeIn(Text('WHO WENT FARTHER? BY HOW MUCH?')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                   Animation 7: FadeOut(Text('Two walks')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                              Animation 8: FadeIn(Text('Make equal-sized parts')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                          Animation 9: FadeIn(VGroup of 3 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                    Animation 11: FadeIn(Text('COMMON DENOMINATOR: 12')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                            Animation 13: Transform(VGroup of 12 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 13: Transform(VGroup of 12 submobjects), etc.:  88%|████████▊ | 14/16 [00:00<00:00, 136.62it/s]                                                                                                         Animation 15: FadeOut(Text('Make equal-sized parts')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                            Animation 16: FadeIn(Text('Compare the distances')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                          Animation 17: Transform(VGroup of 12 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 17: Transform(VGroup of 12 submobjects), etc.:  88%|████████▊ | 14/16 [00:00<00:00, 138.19it/s]                                                                                                         Animation 19: Indicate(VGroup of 12 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]Animation 19: Indicate(VGroup of 12 submobjects), etc.:  88%|████████▊ | 14/16 [00:00<00:00, 135.34it/s]                                                                                                        Animation 21: FadeIn(VGroup of 5 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 23: FadeOut(Text('Compare the distances')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                           Animation 24: FadeIn(Text('State the result')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 25: Circumscribe(Group):   0%|          | 0/16 [00:00<?, ?it/s]                                                                         Animation 27: FadeIn(VGroup of 2 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 29: Indicate(Text('9 TWELFTHS IS GREATER THAN 8')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                    Animation 31: FadeOut(Text('State the result')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                      Animation 32: FadeIn(Text('Try another pair')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 33: FadeIn(VGroup of 3 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 35: FadeIn(VGroup of 3 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 37: FadeIn(Text('ALEX IS FARTHER BY 1/8 MILE')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                 

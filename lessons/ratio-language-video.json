@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "ratio-language",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.1 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Describe the relationship between apples and oranges in a fruit basket using a part-to-part ratio.",
+  "wordProblem": {
+    "context": [
+      "A fruit basket contains ",
+      {
+        "strong": "3 apples"
+      },
+      " and ",
+      {
+        "strong": "5 oranges"
+      },
+      "."
+    ],
+    "question": "What is the ratio of apples to oranges?"
+  },
+  "vocabulary": [
+    {
+      "term": "Ratio",
+      "meaning": "A comparison of two quantities."
+    },
+    {
+      "term": "Part-to-part ratio",
+      "meaning": "A comparison of one part of a group with another part."
+    },
+    {
+      "term": "For every",
+      "meaning": "Words that describe how two quantities are paired."
+    }
+  ],
+  "units": [],
+  "ratioCalculations": [
+    {
+      "kind": "part-to-part",
+      "first": 3,
+      "second": 5,
+      "resultFirst": 3,
+      "resultSecond": 5
+    }
+  ],
+  "title": "Understanding Ratios",
+  "concept": {
+    "term": "Understanding Ratios",
+    "meaning": "Describe the relationship between apples and oranges in a fruit basket using a part-to-part ratio.",
+    "explanation": "Compare the two parts in the order named."
+  },
+  "importantInformation": [
+    [
+      "A fruit basket contains ",
+      {
+        "strong": "3 apples"
+      },
+      " and ",
+      {
+        "strong": "5 oranges"
+      },
+      "."
+    ],
+    [
+      "Known information: ",
+      {
+        "strong": "3 apples and 5 oranges"
+      }
+    ],
+    ["Find the ratio of apples to oranges."]
+  ],
+  "reviewQuestions": [
+    "What two quantities are known in the basket?",
+    "Which quantity comes first in the requested ratio?",
+    "Why is the ratio three to five?",
+    "A bowl has 4 pears and 2 plums. What is the ratio of pears to plums?"
+  ],
+  "expectedAnswers": [
+    "There are 3 apples and 5 oranges.",
+    "Apples come first.",
+    "There are 3 apples for every 5 oranges, so apples to oranges is 3 to 5.",
+    "The ratio of pears to plums is 4 to 2."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "durationSeconds": 120.625,
+  "animation": {
+    "source": "ratio_language.py",
+    "scene": "UnderstandingRatios",
+    "labels": ["Apples", "Oranges"]
+  },
+  "scenes": [
+    {
+      "title": "The real-world question",
+      "lines": [
+        "A fruit basket holds three apples and five oranges.",
+        "We can compare these two kinds of fruit.",
+        "The objects make each quantity easy to count.",
+        "We compare two parts of this one basket.",
+        "Each fruit belongs to only one group."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A fruit basket holds three apples and five oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: We can compare these two kinds of fruit.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The objects make each quantity easy to count.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: We compare two parts of this one basket.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each fruit belongs to only one group.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "What we know",
+      "lines": [
+        "The question asks for apples compared with oranges.",
+        "The order matters because apples come first.",
+        "We know the count of each kind of fruit.",
+        "The question names apples before oranges.",
+        "That wording tells us which count comes first."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The question asks for apples compared with oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The order matters because apples come first.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: We know the count of each kind of fruit.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The question names apples before oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That wording tells us which count comes first.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Build a visual model",
+      "lines": [
+        "Group the apples together, then group the oranges.",
+        "There are three apples for every five oranges.",
+        "Count the three apples as one group.",
+        "Count the five oranges as the other group.",
+        "The groups stay separate so the comparison is clear."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Group the apples together, then group the oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "group",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: There are three apples for every five oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Count the three apples as one group.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Count the five oranges as the other group.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The groups stay separate so the comparison is clear.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Use the relationship",
+      "lines": [
+        "We write the ratio as three to five.",
+        "The first number counts apples. The second counts oranges.",
+        "The colon is read as the word to.",
+        "Three to five keeps apples first and oranges second.",
+        "The ratio does not say that there are only five fruits."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "order",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: We write the ratio as three to five.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "order",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The first number counts apples. The second counts oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The colon is read as the word to.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Three to five keeps apples first and oranges second.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The ratio does not say that there are only five fruits.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Check the result",
+      "lines": [
+        "This is a part-to-part ratio.",
+        "It compares one part of the basket with another part.",
+        "Both numbers describe parts of the basket.",
+        "The first part has three apples.",
+        "The other part has five oranges."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "notation",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: This is a part-to-part ratio.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "notation",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: It compares one part of the basket with another part.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Both numbers describe parts of the basket.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The first part has three apples.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The other part has five oranges.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Connect the representation",
+      "lines": [
+        "For every three apples, there are five oranges.",
+        "If we switch the order, five to three compares oranges to apples.",
+        "Five to three is a different ordered comparison.",
+        "It answers oranges compared with apples.",
+        "Changing the order changes what the ratio describes."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "reverse",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: For every three apples, there are five oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "reverse",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: If we switch the order, five to three compares oranges to apples.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Five to three is a different ordered comparison.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: It answers oranges compared with apples.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Changing the order changes what the ratio describes.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Explain the language",
+      "lines": [
+        "The basket has eight pieces of fruit altogether.",
+        "But apples to oranges is three to five, not three to eight.",
+        "Eight is the total number of all fruits.",
+        "That would compare apples with the whole basket.",
+        "The question asks for one part compared with another."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "whole",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The basket has eight pieces of fruit altogether.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "whole",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: But apples to oranges is three to five, not three to eight.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Eight is the total number of all fruits.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That would compare apples with the whole basket.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The question asks for one part compared with another.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    },
+    {
+      "title": "Does it make sense?",
+      "lines": [
+        "The ratio keeps the quantities in the order asked.",
+        "Three apples for every five oranges.",
+        "Check the labels before reading the ratio.",
+        "Apples are first, so three is first.",
+        "Oranges are second, so five is second."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The ratio keeps the quantities in the order asked.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Three apples for every five oranges.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Check the labels before reading the ratio.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Apples are first, so three is first.",
+          "reference": "ratio-language-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Oranges are second, so five is second.",
+          "reference": "ratio-language-standard"
+        }
+      ]
+    }
+  ],
+  "video": "/videos/ratio-language.mp4",
+  "captions": "/videos/ratio-language.vtt",
+  "poster": "/videos/ratio-language.jpg"
+}

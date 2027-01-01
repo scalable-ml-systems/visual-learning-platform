@@ -1,0 +1,65 @@
+{
+  "id": "equivalent-ratios",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.3 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.",
+  "wordProblem": {
+    "context": [
+      "A juice recipe uses ",
+      {
+        "strong": "2 cups of concentrate"
+      },
+      " and ",
+      {
+        "strong": "5 cups of water"
+      },
+      "."
+    ],
+    "question": "How much water is needed for 6 cups of concentrate?"
+  },
+  "vocabulary": [
+    {
+      "term": "Equivalent ratios",
+      "meaning": "Ratios that describe the same relationship at different scales."
+    },
+    {
+      "term": "Ratio table",
+      "meaning": "A table that lists matching quantities in equivalent ratios."
+    },
+    {
+      "term": "Scale factor",
+      "meaning": "The number used to multiply both quantities in a ratio."
+    }
+  ],
+  "topic": "Equivalent Ratios",
+  "units": ["cups"],
+  "references": [
+    {
+      "id": "equivalent-ratios-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "approved": true,
+      "text": "Use ratio and rate reasoning to solve real-world and mathematical problems, e.g., by reasoning about tables of equivalent ratios, tape diagrams, double number line diagrams, or equations.",
+      "section": "Grade 6, Ratios and Proportional Relationships, 6.RP.A.3"
+    }
+  ],
+  "ratioCalculations": [
+    {
+      "kind": "scaled-ratio",
+      "first": 2,
+      "second": 5,
+      "targetFirst": 6,
+      "resultSecond": 15
+    }
+  ],
+  "claimEvidence": [],
+  "ratioReviewCalculations": [
+    {
+      "kind": "scaled-ratio",
+      "first": 1,
+      "second": 4,
+      "targetFirst": 3,
+      "resultSecond": 12
+    }
+  ]
+}

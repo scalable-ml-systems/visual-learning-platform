@@ -38,7 +38,9 @@ class VisualScene(Scene):
             if title is None:
                 self.add(new)
             else:
-                self.at(scene["start"], FadeOut(title), FadeIn(new), duration=.5)
+                self.until(scene["start"])
+                self.play(FadeOut(title), run_time=.25)
+                self.play(FadeIn(new), run_time=.25)
             title = new
             for beat, (start, end) in zip(scene["storyboard"], scene["timing"], strict=True):
                 self.until(start + .15 * (end - start))

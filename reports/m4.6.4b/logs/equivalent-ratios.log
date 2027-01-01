@@ -1,0 +1,20 @@
+
+===== M4.6.4a pilot verification =====
+Narration cache hit: The real-world question
+Narration cache hit: What we know
+Narration cache hit: Build a visual model
+Narration cache hit: Use the relationship
+Narration cache hit: Check the result
+Narration cache hit: Connect the representation
+Narration cache hit: Explain the language
+Narration cache hit: Does it make sense?
+Narration cache hit: Answer the question
+Pacing: 184.76s speech + 21.24s pauses = 206.00s
+Animation cache hit: equivalent-ratios
+9 scenes, 45 captions, measured 206.00s, peak -2.5 dBFS
+Pacing audit: 206.00s video, 168.10s speech, 37.90s silence (18.4%), longest 1.08s, 0 unexplained pauses >2s, 20 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /tmp/m4.6.4a-candidates/equivalent-ratios-video
+Candidate render isolated under /tmp/m4.6.4a-candidates; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 56 review item(s), 0 info item(s).
+

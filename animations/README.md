@@ -39,11 +39,18 @@ Use the existing file as a format example.
    text fragments. Use `{"strong":"equal parts"}` for emphasis. Include key
    vocabulary. Optional review questions appear in Learn when paused.
 2. Treat 3–5 minutes as a guideline, not a target. Never stretch a lesson to
-   reach a fixed duration. `animations/pacing.json` sets concise sentence,
-   concept, definition, question and scene-transition pauses. A scene may set
-   one `pauseTypes` value per narration line. Measure cached Kokoro clip
-   durations, then end after the final purposeful pause and frame alignment.
-   Learners control pause, replay and speed with the existing player controls.
+   reach a fixed duration. Keep Kokoro's authored voice. Verify speech-rate
+   measurements before changing speed: effective narration WPM uses narration
+   cue windows, while articulation WPM uses FFmpeg-detected active audio and
+   can be inflated by excluding quiet speech and phrase gaps. The
+   narration pipeline trims only clip-edge quiet padding, preserves a 30 ms
+   speech margin, and retains pauses inside speech. `animations/pacing.json`
+   sets sentence 0.4 s, concept 0.6 s, definition 1 s, question 1 s,
+   transition 0.5 s, and final-summary 1 s pauses. Set one `pauseTypes` value
+   per narration line where needed. The final line uses the final-summary
+   pause. Do not add separate Manim waits; `VisualScene.until` follows the
+   measured narration timeline. Learners control pause, replay and speed with
+   the existing player controls.
    Equivalent Fractions retains its learner-requested 90-second cut. Write one
    short spoken sentence per entry in each scene's lines. Set narration.voice
    and narration.speed in JSON. The default example
@@ -58,7 +65,13 @@ Use the existing file as a format example.
    positions by listening after changes. Never introduce random math data.
 4. Use /videos/<id>.mp4, .jpg and .vtt as the public references. The renderer
    uses 1280×720 at 16 fps and adds a lower caption margin. It checks the
-   staged audio, captions, codecs and duration before publishing. Import
+   staged audio, captions, codecs and duration before publishing. FFmpeg
+   `silencedetect`, FFmpeg `freezedetect`, and ffprobe write
+   `animations/.cache/<id>-video/pacing-report.json`. Unexplained silence
+   over 2 seconds or static frames spanning over 2 seconds of silence blocks
+   the render. The report includes speech and silence duration, silence
+   percentage, timestamps, static overlap, intentional pause reasons and
+   trailing silence. Import
    the JSON in the lesson's App Router page, parse with visualLessonSchema
    and pass the result to VisualLessonPlayer. No runtime inference is needed.
 

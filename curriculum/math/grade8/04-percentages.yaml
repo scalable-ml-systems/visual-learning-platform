@@ -1,0 +1,76 @@
+curriculumId: 04-percentages
+subject: Mathematics
+grade: 8
+unit: Percentages
+learningObjectives:
+- Interpret percent as a rate per one hundred and find a percent of a quantity.
+- Use percent reasoning to solve discount, tax, increase, and decrease problems.
+standards:
+- id: 6.RP.A.3c
+  lessons:
+  - percent-as-rate
+  - percent-of-quantity
+- id: 7.RP.A.3
+  lessons:
+  - discounts-and-tax
+  - percent-change
+references:
+- id: ma-mathematics-framework-2017
+  source: https://www.doe.mass.edu/frameworks/math/2017-06.pdf
+  title: Massachusetts Curriculum Framework for Mathematics (2017)
+  approved: true
+lessons:
+- sequence: 1
+  id: percent-as-rate
+  title: Percent as a Rate per One Hundred
+  standard: 6.RP.A.3c
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites: []
+  durationSeconds: 240
+  vocabulary:
+  - percent
+  - rate
+  - hundredths
+  assessmentQuestions: 4
+- sequence: 2
+  id: percent-of-quantity
+  title: Finding a Percent of a Quantity
+  standard: 6.RP.A.3c
+  gradeNote: Grade 6 prerequisite reinforcement
+  prerequisites:
+  - percent-as-rate
+  durationSeconds: 240
+  vocabulary:
+  - percent
+  - base
+  - quantity
+  assessmentQuestions: 4
+- sequence: 3
+  id: discounts-and-tax
+  title: Discounts and Sales Tax
+  standard: 7.RP.A.3
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites:
+  - percent-of-quantity
+  durationSeconds: 240
+  vocabulary:
+  - percent
+  - discount
+  - sales-tax
+  assessmentQuestions: 4
+- sequence: 4
+  id: percent-change
+  title: Percent Increase and Decrease
+  standard: 7.RP.A.3
+  gradeNote: Grade 7 prerequisite reinforcement
+  prerequisites:
+  - percent-of-quantity
+  durationSeconds: 240
+  vocabulary:
+  - percent-change
+  - original-amount
+  - new-amount
+  assessmentQuestions: 4
+instructionalStyle: One real-world word problem per lesson; display the whole and percent parts with a
+  bar, grid, or price tag before equations; preserve dollars and cents; state rounding rules when used
+  and estimate-check the answer; four optional verbal review prompts; no mandatory response or screen.

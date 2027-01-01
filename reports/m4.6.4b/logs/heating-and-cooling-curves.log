@@ -1,0 +1,603 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:29:32] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/45ea465f7b3af0                         
+                             bd80dca449f6bcc6b76b3519f2                         
+                             fbdd055079b75e1d6c4dd528.m                         
+                             p4'                                                
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/e7cb05aea8b818                         
+                             0b1cdbcfbeb1d88f1ae0847c38                         
+                             5a836c3ba74f9b61d2142a2e.m                         
+                             p4'                                                
+[12/31/26 00:29:33] INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/65d9e79e6884bf                         
+                             07ce58392d65657952b55d7948                         
+                             e576b1b75ad5e8483235703a.m                         
+                             p4'                                                
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/17bcd71bd413e5                         
+                             5d16eb4771fc04a98979460027                         
+                             922f701e10df26c8d9ae2d30.m                         
+                             p4'                                                
+[12/31/26 00:29:34] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/c6b149f9ff7aeb                         
+                             d8e8385c5bfe9bcded714eb77d                         
+                             50e4ee66e2861218d010f933.m                         
+                             p4'                                                
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/c206fcd022a46e                         
+                             77ce02c61b9654ab0c3d7f2119                         
+                             fa8e99365e1e08779d0063b2.m                         
+                             p4'                                                
+[12/31/26 00:29:35] INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/dd78cc49bda19d                         
+                             bc621b7d5000bea5b85f75615e                         
+                             96bd825ecaff2bc3e7201aa0.m                         
+                             p4'                                                
+[12/31/26 00:29:36] INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/48f7f035252152                         
+                             bd1fcaf48c18db944d59e53250                         
+                             68835342c92650b16adc75cf.m                         
+                             p4'                                                
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/f42bd80ed6cbf4                         
+                             9c17267b92c30e0e1599e2ae3d                         
+                             305cd3c298efb139a5100da5.m                         
+                             p4'                                                
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/e8ecd4ed9d0ebc                         
+                             c2c032e34aaca9c9ea4809de1b                         
+                             d428343392159765b1e8586d.m                         
+                             p4'                                                
+[12/31/26 00:29:37] INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/2e0fca8fe9cffa                         
+                             d3aff98918812918a9ac5c6189                         
+                             33072683d30c64c83f3afe72.m                         
+                             p4'                                                
+                    INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/c79f3e8cc72d67                         
+                             748dc38072cfc3af9afc16f092                         
+                             3c522bf0ad8e60563aeb9d8f.m                         
+                             p4'                                                
+[12/31/26 00:29:38] INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/627a43909ae967                         
+                             8a3dff77bf8fae8b274a67c992                         
+                             08034bec0dc492bf0a5d3a3a.m                         
+                             p4'                                                
+                    INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/04dc1570d8086f                         
+                             376f3cd67e09868db9c998f90c                         
+                             0ebdd76af806c99015b0945e.m                         
+                             p4'                                                
+[12/31/26 00:29:39] INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/8855aae456f2ef                         
+                             9a1bf917480c43ae7a26457588                         
+                             827e9acb43e37baa58f47d38.m                         
+                             p4'                                                
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/ee4e9626f1bc0c                         
+                             5a3419321ab1b2ff6f5be41a7a                         
+                             44ffe26df24469041bc5f95f.m                         
+                             p4'                                                
+[12/31/26 00:29:40] INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/b35157a4b850fc                         
+                             8ad69c3ce7b0da60040d3c3056                         
+                             b64d5f976dd0b6e080f123a8.m                         
+                             p4'                                                
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/115272966e84cd                         
+                             964e4eefa328e399f23252344e                         
+                             2f28fba06271938360d352cf.m                         
+                             p4'                                                
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/9d563b930adbd9                         
+                             0c4b0d4ec8eecc7e4c27ea545f                         
+                             e74935cbd7c9cd7e86109ce2.m                         
+                             p4'                                                
+[12/31/26 00:29:41] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/ff1d946bc1fc7c                         
+                             f393d4bf914917b4cc15ddd621                         
+                             e12e9866e390b579e17e67ee.m                         
+                             p4'                                                
+[12/31/26 00:29:42] INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/248881dc250304                         
+                             8300d5231b23ab13e160dc0cd3                         
+                             5c71fcfdafcce8c28bd79db0.m                         
+                             p4'                                                
+                    INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/af4f452372b692                         
+                             7a9518c1d6659fe8fad4892c28                         
+                             a7ac35c645d6f071e7974dde.m                         
+                             p4'                                                
+[12/31/26 00:29:43] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/7d5dcb07ec0d96                         
+                             b4676546b78b692f63d8fd8481                         
+                             53f541cb491d657f22a7718d.m                         
+                             p4'                                                
+[12/31/26 00:29:44] INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/b473004c684a03                         
+                             86c82b2f4dad24f01bd20634d3                         
+                             390faf5034fdb75e54bbd2d7.m                         
+                             p4'                                                
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/b71ddc8c6963bf                         
+                             98240df27c6baa306e17bc904d                         
+                             168cbf4ecfe73c548b22dc28.m                         
+                             p4'                                                
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/5a6f2691775347                         
+                             254a3c49a40ca3debb0477ede4                         
+                             3f24c32c0f323cf177103840.m                         
+                             p4'                                                
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/55d530caf3d7cb                         
+                             8dd6a17bc354cee8a3c2dcd10c                         
+                             806373d9237fd568328feed8.m                         
+                             p4'                                                
+[12/31/26 00:29:45] INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/c261aee5ae3632                         
+                             77e77ced713edbc98e134c42d4                         
+                             de4f78ed70820b9c0c533991.m                         
+                             p4'                                                
+[12/31/26 00:29:46] INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/1faf3972ba1984                         
+                             86446ba286f3b0d6a8ea7f6246                         
+                             4c81f059cd709d8cc544e776.m                         
+                             p4'                                                
+                    INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/7a57b6229c15cb                         
+                             8fe9050972a1f0b07f91335663                         
+                             c457ae861ab253b56f3e382c.m                         
+                             p4'                                                
+[12/31/26 00:29:47] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/1c1405c8200ac4                         
+                             2ce8a32dea0e78349aef4afdff                         
+                             575b1cdf51624b9d4e6d60c8.m                         
+                             p4'                                                
+[12/31/26 00:29:48] INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/b5d3d8b51ad671                         
+                             c866dc11702491616c91d7dad3                         
+                             ce04d97b7786a28f52f81510.m                         
+                             p4'                                                
+[12/31/26 00:29:49] INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/2c9f14d9b99529                         
+                             c82248930ff1e02cc531622621                         
+                             fbb82407adc5c231f2c72f12.m                         
+                             p4'                                                
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/45a350879d8d0d                         
+                             2f9e638ae367e798b8ad9da16b                         
+                             06c3c4782f7f27fc81fd2fa9.m                         
+                             p4'                                                
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/453b17e311f23a                         
+                             4d77272ab7848762e20852d7c2                         
+                             05a2aed0efaa2994c4d1a433.m                         
+                             p4'                                                
+                    INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/0a4e27cb3ecbd8                         
+                             fd62642f7f42fc51f74d2b2f72                         
+                             4ead9d80eab579cdd026a48c.m                         
+                             p4'                                                
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/8160d73e356c67                         
+                             f566ef8b77b9629a2fc673c056                         
+                             58b4364364a5851de9723943.m                         
+                             p4'                                                
+[12/31/26 00:29:50] INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/f6a31888d9cabd                         
+                             33e2727fae14c7fe3088dc0e2e                         
+                             7475e57097e40c60590322fe.m                         
+                             p4'                                                
+[12/31/26 00:29:51] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/d8fbe9beb28441                         
+                             6f7040e83ae07a06c1d08a5867                         
+                             d2d4d3707d1f8cff94adf2e6.m                         
+                             p4'                                                
+[12/31/26 00:29:52] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/d0caecdff04811                         
+                             263f7bba692ef9bc92cabd2ef8                         
+                             83e963ed84ea137fd5713b7e.m                         
+                             p4'                                                
+[12/31/26 00:29:53] INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/7df8b2b5674900                         
+                             150fdd89aa1c5d11f238e6593e                         
+                             fe89794051bc09b1dea9ade8.m                         
+                             p4'                                                
+[12/31/26 00:29:54] INFO     Animation 41 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/partial_movie_f                         
+                             iles/Lesson/b28d3d31eaa4b1                         
+                             20730a43c9231e50e7263b75ab                         
+                             bf549da059c6850d2c4dd848.m                         
+                             p4'                                                
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/heating-and-cooli                         
+                             ng-curves-video/media/vide                         
+                             os/heating_and_cooling_cur                         
+                             ves/720p16/Lesson.mp4'                             
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 42 animations                               
+A pot of ice water warms on a stove. ɐ pˈɑːt ʌv ˈaɪs wˈɔːɾɚ wˈɔːɹmz ˌɔn ɐ stˈoʊv.
+How could a graph show what happens as energy enters? hˌaʊ kʊd ɐ ɡɹˈæf ʃˈoʊ wʌt hˈæpənz æz ˈɛnɚdʒi ˈɛntɚz?
+A heating curve connects temperature with added thermal energy. ɐ hˈiːɾɪŋ kˈɜːv kənˈɛkts tˈɛmpɹɪtʃɚ wɪð ˈædᵻd θˈɜːməl ˈɛnɚdʒi.
+First, the ice warms while it remains solid. fˈɜːst, ðɪ ˈaɪs wˈɔːɹmz wˌaɪl ɪt ɹᵻmˈeɪnz sˈɑːlɪd.
+On a sloped segment, the temperature changes within one state. ˌɔn ɐ slˈoʊpt sˈɛɡmənt, ðə tˈɛmpɹɪtʃɚ tʃˈeɪndʒᵻz wɪðˌɪn wˈʌn stˈeɪt.
+As thermal energy enters, the temperature rises between phase changes. æz θˈɜːməl ˈɛnɚdʒi ˈɛntɚz, ðə tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz bᵻtwˌiːn fˈeɪz tʃˈeɪndʒᵻz.
+At the melting point, ice and liquid water can coexist. æt ðə mˈɛltɪŋ pˈɔɪnt, ˈaɪs ænd lˈɪkwɪd wˈɔːɾɚ kæn kˌoʊɛɡzˈɪst.
+During melting at fixed pressure, temperature stays constant. dˈʊɹɹɪŋ mˈɛltɪŋ æt fˈɪkst pɹˈɛʃɚ, tˈɛmpɹɪtʃɚ stˈeɪz kˈɑːnstənt.
+The plateau marks a phase change, not a temperature rise. ðə plætˈoʊ mˈɑːɹks ɐ fˈeɪz tʃˈeɪndʒ, nˌɑːɾə tˈɛmpɹɪtʃɚ ɹˈaɪz.
+A cooling curve shows temperature as thermal energy leaves. ɐ kˈuːlɪŋ kˈɜːv ʃˈoʊz tˈɛmpɹɪtʃɚɹ æz θˈɜːməl ˈɛnɚdʒi lˈiːvz.
+Sloped sections show cooling within one state. slˈoʊpt sˈɛkʃənz ʃˈoʊ kˈuːlɪŋ wɪðˌɪn wˈʌn stˈeɪt.
+A plateau can mark freezing while temperature stays constant. ɐ plætˈoʊ kæn mˈɑːɹk fɹˈiːzɪŋ wˌaɪl tˈɛmpɹɪtʃɚ stˈeɪz kˈɑːnstənt.
+Heating and cooling curves organize a sequence of changes. hˈiːɾɪŋ ænd kˈuːlɪŋ kˈɜːvz ˈɔːɹɡənˌaɪz ɐ sˈiːkwəns ʌv tʃˈeɪndʒᵻz.
+Slopes show temperature change; plateaus show phase changes. slˈoʊps ʃˈoʊ tˈɛmpɹɪtʃɚ tʃˈeɪndʒ; plætˈoʊz ʃˈoʊ fˈeɪz tʃˈeɪndʒᵻz.
+The curve helps us connect observations to a particle model. ðə kˈɜːv hˈɛlps ˌʌs kənˈɛkt ɑːbzɚvˈeɪʃənz tʊ ɐ pˈɑːɹɾɪkəl mˈɑːdəl.
+Pacing: 48.48s speech + 7.02s pauses = 55.50s
+Measured 168.3 effective WPM; slowing Kokoro speed 1.000 → 0.787, then remeasuring.
+A pot of ice water warms on a stove. ɐ pˈɑːt ʌv ˈaɪs wˈɔːɾɚ wˈɔːɹmz ˌɔn ɐ stˈoʊv.
+How could a graph show what happens as energy enters? hˌaʊ kʊd ɐ ɡɹˈæf ʃˈoʊ wʌt hˈæpənz æz ˈɛnɚdʒi ˈɛntɚz?
+A heating curve connects temperature with added thermal energy. ɐ hˈiːɾɪŋ kˈɜːv kənˈɛkts tˈɛmpɹɪtʃɚ wɪð ˈædᵻd θˈɜːməl ˈɛnɚdʒi.
+First, the ice warms while it remains solid. fˈɜːst, ðɪ ˈaɪs wˈɔːɹmz wˌaɪl ɪt ɹᵻmˈeɪnz sˈɑːlɪd.
+On a sloped segment, the temperature changes within one state. ˌɔn ɐ slˈoʊpt sˈɛɡmənt, ðə tˈɛmpɹɪtʃɚ tʃˈeɪndʒᵻz wɪðˌɪn wˈʌn stˈeɪt.
+As thermal energy enters, the temperature rises between phase changes. æz θˈɜːməl ˈɛnɚdʒi ˈɛntɚz, ðə tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz bᵻtwˌiːn fˈeɪz tʃˈeɪndʒᵻz.
+At the melting point, ice and liquid water can coexist. æt ðə mˈɛltɪŋ pˈɔɪnt, ˈaɪs ænd lˈɪkwɪd wˈɔːɾɚ kæn kˌoʊɛɡzˈɪst.
+During melting at fixed pressure, temperature stays constant. dˈʊɹɹɪŋ mˈɛltɪŋ æt fˈɪkst pɹˈɛʃɚ, tˈɛmpɹɪtʃɚ stˈeɪz kˈɑːnstənt.
+The plateau marks a phase change, not a temperature rise. ðə plætˈoʊ mˈɑːɹks ɐ fˈeɪz tʃˈeɪndʒ, nˌɑːɾə tˈɛmpɹɪtʃɚ ɹˈaɪz.
+A cooling curve shows temperature as thermal energy leaves. ɐ kˈuːlɪŋ kˈɜːv ʃˈoʊz tˈɛmpɹɪtʃɚɹ æz θˈɜːməl ˈɛnɚdʒi lˈiːvz.
+Sloped sections show cooling within one state. slˈoʊpt sˈɛkʃənz ʃˈoʊ kˈuːlɪŋ wɪðˌɪn wˈʌn stˈeɪt.
+A plateau can mark freezing while temperature stays constant. ɐ plætˈoʊ kæn mˈɑːɹk fɹˈiːzɪŋ wˌaɪl tˈɛmpɹɪtʃɚ stˈeɪz kˈɑːnstənt.
+Heating and cooling curves organize a sequence of changes. hˈiːɾɪŋ ænd kˈuːlɪŋ kˈɜːvz ˈɔːɹɡənˌaɪz ɐ sˈiːkwəns ʌv tʃˈeɪndʒᵻz.
+Slopes show temperature change; plateaus show phase changes. slˈoʊps ʃˈoʊ tˈɛmpɹɪtʃɚ tʃˈeɪndʒ; plætˈoʊz ʃˈoʊ fˈeɪz tʃˈeɪndʒᵻz.
+The curve helps us connect observations to a particle model. ðə kˈɜːv hˈɛlps ˌʌs kənˈɛkt ɑːbzɚvˈeɪʃənz tʊ ɐ pˈɑːɹɾɪkəl mˈɑːdəl.
+Pacing: 64.75s speech + 7.00s pauses = 71.75s
+5 scenes, 15 captions, measured 71.75s, peak -2.6 dBFS
+Pacing audit: 71.75s video, 57.92s speech, 13.83s silence (19.3%), longest 1.04s, 0 unexplained pauses >2s, 5 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/heating-and-cooling-curves-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 28 review item(s), 1 info item(s).
+Animation 1: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                              Animation 3: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 3: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 106.29it/s]                                                                                        Animation 5: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 5: Transform(Text('')), etc.:  77%|███████▋  | 10/13 [00:00<00:00, 97.96it/s]                                                                                       Animation 7: FadeOut(Text('A familiar warming example')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                               Animation 8: FadeIn(Text('Sloped sections')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                   Animation 9: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 9: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 115.97it/s]                                                                                        Animation 11: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                               Animation 13: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 13: Transform(Text('')), etc.:  77%|███████▋  | 10/13 [00:00<00:00, 97.98it/s]                                                                                        Animation 15: FadeOut(Text('Sloped sections')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 16: FadeIn(Text('A plateau during melting')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 18: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 18: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 109.92it/s]                                                                                         Animation 20: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 20: Transform(Text('')), etc.:  62%|██████▏   | 8/13 [00:00<00:00, 78.91it/s]                                                                                       Animation 22: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 22: Transform(Text('')), etc.:  54%|█████▍    | 7/13 [00:00<00:00, 69.72it/s]                                                                                       Animation 24: FadeOut(Text('A plateau during melting')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                              Animation 25: FadeIn(Text('Cooling follows the same idea')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                  Animation 27: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 27: Transform(Text('')), etc.:  69%|██████▉   | 9/13 [00:00<00:00, 80.17it/s]                                                                                       Animation 29: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 29: Transform(Text('')), etc.:  62%|██████▏   | 8/13 [00:00<00:00, 77.24it/s]                                                                                       Animation 31: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 31: Transform(Text('')), etc.:  69%|██████▉   | 9/13 [00:00<00:00, 83.12it/s]                                                                                       Animation 33: FadeOut(Text('Cooling follows the same idea')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                   Animation 34: FadeIn(Text('Read the whole curve')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 36: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 36: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 109.46it/s]                                                                                         Animation 38: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 38: Transform(Text('')), etc.:  62%|██████▏   | 8/13 [00:00<00:00, 78.83it/s]                                                                                       Animation 40: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 40: Transform(Text('')), etc.:  62%|██████▏   | 8/13 [00:00<00:00, 77.86it/s]                                                                                       

@@ -1,0 +1,111 @@
+{
+  "id": "comparing-fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 4.NF.A.2 (foundational prerequisite reinforcement)",
+  "learningObjective": "Compare two fractions by renaming them with a common denominator and find the difference between the distances.",
+  "wordProblem": {
+    "context": [
+      "Gregory walks ",
+      {
+        "strong": "3/4 mile"
+      },
+      ". Alex walks ",
+      {
+        "strong": "2/3 mile"
+      },
+      "."
+    ],
+    "question": "Who walks farther and by how much?"
+  },
+  "vocabulary": [
+    {
+      "term": "Compare",
+      "meaning": "Decide how two quantities are related in size."
+    },
+    {
+      "term": "Common denominator",
+      "meaning": "A shared denominator that names equal-sized parts."
+    },
+    {
+      "term": "Difference",
+      "meaning": "The amount between two values."
+    }
+  ],
+  "topic": "Comparing Fractions",
+  "references": [
+    {
+      "id": "problem",
+      "source": "User-provided Mathematics Unit 01 problem",
+      "text": "Gregory walks 3/4 mile. Alex walks 2/3 mile. Who walks farther and by how much?",
+      "section": "Lesson word problem",
+      "approved": false
+    },
+    {
+      "id": "ma-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "text": "Compare two fractions with different numerators and different denominators by creating common denominators or numerators, or by comparing to a benchmark fraction.",
+      "section": "4.NF.A.2 (foundational prerequisite reinforcement)",
+      "approved": true
+    }
+  ],
+  "units": ["mile"],
+  "fractionCalculation": {
+    "operation": "compare",
+    "left": {
+      "numerator": 3,
+      "denominator": 4
+    },
+    "right": {
+      "numerator": 2,
+      "denominator": 3
+    },
+    "result": {
+      "numerator": 1,
+      "denominator": 12
+    },
+    "leftUnit": "mile",
+    "rightUnit": "mile",
+    "resultUnit": "mile",
+    "commonDenominator": 12,
+    "convertedLeft": {
+      "numerator": 9,
+      "denominator": 12
+    },
+    "convertedRight": {
+      "numerator": 8,
+      "denominator": 12
+    },
+    "comparison": "left-greater"
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "compare",
+      "left": {
+        "numerator": 5,
+        "denominator": 8
+      },
+      "right": {
+        "numerator": 3,
+        "denominator": 4
+      },
+      "result": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "leftUnit": "mile",
+      "rightUnit": "mile",
+      "resultUnit": "mile",
+      "commonDenominator": 8,
+      "convertedLeft": {
+        "numerator": 5,
+        "denominator": 8
+      },
+      "convertedRight": {
+        "numerator": 6,
+        "denominator": 8
+      },
+      "comparison": "right-greater"
+    }
+  ]
+}

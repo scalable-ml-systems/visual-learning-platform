@@ -1,0 +1,72 @@
+{
+  "id": "comparing-unit-prices",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Compare two notebook packages by finding and interpreting the cost per notebook.",
+  "wordProblem": {
+    "context": [
+      "A pack of ",
+      {
+        "strong": "4 notebooks costs $6.00"
+      },
+      ". A pack of ",
+      {
+        "strong": "6 notebooks costs $8.40"
+      },
+      "."
+    ],
+    "question": "Which pack offers the lower price per notebook?"
+  },
+  "vocabulary": [
+    {
+      "term": "Unit price",
+      "meaning": "The cost for one item."
+    },
+    {
+      "term": "Per",
+      "meaning": "For each one item."
+    },
+    {
+      "term": "For every",
+      "meaning": "Words that show how a quantity pairs with each group of another quantity."
+    }
+  ],
+  "topic": "Comparing Unit Prices",
+  "units": ["cents", "notebooks", "cents per notebook"],
+  "references": [
+    {
+      "id": "unit-price-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "approved": true,
+      "text": "Understand the concept of a unit rate a/b associated with a ratio a:b with b ≠ 0, and use rate language in the context of a ratio relationship, including the use of units. For example: We paid $75 for 15 hamburgers, which is a rate of five dollars per hamburger.",
+      "section": "Grade 6, Ratios and Proportional Relationships, 6.RP.A.2"
+    }
+  ],
+  "ratioCalculations": [
+    {
+      "kind": "compare-unit-rates",
+      "firstTotalCents": 600,
+      "firstCount": 4,
+      "firstUnitCents": 150,
+      "secondTotalCents": 840,
+      "secondCount": 6,
+      "secondUnitCents": 140,
+      "lower": "second",
+      "differenceCents": 10,
+      "itemUnit": "notebook"
+    }
+  ],
+  "claimEvidence": [],
+  "ratioReviewCalculations": [
+    {
+      "kind": "unit-rate",
+      "amount": 400,
+      "count": 5,
+      "resultNumerator": 80,
+      "resultDenominator": 1,
+      "amountUnit": "cents",
+      "countUnit": "pen"
+    }
+  ]
+}

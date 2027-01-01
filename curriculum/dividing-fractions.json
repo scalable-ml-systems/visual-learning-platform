@@ -1,0 +1,91 @@
+{
+  "id": "dividing-fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.NS.A.1 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Use equal-sized groups to find how many one-quarter-liter bottles can be filled from one and one-half liters.",
+  "wordProblem": {
+    "context": [
+      "Gregory has ",
+      {
+        "strong": "1 1/2 liters of juice"
+      },
+      ". Each bottle holds ",
+      {
+        "strong": "1/4 liter"
+      },
+      "."
+    ],
+    "question": "How many bottles can he fill?"
+  },
+  "vocabulary": [
+    {
+      "term": "Quotient",
+      "meaning": "The result of division."
+    },
+    {
+      "term": "Divisor",
+      "meaning": "The number that tells the size of each group."
+    },
+    {
+      "term": "Mixed number",
+      "meaning": "A whole number and a fraction written together."
+    }
+  ],
+  "topic": "Dividing Fractions",
+  "references": [
+    {
+      "id": "problem",
+      "source": "User-provided Mathematics Unit 01 problem",
+      "text": "Gregory has 1 1/2 liters of juice. Each bottle holds 1/4 liter. How many bottles can he fill?",
+      "section": "Lesson word problem",
+      "approved": false
+    },
+    {
+      "id": "ma-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "text": "Interpret and compute quotients of fractions, and solve word problems involving division of fractions by fractions, e.g., by using visual fraction models and equations to represent the problem.",
+      "section": "6.NS.A.1 (Grade 6 prerequisite reinforcement)",
+      "approved": true
+    }
+  ],
+  "units": ["liter", "bottle"],
+  "fractionCalculation": {
+    "operation": "divide",
+    "left": {
+      "numerator": 3,
+      "denominator": 2
+    },
+    "right": {
+      "numerator": 1,
+      "denominator": 4
+    },
+    "result": {
+      "numerator": 6,
+      "denominator": 1
+    },
+    "leftUnit": "liter",
+    "rightUnit": "liter per bottle",
+    "resultUnit": "bottle"
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "divide",
+      "left": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "right": {
+        "numerator": 1,
+        "denominator": 8
+      },
+      "result": {
+        "numerator": 4,
+        "denominator": 1
+      },
+      "leftUnit": "liter",
+      "rightUnit": "liter per bottle",
+      "resultUnit": "bottle"
+    }
+  ]
+}

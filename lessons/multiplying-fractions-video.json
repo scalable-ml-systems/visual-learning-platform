@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "multiplying-fractions",
+  "title": "Multiplying Fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 5.NF.B.4 (foundational prerequisite reinforcement)",
+  "learningObjective": "Model one half of three fourths as an area and calculate the resulting fraction of a cup.",
+  "concept": {
+    "term": "A fraction of a quantity",
+    "meaning": "Multiplying by a fraction finds that fraction of a quantity.",
+    "explanation": "Half of three fourths is found by splitting the three fourths into two equal groups. One group is three eighths."
+  },
+  "wordProblem": {
+    "context": [
+      "A recipe requires ",
+      {
+        "strong": "3/4 cup of milk"
+      },
+      ". Gregory makes ",
+      {
+        "strong": "half the recipe"
+      },
+      "."
+    ],
+    "question": "How much milk does he need?"
+  },
+  "units": ["cup"],
+  "importantInformation": [
+    [
+      "A full recipe needs ",
+      {
+        "strong": "3/4 cup"
+      },
+      " of milk."
+    ],
+    [
+      "Gregory makes ",
+      {
+        "strong": "1/2"
+      },
+      " of the recipe."
+    ],
+    ["We need half of the 3/4-cup quantity."]
+  ],
+  "vocabulary": [
+    {
+      "term": "Product",
+      "meaning": "The result of multiplication."
+    },
+    {
+      "term": "Factor",
+      "meaning": "A number multiplied by another number."
+    },
+    {
+      "term": "Fraction of a quantity",
+      "meaning": "A part found by multiplying a quantity by a fraction."
+    }
+  ],
+  "reviewQuestions": [
+    "What amount of milk does the full recipe use, and what fraction is Gregory making?",
+    "Which operation finds one half of the recipe amount?",
+    "How does the area model show that one half of 3/4 is 3/8?",
+    "What is two thirds of 3/4 cup?"
+  ],
+  "expectedAnswers": [
+    "The full recipe uses 3/4 cup. Gregory makes 1/2 of that recipe.",
+    "Multiplication, because we are finding one fraction of another quantity.",
+    "The 3/4 cup is split into two equal groups. One group is 3/8 cup, so 1/2 \u00d7 3/4 = 3/8.",
+    "Two thirds of 3/4 cup is 1/2 cup."
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 1
+  },
+  "scenes": [
+    {
+      "title": "The recipe amount",
+      "lines": [
+        "The full recipe uses three fourths cup of milk.",
+        "Gregory makes half of the recipe.",
+        "How much milk should he measure?"
+      ],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "The full recipe uses three fourths cup of milk.",
+          "reference": "problem"
+        },
+        {
+          "action": "known",
+          "visual": "Gregory makes half of the recipe.",
+          "reference": "problem"
+        },
+        {
+          "action": "find",
+          "visual": "How much milk should he measure?",
+          "reference": "problem"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "question"]
+    },
+    {
+      "title": "Choose multiplication",
+      "lines": [
+        "We are finding one fraction of a quantity.",
+        "That calls for multiplication.",
+        "The first factor is one half."
+      ],
+      "storyboard": [
+        {
+          "action": "fraction_of",
+          "visual": "We are finding one fraction of a quantity.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "operation",
+          "visual": "That calls for multiplication.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "first_factor",
+          "visual": "The first factor is one half.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "concept", "sentence"]
+    },
+    {
+      "title": "Show three fourths",
+      "lines": [
+        "The full amount is three fourths cup.",
+        "We show it as three of four equal columns.",
+        "A second split divides those three columns into two equal rows."
+      ],
+      "storyboard": [
+        {
+          "action": "show_quantity",
+          "visual": "The full amount is three fourths cup.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "quarters",
+          "visual": "We show it as three of four equal columns.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "split_half",
+          "visual": "A second split divides those three columns into two equal rows.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "concept", "sentence"]
+    },
+    {
+      "title": "Find half the amount",
+      "lines": [
+        "The whole grid has eight equal parts.",
+        "Three parts are in one half of the shaded amount.",
+        "One half times three fourths equals three eighths."
+      ],
+      "storyboard": [
+        {
+          "action": "grid_parts",
+          "visual": "The whole grid has eight equal parts.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "select_half",
+          "visual": "Three parts are in one half of the shaded amount.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "equation",
+          "visual": "One half times three fourths equals three eighths.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "concept"]
+    },
+    {
+      "title": "Check and transfer",
+      "lines": [
+        "Gregory needs three eighths cup of milk.",
+        "Three eighths is half of three fourths.",
+        "Two thirds of three fourths cup is one half cup."
+      ],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Gregory needs three eighths cup of milk.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "check",
+          "visual": "Three eighths is half of three fourths.",
+          "reference": "ma-standard"
+        },
+        {
+          "action": "transfer",
+          "visual": "Two thirds of three fourths cup is one half cup.",
+          "reference": "ma-standard"
+        }
+      ],
+      "pauseTypes": ["sentence", "sentence", "sentence"]
+    }
+  ],
+  "fractionCalculation": {
+    "operation": "multiply",
+    "left": {
+      "numerator": 1,
+      "denominator": 2
+    },
+    "right": {
+      "numerator": 3,
+      "denominator": 4
+    },
+    "result": {
+      "numerator": 3,
+      "denominator": 8
+    },
+    "leftUnit": "unitless",
+    "rightUnit": "cup",
+    "resultUnit": "cup"
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "multiply",
+      "left": {
+        "numerator": 2,
+        "denominator": 3
+      },
+      "right": {
+        "numerator": 3,
+        "denominator": 4
+      },
+      "result": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "leftUnit": "unitless",
+      "rightUnit": "cup",
+      "resultUnit": "cup"
+    }
+  ],
+  "animation": {
+    "source": "multiplying_fractions.py",
+    "scene": "Lesson",
+    "labels": ["Given amount", "Fraction", "Result"]
+  },
+  "video": "/videos/multiplying-fractions.mp4",
+  "captions": "/videos/multiplying-fractions.vtt",
+  "poster": "/videos/multiplying-fractions.jpg",
+  "durationSeconds": 43.5625
+}

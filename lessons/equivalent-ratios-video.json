@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "equivalent-ratios",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.3 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.",
+  "wordProblem": {
+    "context": [
+      "A juice recipe uses ",
+      {
+        "strong": "2 cups of concentrate"
+      },
+      " and ",
+      {
+        "strong": "5 cups of water"
+      },
+      "."
+    ],
+    "question": "How much water is needed for 6 cups of concentrate?"
+  },
+  "vocabulary": [
+    {
+      "term": "Equivalent ratios",
+      "meaning": "Ratios that describe the same relationship at different scales."
+    },
+    {
+      "term": "Ratio table",
+      "meaning": "A table that lists matching quantities in equivalent ratios."
+    },
+    {
+      "term": "Scale factor",
+      "meaning": "The number used to multiply both quantities in a ratio."
+    }
+  ],
+  "units": ["cups"],
+  "ratioCalculations": [
+    {
+      "kind": "scaled-ratio",
+      "first": 2,
+      "second": 5,
+      "targetFirst": 6,
+      "resultSecond": 15
+    }
+  ],
+  "visualGeometry": [
+    {
+      "kind": "equal-unit-size",
+      "id": "cup-unit-dimensions",
+      "unit": "cups",
+      "dimensions": [0.48, 0.48],
+      "sourceEvidence": "Square(.48, color=BLUE, fill_opacity=.85) | Square(.48, color=AMBER, fill_opacity=.85)"
+    },
+    {
+      "kind": "ratio-scale",
+      "id": "recipe-ratio-scale",
+      "before": [2, 5],
+      "after": [6, 15],
+      "scaleFactor": 3,
+      "sourceEvidence": "(\"0\", \"2\", \"4\", \"6\")"
+    }
+  ],
+  "title": "Equivalent Ratios",
+  "concept": {
+    "term": "Scaling both quantities",
+    "meaning": "Use a ratio table and double number line to scale a recipe while keeping the relationship between concentrate and water equivalent.",
+    "explanation": "Multiply both quantities by the same factor to keep their relationship equivalent."
+  },
+  "importantInformation": [
+    [
+      "Known information: ",
+      {
+        "strong": "2 cups of concentrate and 5 cups of water"
+      }
+    ],
+    ["Find the water that matches 6 cups of concentrate."]
+  ],
+  "narration": {
+    "voice": "af_heart",
+    "speed": 0.76
+  },
+  "durationSeconds": 159.9375,
+  "animation": {
+    "source": "equivalent_ratios.py",
+    "scene": "EquivalentRatios",
+    "labels": ["Concentrate", "Water"]
+  },
+  "scenes": [
+    {
+      "title": "The real-world question",
+      "lines": [
+        "A juice recipe pairs two cups of concentrate with five cups of water.",
+        "We want to make a larger batch with six cups of concentrate.",
+        "Each pair describes one recipe mixture.",
+        "Concentrate is one quantity, and water is the other.",
+        "The units are cups on both sides."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A juice recipe pairs two cups of concentrate with five cups of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "introduce",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: We want to make a larger batch with six cups of concentrate.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each pair describes one recipe mixture.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Concentrate is one quantity, and water is the other.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The units are cups on both sides.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "What we know",
+      "lines": [
+        "The known ratio is two cups of concentrate for every five cups of water.",
+        "The question asks how much water matches six cups of concentrate.",
+        "We are finding a matching amount of water.",
+        "The concentrate increases from two cups to six cups.",
+        "That is three equal copies of the original amount."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The known ratio is two cups of concentrate for every five cups of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "known",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The question asks how much water matches six cups of concentrate.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: We are finding a matching amount of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The concentrate increases from two cups to six cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That is three equal copies of the original amount.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Build a visual model",
+      "lines": [
+        "Show two cups and five cups as matching lengths.",
+        "A ratio table keeps each pair lined up.",
+        "The table keeps the paired quantities in the same row.",
+        "Two cups matches five cups.",
+        "The row helps us track both quantities together."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "table",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Show two cups and five cups as matching lengths.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "table",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: A ratio table keeps each pair lined up.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The table keeps the paired quantities in the same row.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Two cups matches five cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The row helps us track both quantities together.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Use the relationship",
+      "lines": [
+        "Two cups becomes six cups by multiplying by three.",
+        "To keep the ratio equivalent, multiply the water by three too.",
+        "The scale factor is three.",
+        "If only one quantity changed, the mixture would change.",
+        "So both sides of the ratio must grow by three."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "scale",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Two cups becomes six cups by multiplying by three.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "scale",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: To keep the ratio equivalent, multiply the water by three too.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The scale factor is three.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: If only one quantity changed, the mixture would change.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: So both sides of the ratio must grow by three.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Check the result",
+      "lines": [
+        "Five cups times three equals fifteen cups.",
+        "The double number line shows the same scale on both sides.",
+        "The number line shows two, four, and six concentrate cups.",
+        "The matching water amounts are five, ten, and fifteen cups.",
+        "Each step follows the same scale."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "line",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Five cups times three equals fifteen cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "line",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The double number line shows the same scale on both sides.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The number line shows two, four, and six concentrate cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The matching water amounts are five, ten, and fifteen cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Each step follows the same scale.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Connect the representation",
+      "lines": [
+        "The scaled ratio is six cups of concentrate to fifteen cups of water.",
+        "The total mixture would have twenty-one cups.",
+        "Fifteen cups is the corresponding water amount.",
+        "The original and new ratios are two to five and six to fifteen.",
+        "Both quantities were multiplied by three."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "calculate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The scaled ratio is six cups of concentrate to fifteen cups of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "calculate",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The total mixture would have twenty-one cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Fifteen cups is the corresponding water amount.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The original and new ratios are two to five and six to fifteen.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Both quantities were multiplied by three.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Explain the language",
+      "lines": [
+        "For every two cups of concentrate, the recipe uses five cups of water.",
+        "The word for connects the matching amounts.",
+        "For every two concentrate cups, there are five water cups.",
+        "This phrase keeps each paired amount together.",
+        "The larger batch keeps the same recipe relationship."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: For every two cups of concentrate, the recipe uses five cups of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "per",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The word for connects the matching amounts.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: For every two concentrate cups, there are five water cups.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: This phrase keeps each paired amount together.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The larger batch keeps the same recipe relationship.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Does it make sense?",
+      "lines": [
+        "Both quantities grew by the same factor, three.",
+        "That keeps the mixture relationship the same.",
+        "Compare the two ratios by dividing each second quantity by the first.",
+        "Five divided by two and fifteen divided by six both equal two and one half.",
+        "That is the same amount of water per concentrate cup."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "check",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Both quantities grew by the same factor, three.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "check",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: That keeps the mixture relationship the same.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Compare the two ratios by dividing each second quantity by the first.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: Five divided by two and fifteen divided by six both equal two and one half.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: That is the same amount of water per concentrate cup.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    },
+    {
+      "title": "Answer the question",
+      "lines": [
+        "The recipe needs fifteen cups of water.",
+        "Six cups of concentrate and fifteen cups of water make an equivalent ratio.",
+        "The six-to-fifteen ratio matches the original recipe.",
+        "The batch uses three times as much of each ingredient.",
+        "So the required water amount is fifteen cups."
+      ],
+      "pauseTypes": ["concept", "sentence", "sentence", "sentence", "sentence"],
+      "storyboard": [
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: The recipe needs fifteen cups of water.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "answer",
+          "visual": "Animate the quantities and mathematical relationship while the narration explains: Six cups of concentrate and fifteen cups of water make an equivalent ratio.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The six-to-fifteen ratio matches the original recipe.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: The batch uses three times as much of each ingredient.",
+          "reference": "equivalent-ratios-standard"
+        },
+        {
+          "action": "develop",
+          "visual": "Highlight the current quantities and advance the visual explanation while saying: So the required water amount is fifteen cups.",
+          "reference": "equivalent-ratios-standard"
+        }
+      ]
+    }
+  ],
+  "video": "/videos/equivalent-ratios.mp4",
+  "captions": "/videos/equivalent-ratios.vtt",
+  "poster": "/videos/equivalent-ratios.jpg",
+  "reviewQuestions": [
+    "What recipe quantities are known?",
+    "What operation scales 2 cups of concentrate to 6 cups?",
+    "Why must the water amount be scaled by the same factor?",
+    "If a mix uses 1 cup of concentrate for every 4 cups of water, how much water matches 3 cups of concentrate?"
+  ],
+  "expectedAnswers": [
+    "The recipe uses 2 cups of concentrate and 5 cups of water.",
+    "Multiply by 3.",
+    "Multiplying both quantities by the same factor keeps the ratio equivalent.",
+    "It needs 12 cups of water."
+  ],
+  "ratioReviewCalculations": [
+    {
+      "kind": "scaled-ratio",
+      "first": 1,
+      "second": 4,
+      "targetFirst": 3,
+      "resultSecond": 12
+    }
+  ]
+}

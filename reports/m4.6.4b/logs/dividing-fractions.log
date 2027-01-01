@@ -1,0 +1,549 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:27:21] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/c08b                         
+                             22895f4501abc5f0f2974e53a8                         
+                             9012ff69dd602aff192d70788a                         
+                             971d180c.mp4'                                      
+[12/31/26 00:27:22] INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/634d                         
+                             ca7f59a17fe2ab50f3620b7b01                         
+                             db01422c7f4ec6bd8915401100                         
+                             37792b18.mp4'                                      
+                    INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/26f6                         
+                             dcdd2799aa8cca3069c9f96a7f                         
+                             a687c74ac5be876da65a9b4cd8                         
+                             fa047072.mp4'                                      
+                    INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/cc4b                         
+                             653ff72c6072d337c3f2c11d4d                         
+                             bc1cc57ba3f58e66502c5c14eb                         
+                             282777c8.mp4'                                      
+[12/31/26 00:27:23] INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/8fdd                         
+                             da5b095d4721f290b2331e9d56                         
+                             6cec5b0dfac4aeeb65967952e6                         
+                             f5455693.mp4'                                      
+                    INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/8fc6                         
+                             5ebf406cc79cefc90331995604                         
+                             be895cd9f312c04976d5dda76e                         
+                             a14ca114.mp4'                                      
+[12/31/26 00:27:24] INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/cae8                         
+                             1ac1e9e331f46375f907106a55                         
+                             46fb86520fc84f50ee29a13cae                         
+                             e6f51020.mp4'                                      
+                    INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/c550                         
+                             1f340dbf604b4871a2760bf5a4                         
+                             e307c48e6991d94002248662cc                         
+                             69235bae.mp4'                                      
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/12c9                         
+                             a55716b43b5db34f8dd192db23                         
+                             35bf5cc34d6db9de1766ff0fe8                         
+                             3cd98f7c.mp4'                                      
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/daad                         
+                             216770c96f27924b9c5791a1fb                         
+                             3b43aad0081f291be579e20beb                         
+                             34e04f02.mp4'                                      
+                    INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d2a1                         
+                             20ffae566d46d6052fb82d7fc7                         
+                             591e2b585d4e1ac5fa8a50276e                         
+                             9676839a.mp4'                                      
+[12/31/26 00:27:25] INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d0da                         
+                             e69d3cdab3ab305f8d37b9d1ce                         
+                             9110e7e0c77bb16af859a99019                         
+                             d9872e05.mp4'                                      
+                    INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/b60a                         
+                             a86630dde95af4ff5cc39f78fe                         
+                             60369d5a527087db144054966c                         
+                             781cb0df.mp4'                                      
+[12/31/26 00:27:26] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/9fe2                         
+                             407fabaadc6e3404a93c58a0fe                         
+                             bbe2cabcdaaa976a56cd057c3b                         
+                             bcd19c65.mp4'                                      
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/444c                         
+                             c1c9246e452f70a5a153b2b568                         
+                             4faa417dd640e63d15f0496f95                         
+                             95217e2d.mp4'                                      
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/63bd                         
+                             b7771cfcc2785884b7a90fe7db                         
+                             dd3fcea26b9c24e715ac3286cb                         
+                             a4cfea30.mp4'                                      
+[12/31/26 00:27:27] INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/8df0                         
+                             58055fe443521f2d340ee44776                         
+                             a771e3a5d8d9786e028d4f0346                         
+                             50a5d8ea.mp4'                                      
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d336                         
+                             6fa977de23d57451349ceb5498                         
+                             5007dd0277d9847c6fc72e8e29                         
+                             20e5ea17.mp4'                                      
+                    INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/57a5                         
+                             f196c135be7c9ab985d0cddc70                         
+                             de9fa389a68b3061a849a6f3af                         
+                             86b49526.mp4'                                      
+                    INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/9463                         
+                             ffa8420425d442c35baedc56db                         
+                             34a6f869f210b9d798c2529999                         
+                             2fef30ad.mp4'                                      
+[12/31/26 00:27:28] INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d18b                         
+                             1477474573585e271c2b351a91                         
+                             3a4aa712d9fcded242fb277b2d                         
+                             9783656c.mp4'                                      
+                    INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/5c59                         
+                             d91e01d3543f462610fab2755a                         
+                             42f5d5dfc46096f21fd5574c95                         
+                             6f18df78.mp4'                                      
+[12/31/26 00:27:29] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d922                         
+                             2e4eec7a5e12b43a7185c2de75                         
+                             086fc6ca1b278d51dfc20eafc9                         
+                             d2104445.mp4'                                      
+                    INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/94c7                         
+                             b55cda536de5e2ec736acc8013                         
+                             51cbc50e5d3b47d27fd3447def                         
+                             f977d47c.mp4'                                      
+[12/31/26 00:27:30] INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/5be5                         
+                             f89bd1b2f923205aca37641f43                         
+                             523a4985df2e48f94e128fd487                         
+                             0c422bd2.mp4'                                      
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/bdb0                         
+                             12e522d5b7ffd877c2969c3995                         
+                             825759d7072553e8bd560c1585                         
+                             2f51c319.mp4'                                      
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/6842                         
+                             0b2c3e003834ead3ea879a8fb6                         
+                             2f1fee62167327eb4bc754c015                         
+                             b985937a.mp4'                                      
+                    INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/4f0c                         
+                             a7a981a288e471b596af64580e                         
+                             63f8837ebbadb184adfe6c84fc                         
+                             8e4c7aae.mp4'                                      
+[12/31/26 00:27:31] INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/2a70                         
+                             a1d5309b5a009c0c33c892f5f2                         
+                             b39005f2e6d025c140d4cc04cc                         
+                             2ece8ee9.mp4'                                      
+                    INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/5667                         
+                             93801c885367ab4f7549318646                         
+                             fcb1fea36ab2d9ed1f2487af1c                         
+                             e2a4cab5.mp4'                                      
+[12/31/26 00:27:32] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/20b6                         
+                             7e3e3c18c7e92f651ca363d2e2                         
+                             facf700b36f08d3bbfb16306c8                         
+                             859d4a9d.mp4'                                      
+                    INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/aed0                         
+                             565e28c53fc47dc4169a514dd8                         
+                             faa25afef686385de0ca3155cd                         
+                             e71f80b6.mp4'                                      
+[12/31/26 00:27:33] INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/c7bb                         
+                             69bbd28b99546daae14ae3ad3b                         
+                             20ff577d4a24691a5a930f49c0                         
+                             604e5e86.mp4'                                      
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/3430                         
+                             948276eeb9446d304633bde27e                         
+                             ee33a8e86f211983376a49955c                         
+                             f0d09c5c.mp4'                                      
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/5f5f                         
+                             5c66df2b87945dab22a14d3952                         
+                             d19700b25db9bf4513d6e4a06d                         
+                             6f45043b.mp4'                                      
+[12/31/26 00:27:34] INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/4ac8                         
+                             2237d304cc8cd8cadcbd245846                         
+                             bdb3c2918ffea6ab544f154ee9                         
+                             a27faf04.mp4'                                      
+                    INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/a13a                         
+                             5fd9924c2f35793aabfbf9abc4                         
+                             df4145b153328d7a4641f609c6                         
+                             53fdcc0f.mp4'                                      
+                    INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d9f3                         
+                             ae33d9e05423f58975adb8e14e                         
+                             aab57fba822e1bfa18b03eb4de                         
+                             c199e406.mp4'                                      
+[12/31/26 00:27:35] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/a653                         
+                             413ff6857dd18f2d5666e8d3c5                         
+                             39c733e3f35ac2151be62adb0c                         
+                             4f2f6663.mp4'                                      
+[12/31/26 00:27:36] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/a011                         
+                             1e0eb5ea583c06138172d770e8                         
+                             3b728c6fbc30cc16cbce180f75                         
+                             81308943.mp4'                                      
+[12/31/26 00:27:37] INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/parti                         
+                             al_movie_files/Lesson/d1a2                         
+                             2fd7cc0de3a29d78064d04e166                         
+                             da4d8052777fce9eda7c89bc75                         
+                             b4d512df.mp4'                                      
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/dividing-fraction                         
+                             s-video/media/videos/divid                         
+                             ing_fractions/720p16/Lesso                         
+                             n.mp4'                                             
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 41 animations                               
+Gregory has one and one half liters of juice. ɡɹˈɛɡɚɹi hɐz wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz ʌv dʒˈuːs.
+Each bottle holds one fourth liter. ˈiːtʃ bˈɑːɾəl hˈoʊldz wˈʌn fˈɔːɹθ lˈiːɾɚ.
+How many bottles can he fill? hˌaʊ mˈɛni bˈɑːɾəlz kæn hiː fˈɪl?
+We know the total amount and the size of each group. wiː nˈoʊ ðə tˈoʊɾəl ɐmˈaʊnt ænd ðə sˈaɪz ʌv ˈiːtʃ ɡɹˈuːp.
+Division counts how many equal groups fit. dᵻvˈɪʒən kˈaʊnts hˌaʊ mˈɛni ˈiːkwəl ɡɹˈuːps fˈɪt.
+Each group here is one quarter liter. ˈiːtʃ ɡɹˈuːp hˈɪɹ ɪz wˈʌn kwˈɔːɹɾɚ lˈiːɾɚ.
+One and one half liters equals six fourth-liters. wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz ˈiːkwəlz sˈɪks fˈɔːɹθlˈiːɾɚz.
+Each fourth-liter is one bottle-sized group. ˈiːtʃ fˈɔːɹθlˈiːɾɚɹ ɪz wˈʌn bˈɑːɾəlsˈaɪzd ɡɹˈuːp.
+The same group size continues across the full amount. ðə sˈeɪm ɡɹˈuːp sˈaɪz kəntˈɪnjuːz əkɹˌɑːs ðə fˈʊl ɐmˈaʊnt.
+We divide three halves by one fourth. wiː dᵻvˈaɪd θɹˈiː hˈævz baɪ wˈʌn fˈɔːɹθ.
+The quotient is six. ðə kwˈoʊʃənt ɪz sˈɪks.
+The unit is bottles because liters divide by liters per bottle. ðə jˈuːnɪt ɪz bˈɑːɾəlz bɪkˈʌz lˈiːɾɚz dᵻvˈaɪd baɪ lˈiːɾɚz pɜː bˈɑːɾəl.
+Gregory can fill six bottles. ɡɹˈɛɡɚɹi kæn fˈɪl sˈɪks bˈɑːɾəlz.
+Six fourth-liters use six fourths, or one and one half liters. sˈɪks fˈɔːɹθlˈiːɾɚz jˈuːs sˈɪks fˈɔːɹθs, ɔːɹ wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz.
+Half a liter fills four bottles that each hold one eighth liter. hˈæf ɐ lˈiːɾɚ fˈɪlz fˈɔːɹ bˈɑːɾəlz ðæt ˈiːtʃ hˈoʊld wˈʌn ˈeɪtθ lˈiːɾɚ.
+Pacing: 36.62s speech + 7.44s pauses = 44.06s
+Measured 195.0 effective WPM; slowing Kokoro speed 1.000 → 0.680, then remeasuring.
+Gregory has one and one half liters of juice. ɡɹˈɛɡɚɹi hɐz wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz ʌv dʒˈuːs.
+Each bottle holds one fourth liter. ˈiːtʃ bˈɑːɾəl hˈoʊldz wˈʌn fˈɔːɹθ lˈiːɾɚ.
+How many bottles can he fill? hˌaʊ mˈɛni bˈɑːɾəlz kæn hiː fˈɪl?
+We know the total amount and the size of each group. wiː nˈoʊ ðə tˈoʊɾəl ɐmˈaʊnt ænd ðə sˈaɪz ʌv ˈiːtʃ ɡɹˈuːp.
+Division counts how many equal groups fit. dᵻvˈɪʒən kˈaʊnts hˌaʊ mˈɛni ˈiːkwəl ɡɹˈuːps fˈɪt.
+Each group here is one quarter liter. ˈiːtʃ ɡɹˈuːp hˈɪɹ ɪz wˈʌn kwˈɔːɹɾɚ lˈiːɾɚ.
+One and one half liters equals six fourth-liters. wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz ˈiːkwəlz sˈɪks fˈɔːɹθlˈiːɾɚz.
+Each fourth-liter is one bottle-sized group. ˈiːtʃ fˈɔːɹθlˈiːɾɚɹ ɪz wˈʌn bˈɑːɾəlsˈaɪzd ɡɹˈuːp.
+The same group size continues across the full amount. ðə sˈeɪm ɡɹˈuːp sˈaɪz kəntˈɪnjuːz əkɹˌɑːs ðə fˈʊl ɐmˈaʊnt.
+We divide three halves by one fourth. wiː dᵻvˈaɪd θɹˈiː hˈævz baɪ wˈʌn fˈɔːɹθ.
+The quotient is six. ðə kwˈoʊʃənt ɪz sˈɪks.
+The unit is bottles because liters divide by liters per bottle. ðə jˈuːnɪt ɪz bˈɑːɾəlz bɪkˈʌz lˈiːɾɚz dᵻvˈaɪd baɪ lˈiːɾɚz pɜː bˈɑːɾəl.
+Gregory can fill six bottles. ɡɹˈɛɡɚɹi kæn fˈɪl sˈɪks bˈɑːɾəlz.
+Six fourth-liters use six fourths, or one and one half liters. sˈɪks fˈɔːɹθlˈiːɾɚz jˈuːs sˈɪks fˈɔːɹθs, ɔːɹ wˈʌn ænd wˈʌn hˈæf lˈiːɾɚz.
+Half a liter fills four bottles that each hold one eighth liter. hˈæf ɐ lˈiːɾɚ fˈɪlz fˈɔːɹ bˈɑːɾəlz ðæt ˈiːtʃ hˈoʊld wˈʌn ˈeɪtθ lˈiːɾɚ.
+Pacing: 55.11s speech + 7.45s pauses = 62.56s
+5 scenes, 15 captions, measured 62.56s, peak -2.4 dBFS
+Pacing audit: 62.56s video, 50.68s speech, 11.88s silence (19.0%), longest 1.09s, 0 unexplained pauses >2s, 7 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/dividing-fractions-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 25 review item(s), 1 info item(s).
+Animation 1: FadeIn(Text('1 1/2 L TOTAL')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                  Animation 3: FadeIn(Text('1/4 L IN EACH BOTTLE')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                         Animation 5: FadeIn(Text('NUMBER OF BOTTLES?')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                       Animation 7: FadeOut(Text('Juice and bottle size')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                          Animation 8: FadeIn(Text('Choose division')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                   Animation 10: Indicate(Text('TOTAL AMOUNT ÷ GROUP SIZE')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                 Animation 12: FadeIn(Text('DIVISION')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                              Animation 14: FadeIn(Text('ONE BOTTLE = ONE GROUP')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                            Animation 16: FadeOut(Text('Choose division')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 17: FadeIn(Text('Make equal-sized groups')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                            Animation 19: FadeIn(VGroup of 6 submobjects), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                           Animation 21: Circumscribe(Group), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                               Animation 23: Indicate(Text('1  2  3  4  5  6')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                        Animation 25: FadeOut(Text('Make equal-sized groups')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 26: FadeIn(Text('Write the quotient')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                       Animation 27: FadeIn(VGroup of 4 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 29: FadeIn(VGroup of 5 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 31: FadeIn(Text('liters ÷ liters per bottle = bottles')):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                                          Animation 33: FadeOut(Text('Write the quotient')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                        Animation 34: FadeIn(Text('Check the count')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                    Animation 35: FadeIn(Text('6 bottles')), etc.:   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     Animation 37: Indicate(VGroup of 6 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]Animation 37: Indicate(VGroup of 6 submobjects): 100%|██████████| 16/16 [00:00<00:00, 151.28it/s]                                                                                                 Animation 39: FadeIn(VGroup of 5 submobjects):   0%|          | 0/16 [00:00<?, ?it/s]                                                                                     

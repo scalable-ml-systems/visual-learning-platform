@@ -7,6 +7,7 @@ import wave
 from pathlib import Path
 
 import numpy as np
+from spoken_forms import normalize_for_speech
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / ".cache"
@@ -14,15 +15,14 @@ RATE = 24000
 MODEL = "kokoro-v1.0.onnx"
 VOICES = "voices-v1.0.bin"
 FRAME_RATE = 16
-DEFAULT_PACING = {
-    "sentence": 0.65,
-    "concept": 1.25,
-    "definition": 2.0,
-    "question": 3.0,
-    "sceneTransition": 1.5,
+PAUSE_REASONS = {
+    "sentence": "brief sentence processing pause",
+    "concept": "brief concept processing pause",
+    "definition": "brief definition processing pause",
+    "question": "brief question processing pause",
+    "sceneTransition": "scene transition",
+    "finalSummary": "final summary processing pause",
 }
-
-
 def save(path, samples):
     with wave.open(str(path), "wb") as out:
         out.setparams((1, 2, RATE, 0, "NONE", ""))
@@ -34,12 +34,29 @@ def stamp(sample):
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}.{ms%1000:03}"
 
 
+def trim_clip_silence(clip, rate=RATE):
+    """Remove Kokoro's leading and trailing silence without touching speech."""
+    clip = np.asarray(clip)
+    peak = float(np.max(np.abs(clip))) if clip.size else 0
+    if peak <= 0:
+        raise ValueError("Kokoro returned a silent clip")
+    threshold = max(1e-5, peak * 0.01)
+    active = np.flatnonzero(np.abs(clip) >= threshold)
+    if not len(active):
+        raise ValueError("Kokoro returned a clip with no active speech")
+    padding = round(0.03 * rate)
+    start = max(0, int(active[0]) - padding)
+    end = min(len(clip), int(active[-1]) + padding + 1)
+    return clip[start:end]
+
+
 def narrate(lesson, folder):
     scenes = [dict(scene) for scene in lesson["scenes"]]
     voice = lesson["narration"]["voice"]
     speed = float(lesson["narration"]["speed"])
     pacing = json.loads((HERE / "pacing.json").read_text())
-    pauses = {**DEFAULT_PACING, **pacing["pausesSeconds"]}
+    pauses = pacing["pausesSeconds"]
+    pause_ranges = pacing.get("pauseRangesSeconds", {})
     frame_rate = int(pacing.get("frameRate", FRAME_RATE))
     if speed != float(lesson["narration"]["speed"]):
         raise ValueError("Narration speed must remain the authored Kokoro speed")
@@ -47,7 +64,12 @@ def narrate(lesson, folder):
     engine = None
     peak = 0
     for scene in scenes:
-        key = json.dumps([MODEL, VOICES, voice, speed, scene["lines"]])
+        spoken_lines = [normalize_for_speech(line) for line in scene["lines"]]
+        scene["spokenLines"] = spoken_lines
+        normalization_version = hashlib.sha256(
+            (HERE / "spoken_forms.py").read_bytes()
+        ).hexdigest()
+        key = json.dumps([MODEL, VOICES, voice, speed, normalization_version, spoken_lines])
         pronunciation = scene.get("pronunciation", {})
         if pronunciation:
             key += json.dumps(pronunciation)
@@ -58,21 +80,21 @@ def narrate(lesson, folder):
             if engine is None:
                 engine = Kokoro(str(CACHE / MODEL), str(CACHE / VOICES))
             clips = []
-            for line in scene["lines"]:
-                phones = engine.tokenizer.phonemize(line, lang="en-us")
+            for spoken_line in spoken_lines:
+                phones = engine.tokenizer.phonemize(spoken_line, lang="en-us")
                 for original, replacement in pronunciation.items():
                     phones = phones.replace(original, replacement)
-                print(line, phones)
+                print(spoken_line, phones)
                 audio, rate = engine.create(phones, is_phonemes=True, voice=voice, speed=speed,
                                             lang="en-us", trim=False)
                 if rate != RATE or not np.isfinite(audio).all() or not audio.any():
-                    raise ValueError(line)
+                    raise ValueError(spoken_line)
                 clips.append(audio)
             np.savez(path, *clips)
         else:
             print("Narration cache hit:", scene["title"])
         with np.load(path) as data:
-            scene["clips"] = list(data.values())
+            scene["clips"] = [trim_clip_silence(clip) for clip in data.values()]
         peak = max(peak, *(float(np.max(np.abs(clip))) for clip in scene["clips"]))
 
     track_parts = []
@@ -88,6 +110,7 @@ def narrate(lesson, folder):
         timings = []
         pauses_after = []
         clips = scene.pop("clips")
+        spoken_lines = scene.pop("spokenLines")
         for line_index, (line, clip, pause_type) in enumerate(
             zip(scene["lines"], clips, pause_types, strict=True)
         ):
@@ -102,15 +125,28 @@ def narrate(lesson, folder):
             cues.append(f"{stamp(start)} --> {stamp(cursor)}\n{line}\n")
             is_last_line = line_index == len(scene["lines"]) - 1
             is_last_scene = scene_index == len(scenes) - 1
-            kind = "sceneTransition" if is_last_line and not is_last_scene else pause_type
+            if is_last_line and is_last_scene:
+                kind = "finalSummary"
+            elif is_last_line:
+                kind = "sceneTransition"
+            else:
+                kind = pause_type
+            limits = pause_ranges.get(kind)
+            if limits and not float(limits["minimum"]) <= float(pauses[kind]) <= float(limits["maximum"]):
+                raise ValueError(f"Configured {kind} pause is outside its instructional range")
             pause_count = round(pauses[kind] * RATE)
-            pauses_after.append({"type": kind, "durationSeconds": pause_count / RATE})
+            pauses_after.append({
+                "type": kind,
+                "durationSeconds": pause_count / RATE,
+                "reason": PAUSE_REASONS[kind],
+            })
             track_parts.append(np.zeros(pause_count, dtype=np.int16))
             cursor += pause_count
         scene_end = cursor
         timeline.append({
             **{key: value for key, value in scene.items() if key != "durationSeconds"},
             "timing": timings,
+            "spokenLines": spoken_lines,
             "pausesAfter": pauses_after,
             "start": scene_start / RATE,
             "end": scene_end / RATE,

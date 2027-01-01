@@ -1,11 +1,13 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const {
+  unitFile,
   unitSchema,
   analyzeUnit,
   outputs,
   upsertLessonRecord,
 } = require("../scripts/curriculum/commands.cjs");
+const { validateFractionCalculation } = require("../animations/curriculum.cjs");
 const input = {
   curriculumId: "matter-and-energy-grade8",
   subject: "Physical Science",
@@ -72,6 +74,183 @@ test("rejects invalid reference metadata and inconsistent standards", () => {
     analyzeUnit(badStandard).errors.some((error) =>
       error.includes("standard mapping is inconsistent"),
     ),
+  );
+});
+test("supports subject-specific prerequisite classifications and math unit lookup", () => {
+  const prerequisite = structuredClone(input);
+  prerequisite.standards = [{ id: "7.RP.A.1", lessons: ["ice", "water"] }];
+  prerequisite.lessons.forEach((lesson) => {
+    lesson.standard = "7.RP.A.1";
+    lesson.gradeNote = "Grade 7 prerequisite reinforcement";
+  });
+  assert.deepEqual(analyzeUnit(prerequisite).errors, []);
+  prerequisite.lessons[0].gradeNote = "Grade 8 core material";
+  assert.ok(
+    analyzeUnit(prerequisite).errors.some((error) =>
+      error.includes("Grade 7 prerequisite reinforcement"),
+    ),
+  );
+
+  for (const id of [
+    "01-fractions",
+    "02-ratios",
+    "03-proportions",
+    "04-percentages",
+    "05-algebra",
+    "06-linear-functions",
+  ]) {
+    assert.match(
+      unitFile(id),
+      new RegExp(`curriculum/math/grade8/${id}\\.yaml$`),
+    );
+  }
+});
+test("validates exact fraction operations, common denominators, comparisons, and units", () => {
+  const cases = [
+    {
+      operation: "subtract",
+      left: { numerator: 3, denominator: 4 },
+      right: { numerator: 1, denominator: 3 },
+      result: { numerator: 5, denominator: 12 },
+      leftUnit: "liter",
+      rightUnit: "liter",
+      resultUnit: "liter",
+      commonDenominator: 12,
+      convertedLeft: { numerator: 9, denominator: 12 },
+      convertedRight: { numerator: 4, denominator: 12 },
+    },
+    {
+      operation: "multiply",
+      left: { numerator: 1, denominator: 2 },
+      right: { numerator: 3, denominator: 4 },
+      result: { numerator: 3, denominator: 8 },
+      leftUnit: "unitless",
+      rightUnit: "cup",
+      resultUnit: "cup",
+    },
+    {
+      operation: "divide",
+      left: { numerator: 3, denominator: 2 },
+      right: { numerator: 1, denominator: 4 },
+      result: { numerator: 6, denominator: 1 },
+      leftUnit: "liter",
+      rightUnit: "liter per bottle",
+      resultUnit: "bottle",
+    },
+    {
+      operation: "compare",
+      left: { numerator: 3, denominator: 4 },
+      right: { numerator: 2, denominator: 3 },
+      result: { numerator: 1, denominator: 12 },
+      leftUnit: "mile",
+      rightUnit: "mile",
+      resultUnit: "mile",
+      commonDenominator: 12,
+      convertedLeft: { numerator: 9, denominator: 12 },
+      convertedRight: { numerator: 8, denominator: 12 },
+      comparison: "left-greater",
+    },
+  ];
+  for (const calculation of cases)
+    assert.equal(validateFractionCalculation(calculation), null);
+  assert.equal(
+    validateFractionCalculation({
+      ...cases[0],
+      result: { numerator: 4, denominator: 12 },
+    }),
+    "Incorrect exact fraction result",
+  );
+  assert.equal(
+    validateFractionCalculation({ ...cases[3], comparison: "right-greater" }),
+    "Incorrect fraction comparison",
+  );
+  assert.equal(
+    validateFractionCalculation({ ...cases[1], resultUnit: "liter" }),
+    "Multiplication has inconsistent units",
+  );
+  assert.equal(
+    validateFractionCalculation({
+      ...cases[2],
+      right: { numerator: 0, denominator: 4 },
+    }),
+    "Cannot divide by zero",
+  );
+});
+test("validates all six Fractions Unit 01 worked answers exactly", () => {
+  const {
+    addFractions,
+    equivalent,
+    simplify,
+  } = require("../.next/tests/lib/math/fractions");
+  assert.equal(
+    equivalent(
+      { numerator: 2, denominator: 4 },
+      { numerator: 4, denominator: 8 },
+    ),
+    true,
+  );
+  assert.deepEqual(simplify({ numerator: 2, denominator: 4 }), {
+    numerator: 1,
+    denominator: 2,
+  });
+  assert.deepEqual(
+    addFractions(
+      { numerator: 1, denominator: 2 },
+      { numerator: 1, denominator: 4 },
+    ).simplified,
+    { numerator: 3, denominator: 4 },
+  );
+  assert.equal(
+    validateFractionCalculation({
+      operation: "subtract",
+      left: { numerator: 3, denominator: 4 },
+      right: { numerator: 1, denominator: 3 },
+      result: { numerator: 5, denominator: 12 },
+      leftUnit: "liter",
+      rightUnit: "liter",
+      resultUnit: "liter",
+    }),
+    null,
+  );
+  assert.equal(
+    validateFractionCalculation({
+      operation: "multiply",
+      left: { numerator: 1, denominator: 2 },
+      right: { numerator: 3, denominator: 4 },
+      result: { numerator: 3, denominator: 8 },
+      leftUnit: "unitless",
+      rightUnit: "cup",
+      resultUnit: "cup",
+    }),
+    null,
+  );
+  assert.equal(
+    validateFractionCalculation({
+      operation: "divide",
+      left: { numerator: 3, denominator: 2 },
+      right: { numerator: 1, denominator: 4 },
+      result: { numerator: 6, denominator: 1 },
+      leftUnit: "liter",
+      rightUnit: "liter per bottle",
+      resultUnit: "bottle",
+    }),
+    null,
+  );
+  assert.equal(
+    validateFractionCalculation({
+      operation: "compare",
+      left: { numerator: 3, denominator: 4 },
+      right: { numerator: 2, denominator: 3 },
+      result: { numerator: 1, denominator: 12 },
+      leftUnit: "mile",
+      rightUnit: "mile",
+      resultUnit: "mile",
+      commonDenominator: 12,
+      convertedLeft: { numerator: 9, denominator: 12 },
+      convertedRight: { numerator: 8, denominator: 12 },
+      comparison: "left-greater",
+    }),
+    null,
   );
 });
 test("detects missing, forward and circular prerequisites", () => {

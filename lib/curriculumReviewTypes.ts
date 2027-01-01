@@ -44,6 +44,7 @@ export type ReviewLesson = {
   curriculumLessonId: string;
   title: string;
   subject: string;
+  curriculumUnit: string;
   gradeLevel: number;
   curriculumStandard: string;
   productionStatus: string;
@@ -102,6 +103,20 @@ export type CurriculumReviewDashboard = {
       byType: Record<string, number>;
     };
     lessonReadiness: ReviewLesson[];
+    productionCandidates: {
+      lessonId: string;
+      title: string;
+      subject: string;
+      curriculumUnit: string;
+      gradeLevel: number;
+      curriculumStandard: string;
+      productionStatus: string;
+      previewUrl: string;
+      durationSeconds: number | null;
+      technicalErrors: number;
+      reviewFindings: number;
+      uncheckedFindings: number;
+    }[];
     lessonsEligibleForApproval: string[];
     lessonsBlockedFromApproval: { lessonId: string; reasons: string[] }[];
   };

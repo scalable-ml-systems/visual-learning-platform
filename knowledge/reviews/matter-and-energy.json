@@ -4,12 +4,12 @@
   "latestReport": {
     "schemaVersion": 1,
     "curriculumId": "matter-and-energy",
-    "generatedAt": "2026-12-29T03:56:55.269Z",
+    "generatedAt": "2026-12-30T21:39:11.093Z",
     "manifestReconciliation": {
-      "rendered": 2,
-      "authored": 6,
-      "pending": 0,
-      "needsReview": 1,
+      "rendered": 4,
+      "authored": 0,
+      "pending": 19,
+      "needsReview": 15,
       "approved": 0
     },
     "sourceFindings": {
@@ -45,10 +45,980 @@
     },
     "lessonReadiness": [
       {
+        "lessonId": "equivalent-fractions",
+        "curriculumLessonId": "equivalent-fractions",
+        "title": "Equivalent Fractions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 4.NF.A.1 (foundational review for Grade 8)",
+        "productionStatus": "rendered",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": "/review/visual/equivalent-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/equivalent-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "adding-fractions",
+        "curriculumLessonId": "adding-fractions",
+        "title": "Adding Fractions with Unlike Denominators",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational review for Grade 8)",
+        "productionStatus": "rendered",
+        "catalogStatus": "draft",
+        "revision": "0932340032f881b9b103d1b1588f3471a365c3f091f02cdc725f1ac3bf3c108e",
+        "previewUrl": "/review/visual/adding-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/adding-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "subtracting-fractions",
+        "curriculumLessonId": "subtracting-fractions",
+        "title": "Subtracting Fractions with Unlike Denominators",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "1c1e0c3a4deb748d4dfe1e66a51e8b658e651a23f2ad13ec6daa484690df6465",
+        "previewUrl": "/review/visual/subtracting-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/subtracting-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "multiplying-fractions",
+        "curriculumLessonId": "multiplying-fractions",
+        "title": "Multiplying Fractions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 5.NF.B.4 (foundational prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "7990cdc0d62c66135f54d8c552b312076b8b778b2bb9e727b9aa6933a3e2dca3",
+        "previewUrl": "/review/visual/multiplying-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/multiplying-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "dividing-fractions",
+        "curriculumLessonId": "dividing-fractions",
+        "title": "Dividing Fractions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 6.NS.A.1 (Grade 6 prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "9ade529cdd9fa2ca084b2b06a7e3d94975d40b16e2f4543be0246a9e0ac88d68",
+        "previewUrl": "/review/visual/dividing-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/dividing-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "comparing-fractions",
+        "curriculumLessonId": "comparing-fractions",
+        "title": "Comparing Fractions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Fractions",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 4.NF.A.2 (foundational prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "c55589d46ab6ded2c012f78754821032d47f7d6ce206ed3568bdf94db5f5289d",
+        "previewUrl": "/review/visual/comparing-fractions",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/comparing-fractions.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "ratio-language",
+        "curriculumLessonId": "ratio-language",
+        "title": "Understanding Ratios",
+        "subject": "Mathematics",
+        "curriculumUnit": "Ratios and Unit Rates",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 6.RP.A.1 (Grade 6 prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "480d2a0f99593ded4da42890cc246110f6d22d7ec5d97144eb6bc4c7cad7aa68",
+        "previewUrl": "/review/visual/ratio-language",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/ratio-language.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "equivalent-ratios",
+        "curriculumLessonId": "equivalent-ratios",
+        "title": "Equivalent Ratios",
+        "subject": "Mathematics",
+        "curriculumUnit": "Ratios and Unit Rates",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 6.RP.A.3 (Grade 6 prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "b67ad88cf47808111e1e862b7463cf8bbedd703b5c8d529edc21d8e0c1f7e685",
+        "previewUrl": "/review/visual/equivalent-ratios",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 2,
+          "reviewCount": 1,
+          "uncheckedCount": 5,
+          "contactSheet": "reports/visual-qa/frames/equivalent-ratios.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision",
+          "2 automated visual QA error(s) remain"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "unit-rates",
+        "curriculumLessonId": "unit-rates",
+        "title": "Unit Rates",
+        "subject": "Mathematics",
+        "curriculumUnit": "Ratios and Unit Rates",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "3c7c25471ca6c23c2832f2cae9e150c19280ae4263e663e8a1a909d80f14142c",
+        "previewUrl": "/review/visual/unit-rates",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/unit-rates.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "comparing-unit-prices",
+        "curriculumLessonId": "comparing-unit-prices",
+        "title": "Comparing Unit Prices",
+        "subject": "Mathematics",
+        "curriculumUnit": "Ratios and Unit Rates",
+        "gradeLevel": 8,
+        "curriculumStandard": "Massachusetts 6.RP.A.2 (Grade 6 prerequisite reinforcement)",
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "edc317e5b99b6e280d0f0898415a3ea2a4363bcc1c6733d902f6270887da3a11",
+        "previewUrl": "/review/visual/comparing-unit-prices",
+        "mediaValid": true,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/comparing-unit-prices.jpg",
+          "cache": "miss"
+        },
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "proportional-relationships",
+        "curriculumLessonId": "proportional-relationships",
+        "title": "Recognizing Proportional Relationships",
+        "subject": "Mathematics",
+        "curriculumUnit": "Proportional Relationships",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.RP.A.2",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "constant-of-proportionality",
+        "curriculumLessonId": "constant-of-proportionality",
+        "title": "Finding the Constant of Proportionality",
+        "subject": "Mathematics",
+        "curriculumUnit": "Proportional Relationships",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.RP.A.2",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "solve-proportions",
+        "curriculumLessonId": "solve-proportions",
+        "title": "Solving Proportions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Proportional Relationships",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.RP.A.2",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "scale-drawings",
+        "curriculumLessonId": "scale-drawings",
+        "title": "Scale Drawings",
+        "subject": "Mathematics",
+        "curriculumUnit": "Proportional Relationships",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.G.A.1",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "percent-as-rate",
+        "curriculumLessonId": "percent-as-rate",
+        "title": "Percent as a Rate per One Hundred",
+        "subject": "Mathematics",
+        "curriculumUnit": "Percentages",
+        "gradeLevel": 8,
+        "curriculumStandard": "6.RP.A.3c",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "percent-of-quantity",
+        "curriculumLessonId": "percent-of-quantity",
+        "title": "Finding a Percent of a Quantity",
+        "subject": "Mathematics",
+        "curriculumUnit": "Percentages",
+        "gradeLevel": 8,
+        "curriculumStandard": "6.RP.A.3c",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "discounts-and-tax",
+        "curriculumLessonId": "discounts-and-tax",
+        "title": "Discounts and Sales Tax",
+        "subject": "Mathematics",
+        "curriculumUnit": "Percentages",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.RP.A.3",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "percent-change",
+        "curriculumLessonId": "percent-change",
+        "title": "Percent Increase and Decrease",
+        "subject": "Mathematics",
+        "curriculumUnit": "Percentages",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.RP.A.3",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "evaluate-expressions",
+        "curriculumLessonId": "evaluate-expressions",
+        "title": "Writing and Evaluating Expressions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "6.EE.A.2",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "distributive-property",
+        "curriculumLessonId": "distributive-property",
+        "title": "The Distributive Property",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.EE.A.1",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "combine-like-terms",
+        "curriculumLessonId": "combine-like-terms",
+        "title": "Combining Like Terms",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.EE.A.1",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "one-step-equations",
+        "curriculumLessonId": "one-step-equations",
+        "title": "Solving One-Step Equations",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "7.EE.B.4a",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "multi-step-equations",
+        "curriculumLessonId": "multi-step-equations",
+        "title": "Solving Multi-Step Linear Equations",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.EE.C.7",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "solutions-of-linear-equations",
+        "curriculumLessonId": "solutions-of-linear-equations",
+        "title": "Understanding the Number of Solutions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Algebra and Equations",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.EE.C.7",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "linear-functions",
+        "curriculumLessonId": "linear-functions",
+        "title": "Linear Functions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Linear Functions",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.F.B.4",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "slope-rate-of-change",
+        "curriculumLessonId": "slope-rate-of-change",
+        "title": "Slope as a Rate of Change",
+        "subject": "Mathematics",
+        "curriculumUnit": "Linear Functions",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.EE.B.5",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "slope-from-similar-triangles",
+        "curriculumLessonId": "slope-from-similar-triangles",
+        "title": "Why Slope Stays Constant",
+        "subject": "Mathematics",
+        "curriculumUnit": "Linear Functions",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.EE.B.6",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "y-intercept",
+        "curriculumLessonId": "y-intercept",
+        "title": "Understanding the Y-Intercept",
+        "subject": "Mathematics",
+        "curriculumUnit": "Linear Functions",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.F.B.4",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
+        "lessonId": "compare-linear-functions",
+        "curriculumLessonId": "compare-linear-functions",
+        "title": "Comparing Linear Functions",
+        "subject": "Mathematics",
+        "curriculumUnit": "Linear Functions",
+        "gradeLevel": 8,
+        "curriculumStandard": "8.F.A.2",
+        "productionStatus": "planned",
+        "catalogStatus": null,
+        "revision": null,
+        "previewUrl": null,
+        "mediaValid": false,
+        "validationErrors": 0,
+        "claimCount": 0,
+        "approvedClaims": 0,
+        "pendingClaims": 0,
+        "rejectedClaims": 0,
+        "staleClaims": 0,
+        "claimApproved": false,
+        "visualReviewed": false,
+        "visualQa": null,
+        "visualReview": null,
+        "eligibleForApproval": false,
+        "blockedReasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ],
+        "claims": []
+      },
+      {
         "lessonId": "states-of-matter",
         "curriculumLessonId": "three-states-of-matter",
         "title": "Three States of Matter",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 8.MS-PS1-4",
         "productionStatus": "rendered",
@@ -64,6 +1034,13 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/states-of-matter.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
@@ -238,6 +1215,7 @@
         "curriculumLessonId": "kinetic-molecular-theory",
         "title": "Kinetic Molecular Theory",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 8.MS-PS1-4",
         "productionStatus": "rendered",
@@ -253,6 +1231,13 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/kinetic-molecular-theory.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
@@ -392,6 +1377,7 @@
         "curriculumLessonId": "changes-of-state",
         "title": "Changes of State",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 8.MS-PS1-4",
         "productionStatus": "needs-review",
@@ -407,6 +1393,13 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 0,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/changes-of-state.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
@@ -626,13 +1619,14 @@
         "curriculumLessonId": "heating-and-cooling-curves",
         "title": "Heating and Cooling Curves",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 8.MS-PS1-4",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "04301066bf76d7d2be9959c32d48f000aeacaff289e003ee9581ede60f333eb6",
+        "previewUrl": "/review/visual/heating-and-cooling-curves",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 28,
         "approvedClaims": 0,
@@ -641,11 +1635,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/heating-and-cooling-curves.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -796,13 +1796,14 @@
         "curriculumLessonId": "conduction",
         "title": "Conduction",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "12fff4da1e1c797fe1432ee30f67bae29f499b0ddbb124966184ae3c1d09781a",
+        "previewUrl": "/review/visual/conduction",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 28,
         "approvedClaims": 0,
@@ -811,11 +1812,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/conduction.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -966,13 +1973,14 @@
         "curriculumLessonId": "convection",
         "title": "Convection",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "0c9bd144f08c7089a043ac4071340e47d8298ea2f31db4e2e91a1ff2855297aa",
+        "previewUrl": "/review/visual/convection",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 27,
         "approvedClaims": 0,
@@ -981,11 +1989,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/convection.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "27 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -1131,13 +2145,14 @@
         "curriculumLessonId": "radiation",
         "title": "Radiation",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 7.MS-PS3-6(MA) — Grade 7 prerequisite reinforcement",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "1dfee48b86f9fdf292ade5b78e9b472e893e6eb1a0cafc74bbe5fd26d5c3353b",
+        "previewUrl": "/review/visual/radiation",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 26,
         "approvedClaims": 0,
@@ -1146,11 +2161,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/radiation.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "26 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -1291,13 +2312,14 @@
         "curriculumLessonId": "atoms-and-elements",
         "title": "Atoms and Elements",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "Massachusetts 8.MS-PS1-1",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "809ca976f3690f2f3b5ea9c5233416bc250b68444d2fa3d758f14826e391b23c",
+        "previewUrl": "/review/visual/atoms-and-elements",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 28,
         "approvedClaims": 0,
@@ -1306,11 +2328,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/atoms-and-elements.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -1461,13 +2489,14 @@
         "curriculumLessonId": "periodic-table",
         "title": "Periodic Table",
         "subject": "Physical Science",
+        "curriculumUnit": "Matter and Energy",
         "gradeLevel": 8,
         "curriculumStandard": "supporting enrichment for 8.MS-PS1-1",
-        "productionStatus": "authored",
-        "catalogStatus": null,
-        "revision": null,
-        "previewUrl": null,
-        "mediaValid": false,
+        "productionStatus": "needs-review",
+        "catalogStatus": "draft",
+        "revision": "5999e87d85f8676d5ffc714f7eb98fe23177f61777f28a908cef3391b0e7fb1d",
+        "previewUrl": "/review/visual/periodic-table",
+        "mediaValid": true,
         "validationErrors": 0,
         "claimCount": 26,
         "approvedClaims": 0,
@@ -1476,11 +2505,17 @@
         "staleClaims": 0,
         "claimApproved": false,
         "visualReviewed": false,
+        "visualQa": {
+          "errorCount": 0,
+          "reviewCount": 1,
+          "uncheckedCount": 6,
+          "contactSheet": "reports/visual-qa/frames/periodic-table.jpg",
+          "cache": "miss"
+        },
         "visualReview": null,
         "eligibleForApproval": false,
         "blockedReasons": [
           "26 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ],
         "claims": [
@@ -1620,6 +2655,248 @@
     "lessonsEligibleForApproval": [],
     "lessonsBlockedFromApproval": [
       {
+        "lessonId": "equivalent-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "adding-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "subtracting-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "multiplying-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "dividing-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "comparing-fractions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "ratio-language",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "equivalent-ratios",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision",
+          "2 automated visual QA error(s) remain"
+        ]
+      },
+      {
+        "lessonId": "unit-rates",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "comparing-unit-prices",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "human visual review has not been recorded for the current revision"
+        ]
+      },
+      {
+        "lessonId": "proportional-relationships",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "constant-of-proportionality",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "solve-proportions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "scale-drawings",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "percent-as-rate",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "percent-of-quantity",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "discounts-and-tax",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "percent-change",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "evaluate-expressions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "distributive-property",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "combine-like-terms",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "one-step-equations",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "multi-step-equations",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "solutions-of-linear-equations",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "linear-functions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "slope-rate-of-change",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "slope-from-similar-triangles",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "y-intercept",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
+        "lessonId": "compare-linear-functions",
+        "reasons": [
+          "Factual claims have not been recorded in the human review queue",
+          "rendered video, audio, or caption validation is missing or failing",
+          "human visual review has not been recorded for the current revision",
+          "automated visual QA has not been recorded for this lesson"
+        ]
+      },
+      {
         "lessonId": "states-of-matter",
         "reasons": [
           "32 claim(s) pending review",
@@ -1644,7 +2921,6 @@
         "lessonId": "heating-and-cooling-curves",
         "reasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       },
@@ -1652,7 +2928,6 @@
         "lessonId": "conduction",
         "reasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       },
@@ -1660,7 +2935,6 @@
         "lessonId": "convection",
         "reasons": [
           "27 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       },
@@ -1668,7 +2942,6 @@
         "lessonId": "radiation",
         "reasons": [
           "26 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       },
@@ -1676,7 +2949,6 @@
         "lessonId": "atoms-and-elements",
         "reasons": [
           "28 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       },
@@ -1684,7 +2956,6 @@
         "lessonId": "periodic-table",
         "reasons": [
           "26 claim(s) pending review",
-          "rendered video, audio, or caption validation is missing or failing",
           "human visual review has not been recorded for the current revision"
         ]
       }

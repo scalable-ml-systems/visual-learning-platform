@@ -1,11 +1,49 @@
 {
-  "version": 1,
+  "version": 3,
   "frameRate": 16,
+  "preferredLessonDurationSeconds": {
+    "minimum": 180,
+    "maximum": 300
+  },
+  "narrationWordsPerMinute": {
+    "minimum": 120,
+    "maximum": 145,
+    "severeMinimum": 90,
+    "severeMaximum": 180
+  },
   "pausesSeconds": {
-    "sentence": 0.65,
-    "concept": 1.25,
-    "definition": 2,
-    "question": 3,
-    "sceneTransition": 1.5
+    "sentence": 0.4,
+    "concept": 0.6,
+    "definition": 1,
+    "question": 1,
+    "sceneTransition": 0.5,
+    "finalSummary": 1
+  },
+  "pauseRangesSeconds": {
+    "sentence": { "minimum": 0.3, "maximum": 0.6 },
+    "concept": { "minimum": 0.6, "maximum": 1.2 },
+    "definition": { "minimum": 0.75, "maximum": 2 },
+    "question": { "minimum": 1, "maximum": 2 },
+    "sceneTransition": { "minimum": 0.5, "maximum": 1.5 },
+    "finalSummary": { "minimum": 1, "maximum": 1.5 }
+  },
+  "silenceThresholdDb": -40,
+  "silenceMinimumSeconds": 0.1,
+  "reviewUnexplainedSilenceSeconds": 2,
+  "errorUnexplainedSilenceSeconds": 4,
+  "maxUnexplainedSilenceSeconds": 4,
+  "maxOpeningSilenceSeconds": 1,
+  "maxClosingSilenceSeconds": 1.5,
+  "intentionalTimingToleranceSeconds": 0.25,
+  "minimumStaticOverlapSeconds": 0.5,
+  "maxCaptionWordsPerSecond": 3.5,
+  "minimumCaptionSeconds": 0.8,
+  "maxCaptionDriftSeconds": 0.2,
+  "audioLoudness": {
+    "minimumMeanVolumeDb": -28,
+    "maximumMeanVolumeDb": -10,
+    "reviewPeakVolumeDb": -0.5,
+    "clippingPeakVolumeDb": -0.05,
+    "maximumSceneRmsRangeDb": 12
   }
 }

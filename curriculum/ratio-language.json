@@ -1,0 +1,56 @@
+{
+  "id": "ratio-language",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 6.RP.A.1 (Grade 6 prerequisite reinforcement)",
+  "learningObjective": "Describe the relationship between apples and oranges in a fruit basket using a part-to-part ratio.",
+  "wordProblem": {
+    "context": [
+      "A fruit basket contains ",
+      {
+        "strong": "3 apples"
+      },
+      " and ",
+      {
+        "strong": "5 oranges"
+      },
+      "."
+    ],
+    "question": "What is the ratio of apples to oranges?"
+  },
+  "vocabulary": [
+    {
+      "term": "Ratio",
+      "meaning": "A comparison of two quantities."
+    },
+    {
+      "term": "Part-to-part ratio",
+      "meaning": "A comparison of one part of a group with another part."
+    },
+    {
+      "term": "For every",
+      "meaning": "Words that describe how two quantities are paired."
+    }
+  ],
+  "topic": "Understanding Ratios",
+  "units": [],
+  "references": [
+    {
+      "id": "ratio-language-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "approved": true,
+      "text": "Understand the concept of a ratio and use ratio language to describe a ratio relationship between two quantities.",
+      "section": "Grade 6, Ratios and Proportional Relationships, 6.RP.A.1"
+    }
+  ],
+  "ratioCalculations": [
+    {
+      "kind": "part-to-part",
+      "first": 3,
+      "second": 5,
+      "resultFirst": 3,
+      "resultSecond": 5
+    }
+  ],
+  "claimEvidence": []
+}

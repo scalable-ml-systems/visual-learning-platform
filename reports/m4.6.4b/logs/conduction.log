@@ -1,0 +1,518 @@
+
+===== attempt 1 render =====
+Manim Community v0.22.1
+
+[12/31/26 00:25:12] INFO     Animation 0 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/38812678b3c0269e19c3                         
+                             59acc0cf4dccba78fb91d0d116                         
+                             309342651b1407b7cc.mp4'                            
+                    INFO     Animation 1 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/ca28dbd49b721ee10aaf                         
+                             d59a8237adeac47b777115de39                         
+                             868562fd5ac302e5b4.mp4'                            
+                    INFO     Animation 2 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/6c2507309b4cd026e165                         
+                             5db8a0dc7cab3b45ec462b2914                         
+                             81e13316252603cd7d.mp4'                            
+[12/31/26 00:25:13] INFO     Animation 3 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/04e676a4cdc612a219ae                         
+                             27c9bd8b63ad7c7eb6f0fdbc57                         
+                             3159f31526c2397bac.mp4'                            
+                    INFO     Animation 4 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/311cd7aa0a1a8631fc05                         
+                             6b5cefb0a83978023cce2285ae                         
+                             badf3a5cbc847325ee.mp4'                            
+[12/31/26 00:25:14] INFO     Animation 5 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/a3fd1aaf40c4c46deb58                         
+                             52bbe4e5700abed28cd18c982e                         
+                             502e2fda9c2b010001.mp4'                            
+[12/31/26 00:25:15] INFO     Animation 6 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/5c0e99f1eb1f3a8c5c50                         
+                             affc916e164e5f473376e54784                         
+                             c3ce4f7690c02a81b4.mp4'                            
+                    INFO     Animation 7 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/31d384ae3522d5740761                         
+                             a6b12016554e7596064bcff3a7                         
+                             cf11b2ee8a705996b8.mp4'                            
+                    INFO     Animation 8 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/360d4e0ac17c4444c7ed                         
+                             fbfb588c987920232c1271b4b2                         
+                             1e9e8e454b5e55464d.mp4'                            
+                    INFO     Animation 9 : Partial      scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/c612699c511244fea1ba                         
+                             31e53358546249874dca2b8dd3                         
+                             4be2fbe0cd01cd7481.mp4'                            
+[12/31/26 00:25:16] INFO     Animation 10 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/690a4d4e0b8a29b1c4fd                         
+                             f62eb6d99d36c8d7a2e42a3b65                         
+                             78de22ab8c5454cb0a.mp4'                            
+                    INFO     Animation 11 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/0ba0b75a5600aa5ef975                         
+                             604974380ff5198846ea48274c                         
+                             7b170f48357eaa8d12.mp4'                            
+[12/31/26 00:25:17] INFO     Animation 12 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/c1aa55b7c2641945210d                         
+                             ae3797d7e2079e14746ab81656                         
+                             a6483a43c7d2900064.mp4'                            
+[12/31/26 00:25:18] INFO     Animation 13 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/324d7a41e1803a78a84f                         
+                             02aac04aa030edbeaa0f2d662b                         
+                             21b6886815cee3086b.mp4'                            
+                    INFO     Animation 14 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/fe2937156ecc34b81385                         
+                             74a3a8e4a7097c89250294cbc1                         
+                             05a8892e9f94ab9b38.mp4'                            
+                    INFO     Animation 15 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d0a453bf0e26abb30752                         
+                             d4c111b450eccbcde193a1e125                         
+                             bce45926c8b25aea9a.mp4'                            
+                    INFO     Animation 16 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/94104df9c9e0dc86e519                         
+                             601371574f47a87c6f0ac0fd4a                         
+                             e7f54aec3d4a31eb20.mp4'                            
+                    INFO     Animation 17 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/69e3384fbf03185b74b9                         
+                             50663c83bb4c71c6bf482e6f36                         
+                             1b9b910238204cbe2e.mp4'                            
+[12/31/26 00:25:19] INFO     Animation 18 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/70d938d1d6ffd7268ad9                         
+                             5ff024c8c0bd06c03d4d4a0bdd                         
+                             72c6a417d975735981.mp4'                            
+[12/31/26 00:25:20] INFO     Animation 19 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/205c5e458665368c7c36                         
+                             87467315e6a9658ff3208fcbf0                         
+                             fdf2c1de60fb283b2c.mp4'                            
+                    INFO     Animation 20 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/2929084cf119e5e08cc8                         
+                             695e76c40ba03c22371ee8c189                         
+                             9ef5d3a9a1fb0c0f91.mp4'                            
+[12/31/26 00:25:21] INFO     Animation 21 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/443947fe660e996a7c20                         
+                             69b477b541f9afc743c07bddd6                         
+                             79e35362c0a6e78c75.mp4'                            
+[12/31/26 00:25:22] INFO     Animation 22 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/2afd7f18ebd2e2373472                         
+                             253a055b827240b4e663923181                         
+                             2030148c189fb568ce.mp4'                            
+[12/31/26 00:25:23] INFO     Animation 23 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/34e2ddd3e3f8ac3e4233                         
+                             c8543fe069f838e4af12e5cb40                         
+                             6e329b889a565301ba.mp4'                            
+                    INFO     Animation 24 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/6fefbeb1848362eb10ee                         
+                             eae3c035bb541bd12223bef59f                         
+                             784cfa90e7ff41f72e.mp4'                            
+                    INFO     Animation 25 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/370c9ab0f86a300e31be                         
+                             18f76261d8254ac2b9bc4f59ec                         
+                             0d635d44267b09aa5f.mp4'                            
+                    INFO     Animation 26 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/589b963b91cdb1ee7563                         
+                             1c2a31a21f27669eb878d52379                         
+                             53bb4b4ee1e2d02af8.mp4'                            
+[12/31/26 00:25:24] INFO     Animation 27 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/53e22cd0e88e62c22b62                         
+                             70a2536ac178d66cf7cc3413dd                         
+                             8c08c98254af0b5897.mp4'                            
+                    INFO     Animation 28 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/08853d29b2bf627fa147                         
+                             2772c8094afb259a58d7ab994f                         
+                             79de5207a84aa5ea51.mp4'                            
+[12/31/26 00:25:25] INFO     Animation 29 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/cc2951b35aaffeaa12b6                         
+                             b487e1f672b5d04f81c762b214                         
+                             d73bcc6b146053cbe7.mp4'                            
+[12/31/26 00:25:26] INFO     Animation 30 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/424101b268130f8741fd                         
+                             f2a66f5d18da69fa22d2302318                         
+                             99eeb192e0e2fd7e9b.mp4'                            
+                    INFO     Animation 31 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/23d792dbae46da036ecd                         
+                             7899de4f3723a7afd29c202a47                         
+                             26f5a615c5d47692bc.mp4'                            
+[12/31/26 00:25:27] INFO     Animation 32 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/ae033bab2f30a3193c33                         
+                             29ee5774184ee14c0afa7d992d                         
+                             2d5c9e36d95e439f60.mp4'                            
+                    INFO     Animation 33 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/6babd789f961dfc7b6d2                         
+                             77a4ab404062c4909d8965c098                         
+                             1356606df844cc879a.mp4'                            
+                    INFO     Animation 34 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/e3df6126e9fcd1a89a90                         
+                             7ef9a722dbcc31ec75b30d459d                         
+                             c59d1da97cbe3e4e2d.mp4'                            
+                    INFO     Animation 35 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/3bc5db4de7dbb2c9e93b                         
+                             78edc13d907e4ca65ad71f482e                         
+                             4182dd201a60ead618.mp4'                            
+[12/31/26 00:25:28] INFO     Animation 36 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d2c064de79de38c78242                         
+                             5b103e02837ae593480c04ae94                         
+                             727d97d0600f8b5308.mp4'                            
+                    INFO     Animation 37 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/387b3dcf099f544a8110                         
+                             3177fc35d496d01fb4129882a1                         
+                             b13dd831a5ecb7f3b2.mp4'                            
+[12/31/26 00:25:29] INFO     Animation 38 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d4cd78a6248983eb727b                         
+                             f29cea0b206c143c1f6f5c6cb6                         
+                             af3d930471bdfb118d.mp4'                            
+[12/31/26 00:25:30] INFO     Animation 39 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/8a54c2e9d67c4fe92ce8                         
+                             6d18b2784971d3c98bccc78f8f                         
+                             56d61005e7d51f55fd.mp4'                            
+                    INFO     Animation 40 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/d2f218da6cd57bc6cc6c                         
+                             b4e07ce68b4d14e263c3d66753                         
+                             c25e95b7e86166ea66.mp4'                            
+[12/31/26 00:25:31] INFO     Animation 41 : Partial     scene_file_writer.py:173
+                             movie file written in                              
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/partial_movie_files/L                         
+                             esson/3784a12854912aa297b5                         
+                             cc03c1361ef3337228fc4b120e                         
+                             24a8f280364904ab99.mp4'                            
+                    INFO     Combining to Movie file.   scene_file_writer.py:877
+                    INFO                                scene_file_writer.py:999
+                             File ready at                                      
+                             '/home/nbethala/projects/v                         
+                             isual-learning-platform/an                         
+                             imations/.cache/candidates                         
+                             /m4.6.4b/conduction-video/                         
+                             media/videos/conduction/72                         
+                             0p16/Lesson.mp4'                                   
+                                                                                
+                    INFO     Rendered Lesson                      manager.py:226
+                             Played 42 animations                               
+A metal spoon rests in warm soup. ɐ mˈɛɾəl spˈuːn ɹˈɛsts ɪn wˈɔːɹm sˈuːp.
+Why can its handle become warmer? wˌaɪ kæn ɪts hˈændəl bɪkˌʌm wˈɔːɹmɚ?
+The spoon touches the soup, creating a path for energy transfer. ðə spˈuːn tˈʌtʃᵻz ðə sˈuːp, kɹiːˈeɪɾɪŋ ɐ pˈæθ fɔːɹ ˈɛnɚdʒi tɹˈænsfɜː.
+The soup is warmer than the spoon at first. ðə sˈuːp ɪz wˈɔːɹmɚ ðɐn ðə spˈuːn æt fˈɜːst.
+A particle model shows faster average motion in the warmer region. ɐ pˈɑːɹɾɪkəl mˈɑːdəl ʃˈoʊz fˈæstɚɹ ˈævɹɪdʒ mˈoʊʃən ɪnðə wˈɔːɹmɚ ɹˈiːdʒən.
+The model keeps each particle the same size. ðə mˈɑːdəl kˈiːps ˈiːtʃ pˈɑːɹɾɪkəl ðə sˈeɪm sˈaɪz.
+Nearby particles interact where the objects touch. nˈɪɹbaɪ pˈɑːɹɾɪkəlz ˌɪntɚɹˈækt wˌɛɹ ðɪ ˈɑːbdʒɛkts tˈʌtʃ.
+Thermal energy transfers from the warmer soup into the cooler spoon. θˈɜːməl ˈɛnɚdʒi tɹˈænsfɜːz fɹʌmðə wˈɔːɹmɚ sˈuːp ˌɪntʊ ðə kˈuːlɚ spˈuːn.
+Energy moves across the contact; the metal itself does not flow. ˈɛnɚdʒi mˈuːvz əkɹˌɑːs ðə kˈɑːntækt; ðə mˈɛɾəl ɪtsˈɛlf dʌznˌɑːt flˈoʊ.
+As energy spreads through the spoon, its temperature rises. æz ˈɛnɚdʒi spɹˈɛdz θɹuː ðə spˈuːn, ɪts tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz.
+The warmer and cooler regions move toward thermal balance. ðə wˈɔːɹmɚ ænd kˈuːlɚ ɹˈiːdʒənz mˈuːv təwˈɔːɹd θˈɜːməl bˈæləns.
+The transfer slows as the temperature difference becomes smaller. ðə tɹˈænsfɜː slˈoʊz æz ðə tˈɛmpɹɪtʃɚ dˈɪfɹəns bɪkˌʌmz smˈɔːlɚ.
+Conduction transfers thermal energy through contact. kəndˈʌkʃən tɹˈænsfɜːz θˈɜːməl ˈɛnɚdʒi θɹuː kˈɑːntækt.
+Energy moves from warmer regions toward cooler regions. ˈɛnɚdʒi mˈuːvz fɹʌm wˈɔːɹmɚ ɹˈiːdʒənz təwˈɔːɹd kˈuːlɚ ɹˈiːdʒənz.
+A spoon in soup is one everyday example of conduction. ɐ spˈuːn ɪn sˈuːp ɪz wˈʌn ˈɛvɹɪdˌeɪ ɛɡzˈæmpəl ʌv kəndˈʌkʃən.
+Pacing: 46.23s speech + 7.02s pauses = 53.25s
+Measured 171.3 effective WPM; slowing Kokoro speed 1.000 → 0.773, then remeasuring.
+A metal spoon rests in warm soup. ɐ mˈɛɾəl spˈuːn ɹˈɛsts ɪn wˈɔːɹm sˈuːp.
+Why can its handle become warmer? wˌaɪ kæn ɪts hˈændəl bɪkˌʌm wˈɔːɹmɚ?
+The spoon touches the soup, creating a path for energy transfer. ðə spˈuːn tˈʌtʃᵻz ðə sˈuːp, kɹiːˈeɪɾɪŋ ɐ pˈæθ fɔːɹ ˈɛnɚdʒi tɹˈænsfɜː.
+The soup is warmer than the spoon at first. ðə sˈuːp ɪz wˈɔːɹmɚ ðɐn ðə spˈuːn æt fˈɜːst.
+A particle model shows faster average motion in the warmer region. ɐ pˈɑːɹɾɪkəl mˈɑːdəl ʃˈoʊz fˈæstɚɹ ˈævɹɪdʒ mˈoʊʃən ɪnðə wˈɔːɹmɚ ɹˈiːdʒən.
+The model keeps each particle the same size. ðə mˈɑːdəl kˈiːps ˈiːtʃ pˈɑːɹɾɪkəl ðə sˈeɪm sˈaɪz.
+Nearby particles interact where the objects touch. nˈɪɹbaɪ pˈɑːɹɾɪkəlz ˌɪntɚɹˈækt wˌɛɹ ðɪ ˈɑːbdʒɛkts tˈʌtʃ.
+Thermal energy transfers from the warmer soup into the cooler spoon. θˈɜːməl ˈɛnɚdʒi tɹˈænsfɜːz fɹʌmðə wˈɔːɹmɚ sˈuːp ˌɪntʊ ðə kˈuːlɚ spˈuːn.
+Energy moves across the contact; the metal itself does not flow. ˈɛnɚdʒi mˈuːvz əkɹˌɑːs ðə kˈɑːntækt; ðə mˈɛɾəl ɪtsˈɛlf dʌznˌɑːt flˈoʊ.
+As energy spreads through the spoon, its temperature rises. æz ˈɛnɚdʒi spɹˈɛdz θɹuː ðə spˈuːn, ɪts tˈɛmpɹɪtʃɚ ɹˈaɪzᵻz.
+The warmer and cooler regions move toward thermal balance. ðə wˈɔːɹmɚ ænd kˈuːlɚ ɹˈiːdʒənz mˈuːv təwˈɔːɹd θˈɜːməl bˈæləns.
+The transfer slows as the temperature difference becomes smaller. ðə tɹˈænsfɜː slˈoʊz æz ðə tˈɛmpɹɪtʃɚ dˈɪfɹəns bɪkˌʌmz smˈɔːlɚ.
+Conduction transfers thermal energy through contact. kəndˈʌkʃən tɹˈænsfɜːz θˈɜːməl ˈɛnɚdʒi θɹuː kˈɑːntækt.
+Energy moves from warmer regions toward cooler regions. ˈɛnɚdʒi mˈuːvz fɹʌm wˈɔːɹmɚ ɹˈiːdʒənz təwˈɔːɹd kˈuːlɚ ɹˈiːdʒənz.
+A spoon in soup is one everyday example of conduction. ɐ spˈuːn ɪn sˈuːp ɪz wˈʌn ˈɛvɹɪdˌeɪ ɛɡzˈæmpəl ʌv kəndˈʌkʃən.
+Pacing: 62.89s speech + 7.05s pauses = 69.94s
+5 scenes, 15 captions, measured 69.94s, peak -2.5 dBFS
+Pacing audit: 69.94s video, 56.54s speech, 13.40s silence (19.2%), longest 1.10s, 0 unexplained pauses >2s, 5 static/silence overlaps, 0 unexplained static/silence intervals >2s
+Isolated candidate output: /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b/conduction-video
+Candidate render isolated under /home/nbethala/projects/visual-learning-platform/animations/.cache/candidates/m4.6.4b; catalog registration and publication skipped.
+
+Content audit: 0 error(s), 28 review item(s), 1 info item(s).
+Animation 1: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                              Animation 3: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]                                                                              Animation 5: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 5: Transform(Text('')), etc.:  69%|██████▉   | 9/13 [00:00<00:00, 88.79it/s]                                                                                      Animation 7: FadeOut(Text('A spoon in warm soup')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                         Animation 8: FadeIn(Text('Particles at the boundary')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                             Animation 9: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 9: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 112.33it/s]                                                                                        Animation 11: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 11: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 115.77it/s]                                                                                         Animation 13: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 13: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 113.94it/s]                                                                                         Animation 15: FadeOut(Text('Particles at the boundary')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                               Animation 16: FadeIn(Text('Energy passes through contact')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                  Animation 18: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 18: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 104.35it/s]                                                                                         Animation 20: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 20: Transform(Text('')), etc.:  69%|██████▉   | 9/13 [00:00<00:00, 83.25it/s]                                                                                       Animation 22: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 22: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 107.31it/s]                                                                                         Animation 24: FadeOut(Text('Energy passes through contact')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                                   Animation 25: FadeIn(Text('The spoon warms')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                    Animation 27: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 27: Transform(Text('')), etc.:  54%|█████▍    | 7/13 [00:00<00:00, 68.72it/s]                                                                                       Animation 29: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 29: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 103.62it/s]                                                                                         Animation 31: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 31: Transform(Text('')), etc.:  85%|████████▍ | 11/13 [00:00<00:00, 105.74it/s]                                                                                         Animation 33: FadeOut(Text('The spoon warms')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 34: FadeIn(Text('Name the process')):   0%|          | 0/4 [00:00<?, ?it/s]                                                                                     Animation 36: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 36: Transform(Text('')), etc.:  77%|███████▋  | 10/13 [00:00<00:00, 97.29it/s]                                                                                        Animation 38: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 38: Transform(Text('')), etc.: 100%|██████████| 13/13 [00:00<00:00, 122.34it/s]                                                                                         Animation 40: Transform(Text('')), etc.:   0%|          | 0/13 [00:00<?, ?it/s]Animation 40: Transform(Text('')), etc.:  92%|█████████▏| 12/13 [00:00<00:00, 118.38it/s]                                                                                         

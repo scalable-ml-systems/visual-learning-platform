@@ -1,0 +1,109 @@
+{
+  "id": "subtracting-fractions",
+  "subject": "Math",
+  "gradeLevel": 8,
+  "curriculumStandard": "Massachusetts 5.NF.A.1 (foundational prerequisite reinforcement)",
+  "learningObjective": "Use equivalent fractions and a visual model to subtract fractions with unlike denominators and explain the remaining amount.",
+  "wordProblem": {
+    "context": [
+      "A bottle contains ",
+      {
+        "strong": "3/4 liter"
+      },
+      " of water. Gregory drinks ",
+      {
+        "strong": "1/3 liter"
+      },
+      "."
+    ],
+    "question": "How much water remains?"
+  },
+  "vocabulary": [
+    {
+      "term": "Numerator",
+      "meaning": "The top number counts the parts being used."
+    },
+    {
+      "term": "Denominator",
+      "meaning": "The bottom number tells how many equal parts make one whole."
+    },
+    {
+      "term": "Common denominator",
+      "meaning": "A shared denominator that names equal-sized parts."
+    }
+  ],
+  "topic": "Subtracting Fractions with Unlike Denominators",
+  "references": [
+    {
+      "id": "problem",
+      "source": "User-provided Mathematics Unit 01 problem",
+      "text": "A bottle contains 3/4 liter of water. Gregory drinks 1/3 liter. How much water remains?",
+      "section": "Lesson word problem",
+      "approved": false
+    },
+    {
+      "id": "ma-standard",
+      "source": "https://www.doe.mass.edu/frameworks/math/2017-06.pdf",
+      "text": "Add and subtract fractions with unlike denominators (including mixed numbers) by replacing given fractions with equivalent fractions in such a way as to produce an equivalent sum or difference of fractions with like denominators.",
+      "section": "5.NF.A.1 (foundational prerequisite reinforcement)",
+      "approved": true
+    }
+  ],
+  "units": ["liter"],
+  "fractionCalculation": {
+    "operation": "subtract",
+    "left": {
+      "numerator": 3,
+      "denominator": 4
+    },
+    "right": {
+      "numerator": 1,
+      "denominator": 3
+    },
+    "result": {
+      "numerator": 5,
+      "denominator": 12
+    },
+    "leftUnit": "liter",
+    "rightUnit": "liter",
+    "resultUnit": "liter",
+    "commonDenominator": 12,
+    "convertedLeft": {
+      "numerator": 9,
+      "denominator": 12
+    },
+    "convertedRight": {
+      "numerator": 4,
+      "denominator": 12
+    }
+  },
+  "fractionReviewCalculations": [
+    {
+      "operation": "subtract",
+      "left": {
+        "numerator": 2,
+        "denominator": 3
+      },
+      "right": {
+        "numerator": 1,
+        "denominator": 6
+      },
+      "result": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "leftUnit": "liter",
+      "rightUnit": "liter",
+      "resultUnit": "liter",
+      "commonDenominator": 6,
+      "convertedLeft": {
+        "numerator": 4,
+        "denominator": 6
+      },
+      "convertedRight": {
+        "numerator": 1,
+        "denominator": 6
+      }
+    }
+  ]
+}
